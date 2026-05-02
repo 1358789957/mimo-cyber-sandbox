@@ -1,0 +1,13 @@
+{
+  "id": "agent_244",
+  "name": "苟宇",
+  "realName": "苟宇",
+  "gender": "female",
+  "age": 34,
+  "location": "珠海市",
+  "occupation": "HR",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.15,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

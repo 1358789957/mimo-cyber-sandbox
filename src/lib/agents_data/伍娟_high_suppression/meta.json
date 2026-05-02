@@ -1,0 +1,13 @@
+{
+  "id": "agent_756",
+  "name": "伍娟",
+  "realName": "伍娟",
+  "gender": "female",
+  "age": 46,
+  "location": "成都市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

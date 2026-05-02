@@ -1,0 +1,13 @@
+{
+  "id": "agent_1139",
+  "name": "褚红",
+  "realName": "褚红",
+  "gender": "female",
+  "age": 33,
+  "location": "武汉市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.22,
+  "arousalLevel": 0.25,
+  "avatarType": "normal"
+}

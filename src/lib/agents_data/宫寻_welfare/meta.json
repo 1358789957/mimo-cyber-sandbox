@@ -1,0 +1,13 @@
+{
+  "id": "agent_1813",
+  "name": "宫寻",
+  "realName": "宫寻",
+  "gender": "female",
+  "age": 24,
+  "location": "深圳市",
+  "occupation": "设计师",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.28,
+  "arousalLevel": 0.14,
+  "avatarType": "welfare"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_233",
+  "name": "谭琴",
+  "realName": "谭琴",
+  "gender": "female",
+  "age": 27,
+  "location": "泉州市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

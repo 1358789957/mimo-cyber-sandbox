@@ -1,0 +1,13 @@
+{
+  "id": "agent_435",
+  "name": "陈玉珍",
+  "realName": "陈玉珍",
+  "gender": "female",
+  "age": 41,
+  "location": "石家庄市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

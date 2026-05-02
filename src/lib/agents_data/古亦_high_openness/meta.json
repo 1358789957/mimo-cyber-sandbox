@@ -1,0 +1,13 @@
+{
+  "id": "agent_1093",
+  "name": "古亦",
+  "realName": "古亦",
+  "gender": "female",
+  "age": 54,
+  "location": "兰州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.07,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1032",
+  "name": "麻紫",
+  "realName": "麻紫",
+  "gender": "female",
+  "age": 26,
+  "location": "惠州市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.34,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

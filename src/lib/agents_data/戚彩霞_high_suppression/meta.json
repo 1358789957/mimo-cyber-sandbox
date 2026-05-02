@@ -1,0 +1,13 @@
+{
+  "id": "agent_52",
+  "name": "戚彩霞",
+  "realName": "戚彩霞",
+  "gender": "female",
+  "age": 50,
+  "location": "徐州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

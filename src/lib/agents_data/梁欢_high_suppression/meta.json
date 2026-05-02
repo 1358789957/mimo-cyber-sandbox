@@ -1,0 +1,13 @@
+{
+  "id": "agent_774",
+  "name": "梁欢",
+  "realName": "梁欢",
+  "gender": "female",
+  "age": 50,
+  "location": "成都市",
+  "occupation": "店长",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

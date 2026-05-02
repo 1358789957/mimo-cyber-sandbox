@@ -1,0 +1,13 @@
+{
+  "id": "agent_600",
+  "name": "齐丹",
+  "realName": "齐丹",
+  "gender": "female",
+  "age": 22,
+  "location": "福州市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_480",
+  "name": "姜莉",
+  "realName": "姜莉",
+  "gender": "female",
+  "age": 44,
+  "location": "厦门市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

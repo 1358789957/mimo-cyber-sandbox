@@ -1,0 +1,13 @@
+{
+  "id": "agent_959",
+  "name": "费盼",
+  "realName": "费盼",
+  "gender": "female",
+  "age": 37,
+  "location": "南昌市",
+  "occupation": "投资人",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

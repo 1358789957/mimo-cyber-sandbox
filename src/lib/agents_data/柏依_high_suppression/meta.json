@@ -1,0 +1,13 @@
+{
+  "id": "agent_1083",
+  "name": "柏依",
+  "realName": "柏依",
+  "gender": "female",
+  "age": 47,
+  "location": "嘉兴市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

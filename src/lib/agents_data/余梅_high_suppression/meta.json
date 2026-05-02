@@ -1,0 +1,13 @@
+{
+  "id": "agent_1301",
+  "name": "余梅",
+  "realName": "余梅",
+  "gender": "female",
+  "age": 22,
+  "location": "珠海市",
+  "occupation": "实习生",
+  "opennessIndex": 0.07,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0,
+  "avatarType": "high_suppression"
+}

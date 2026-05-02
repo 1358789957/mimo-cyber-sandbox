@@ -1,0 +1,13 @@
+{
+  "id": "agent_307",
+  "name": "褚婉",
+  "realName": "褚婉",
+  "gender": "female",
+  "age": 36,
+  "location": "武汉市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

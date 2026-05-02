@@ -1,0 +1,13 @@
+{
+  "id": "agent_561",
+  "name": "柯宁",
+  "realName": "柯宁",
+  "gender": "female",
+  "age": 25,
+  "location": "福州市",
+  "occupation": "美工",
+  "opennessIndex": 0.06,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

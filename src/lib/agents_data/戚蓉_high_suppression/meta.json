@@ -1,0 +1,13 @@
+{
+  "id": "agent_61",
+  "name": "戚蓉",
+  "realName": "戚蓉",
+  "gender": "female",
+  "age": 38,
+  "location": "南京市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

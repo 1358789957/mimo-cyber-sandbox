@@ -1,0 +1,13 @@
+{
+  "id": "agent_862",
+  "name": "麻微",
+  "realName": "麻微",
+  "gender": "female",
+  "age": 45,
+  "location": "太原市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.1,
+  "avatarType": "high_openness"
+}

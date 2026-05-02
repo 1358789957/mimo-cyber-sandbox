@@ -1,0 +1,13 @@
+{
+  "id": "agent_133",
+  "name": "费莉",
+  "realName": "费莉",
+  "gender": "female",
+  "age": 19,
+  "location": "长春市",
+  "occupation": "画师",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

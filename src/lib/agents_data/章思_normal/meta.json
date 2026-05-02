@@ -1,0 +1,13 @@
+{
+  "id": "agent_1343",
+  "name": "章思",
+  "realName": "章思",
+  "gender": "female",
+  "age": 32,
+  "location": "宁波市",
+  "occupation": "策划",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0.28,
+  "avatarType": "normal"
+}

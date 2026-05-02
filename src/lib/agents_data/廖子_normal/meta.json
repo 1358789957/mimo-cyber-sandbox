@@ -1,0 +1,13 @@
+{
+  "id": "agent_1888",
+  "name": "廖子",
+  "realName": "廖子",
+  "gender": "female",
+  "age": 20,
+  "location": "烟台市",
+  "occupation": "实习生",
+  "opennessIndex": 0.01,
+  "suppressionIndex": 0.04,
+  "arousalLevel": 0.34,
+  "avatarType": "normal"
+}

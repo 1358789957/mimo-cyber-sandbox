@@ -1,0 +1,13 @@
+{
+  "id": "agent_1649",
+  "name": "穆珍",
+  "realName": "穆珍",
+  "gender": "female",
+  "age": 32,
+  "location": "珠海市",
+  "occupation": "策划",
+  "opennessIndex": 0.34,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

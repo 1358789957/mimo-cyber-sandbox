@@ -1,0 +1,13 @@
+{
+  "id": "agent_193",
+  "name": "牛竹",
+  "realName": "牛竹",
+  "gender": "female",
+  "age": 34,
+  "location": "东莞市",
+  "occupation": "客服",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

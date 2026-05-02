@@ -1,0 +1,13 @@
+{
+  "id": "agent_805",
+  "name": "窦莉",
+  "realName": "窦莉",
+  "gender": "female",
+  "age": 45,
+  "location": "苏州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

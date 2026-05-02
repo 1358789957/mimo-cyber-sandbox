@@ -1,0 +1,13 @@
+{
+  "id": "agent_1807",
+  "name": "崔若",
+  "realName": "崔若",
+  "gender": "female",
+  "age": 51,
+  "location": "深圳市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

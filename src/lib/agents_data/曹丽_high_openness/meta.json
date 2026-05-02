@@ -1,0 +1,13 @@
+{
+  "id": "agent_1349",
+  "name": "曹丽",
+  "realName": "曹丽",
+  "gender": "female",
+  "age": 26,
+  "location": "深圳市",
+  "occupation": "程序员",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

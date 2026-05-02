@@ -1,0 +1,13 @@
+{
+  "id": "agent_372",
+  "name": "卓珍",
+  "realName": "卓珍",
+  "gender": "female",
+  "age": 30,
+  "location": "贵阳市",
+  "occupation": "程序员",
+  "opennessIndex": 0.12,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

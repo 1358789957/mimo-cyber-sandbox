@@ -1,0 +1,13 @@
+{
+  "id": "agent_1496",
+  "name": "连慧",
+  "realName": "连慧",
+  "gender": "female",
+  "age": 38,
+  "location": "沈阳市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.31,
+  "avatarType": "high_openness"
+}

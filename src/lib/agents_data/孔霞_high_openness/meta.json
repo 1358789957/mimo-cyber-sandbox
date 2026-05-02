@@ -1,0 +1,13 @@
+{
+  "id": "agent_291",
+  "name": "孔霞",
+  "realName": "孔霞",
+  "gender": "female",
+  "age": 48,
+  "location": "南昌市",
+  "occupation": "医生",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.21,
+  "avatarType": "high_openness"
+}

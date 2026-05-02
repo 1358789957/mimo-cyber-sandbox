@@ -1,0 +1,13 @@
+{
+  "id": "agent_110",
+  "name": "滕晶",
+  "realName": "滕晶",
+  "gender": "female",
+  "age": 24,
+  "location": "武汉市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.13,
+  "arousalLevel": 0.19,
+  "avatarType": "welfare"
+}

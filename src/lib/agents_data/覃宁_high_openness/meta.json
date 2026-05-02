@@ -1,0 +1,13 @@
+{
+  "id": "agent_1350",
+  "name": "覃宁",
+  "realName": "覃宁",
+  "gender": "female",
+  "age": 39,
+  "location": "西安市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.35,
+  "avatarType": "high_openness"
+}

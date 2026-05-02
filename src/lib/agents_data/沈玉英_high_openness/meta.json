@@ -1,0 +1,13 @@
+{
+  "id": "agent_1753",
+  "name": "沈玉英",
+  "realName": "沈玉英",
+  "gender": "female",
+  "age": 47,
+  "location": "沈阳市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

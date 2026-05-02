@@ -1,0 +1,13 @@
+{
+  "id": "agent_753",
+  "name": "边玉梅",
+  "realName": "边玉梅",
+  "gender": "female",
+  "age": 55,
+  "location": "大连市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_665",
+  "name": "姜盼",
+  "realName": "姜盼",
+  "gender": "female",
+  "age": 35,
+  "location": "苏州市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

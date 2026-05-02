@@ -1,0 +1,13 @@
+{
+  "id": "agent_47",
+  "name": "詹春梅",
+  "realName": "詹春梅",
+  "gender": "female",
+  "age": 45,
+  "location": "烟台市",
+  "occupation": "店长",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

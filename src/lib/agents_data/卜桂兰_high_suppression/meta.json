@@ -1,0 +1,13 @@
+{
+  "id": "agent_177",
+  "name": "卜桂兰",
+  "realName": "卜桂兰",
+  "gender": "female",
+  "age": 50,
+  "location": "嘉兴市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

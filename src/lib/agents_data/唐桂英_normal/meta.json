@@ -1,0 +1,13 @@
+{
+  "id": "agent_35",
+  "name": "唐桂英",
+  "realName": "唐桂英",
+  "gender": "female",
+  "age": 28,
+  "location": "温州市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.1,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.28,
+  "avatarType": "normal"
+}

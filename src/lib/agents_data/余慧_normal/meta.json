@@ -1,0 +1,13 @@
+{
+  "id": "agent_278",
+  "name": "余慧",
+  "realName": "余慧",
+  "gender": "female",
+  "age": 49,
+  "location": "常州市",
+  "occupation": "店长",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

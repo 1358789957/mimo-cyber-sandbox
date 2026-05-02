@@ -1,0 +1,13 @@
+{
+  "id": "agent_942",
+  "name": "覃静",
+  "realName": "覃静",
+  "gender": "female",
+  "age": 38,
+  "location": "太原市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.01,
+  "avatarType": "high_openness"
+}

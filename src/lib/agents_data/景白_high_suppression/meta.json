@@ -1,0 +1,13 @@
+{
+  "id": "agent_1474",
+  "name": "景白",
+  "realName": "景白",
+  "gender": "female",
+  "age": 22,
+  "location": "南昌市",
+  "occupation": "待业",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

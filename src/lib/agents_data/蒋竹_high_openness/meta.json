@@ -1,0 +1,13 @@
+{
+  "id": "agent_1130",
+  "name": "蒋竹",
+  "realName": "蒋竹",
+  "gender": "female",
+  "age": 55,
+  "location": "福州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.31,
+  "avatarType": "high_openness"
+}

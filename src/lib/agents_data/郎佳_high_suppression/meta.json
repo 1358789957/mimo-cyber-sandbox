@@ -1,0 +1,13 @@
+{
+  "id": "agent_1853",
+  "name": "郎佳",
+  "realName": "郎佳",
+  "gender": "female",
+  "age": 29,
+  "location": "太原市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.32,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

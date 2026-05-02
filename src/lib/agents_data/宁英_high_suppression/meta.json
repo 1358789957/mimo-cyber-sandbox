@@ -1,0 +1,13 @@
+{
+  "id": "agent_1245",
+  "name": "宁英",
+  "realName": "宁英",
+  "gender": "female",
+  "age": 48,
+  "location": "金华市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1994",
+  "name": "景寒",
+  "realName": "景寒",
+  "gender": "female",
+  "age": 21,
+  "location": "南京市",
+  "occupation": "学生",
+  "opennessIndex": 0.35,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

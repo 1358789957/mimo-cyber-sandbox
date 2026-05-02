@@ -1,0 +1,13 @@
+{
+  "id": "agent_398",
+  "name": "庄雅",
+  "realName": "庄雅",
+  "gender": "female",
+  "age": 46,
+  "location": "石家庄市",
+  "occupation": "医生",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_700",
+  "name": "甄桂兰",
+  "realName": "甄桂兰",
+  "gender": "female",
+  "age": 31,
+  "location": "东莞市",
+  "occupation": "会计",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_524",
+  "name": "祝欢",
+  "realName": "祝欢",
+  "gender": "female",
+  "age": 29,
+  "location": "上海市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.41,
+  "suppressionIndex": 0.82,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1033",
+  "name": "赵子",
+  "realName": "赵子",
+  "gender": "female",
+  "age": 47,
+  "location": "厦门市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

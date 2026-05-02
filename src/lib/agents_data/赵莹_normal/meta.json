@@ -1,0 +1,13 @@
+{
+  "id": "agent_1354",
+  "name": "赵莹",
+  "realName": "赵莹",
+  "gender": "female",
+  "age": 34,
+  "location": "天津市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.28,
+  "suppressionIndex": 0.22,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

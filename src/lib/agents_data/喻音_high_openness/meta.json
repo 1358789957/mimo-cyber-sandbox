@@ -1,0 +1,13 @@
+{
+  "id": "agent_1506",
+  "name": "喻音",
+  "realName": "喻音",
+  "gender": "female",
+  "age": 40,
+  "location": "台州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.33,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_481",
+  "name": "牟亦",
+  "realName": "牟亦",
+  "gender": "female",
+  "age": 55,
+  "location": "合肥市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.28,
+  "avatarType": "high_openness"
+}

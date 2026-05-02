@@ -1,0 +1,13 @@
+{
+  "id": "agent_56",
+  "name": "石丽",
+  "realName": "石丽",
+  "gender": "female",
+  "age": 53,
+  "location": "苏州市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

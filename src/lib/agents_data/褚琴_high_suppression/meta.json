@@ -1,0 +1,13 @@
+{
+  "id": "agent_1674",
+  "name": "褚琴",
+  "realName": "褚琴",
+  "gender": "female",
+  "age": 42,
+  "location": "郑州市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

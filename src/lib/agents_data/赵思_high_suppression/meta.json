@@ -1,0 +1,13 @@
+{
+  "id": "agent_368",
+  "name": "赵思",
+  "realName": "赵思",
+  "gender": "female",
+  "age": 18,
+  "location": "温州市",
+  "occupation": "待业",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

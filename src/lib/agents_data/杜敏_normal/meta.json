@@ -1,0 +1,13 @@
+{
+  "id": "agent_180",
+  "name": "杜敏",
+  "realName": "杜敏",
+  "gender": "female",
+  "age": 20,
+  "location": "中山市",
+  "occupation": "实习生",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

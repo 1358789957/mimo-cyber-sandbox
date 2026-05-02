@@ -1,0 +1,13 @@
+{
+  "id": "agent_625",
+  "name": "全初",
+  "realName": "全初",
+  "gender": "female",
+  "age": 47,
+  "location": "北京市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

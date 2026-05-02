@@ -1,0 +1,13 @@
+{
+  "id": "agent_1056",
+  "name": "阳桂英",
+  "realName": "阳桂英",
+  "gender": "female",
+  "age": 53,
+  "location": "成都市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.03,
+  "avatarType": "high_openness"
+}

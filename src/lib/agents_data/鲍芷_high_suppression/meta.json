@@ -1,0 +1,13 @@
+{
+  "id": "agent_1827",
+  "name": "鲍芷",
+  "realName": "鲍芷",
+  "gender": "female",
+  "age": 41,
+  "location": "大连市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1074",
+  "name": "景翠",
+  "realName": "景翠",
+  "gender": "female",
+  "age": 24,
+  "location": "天津市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 0.07,
+  "arousalLevel": 0.11,
+  "avatarType": "high_openness"
+}

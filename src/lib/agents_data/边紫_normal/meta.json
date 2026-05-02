@@ -1,0 +1,13 @@
+{
+  "id": "agent_1825",
+  "name": "边紫",
+  "realName": "边紫",
+  "gender": "female",
+  "age": 53,
+  "location": "大连市",
+  "occupation": "医生",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.11,
+  "avatarType": "normal"
+}

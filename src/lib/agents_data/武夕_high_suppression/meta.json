@@ -1,0 +1,13 @@
+{
+  "id": "agent_191",
+  "name": "武夕",
+  "realName": "武夕",
+  "gender": "female",
+  "age": 18,
+  "location": "昆明市",
+  "occupation": "在校生",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

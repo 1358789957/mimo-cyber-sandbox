@@ -1,0 +1,13 @@
+{
+  "id": "agent_1213",
+  "name": "高梦",
+  "realName": "高梦",
+  "gender": "female",
+  "age": 37,
+  "location": "宁波市",
+  "occupation": "医生",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 1,
+  "arousalLevel": 0,
+  "avatarType": "high_suppression"
+}

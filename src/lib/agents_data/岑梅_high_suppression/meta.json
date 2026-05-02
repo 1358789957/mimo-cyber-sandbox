@@ -1,0 +1,13 @@
+{
+  "id": "agent_382",
+  "name": "岑梅",
+  "realName": "岑梅",
+  "gender": "female",
+  "age": 25,
+  "location": "台州市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.05,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_4",
+  "name": "徐琳",
+  "realName": "徐琳",
+  "gender": "female",
+  "age": 43,
+  "location": "嘉兴市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.36,
+  "avatarType": "high_openness"
+}

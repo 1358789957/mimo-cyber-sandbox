@@ -1,0 +1,13 @@
+{
+  "id": "agent_1792",
+  "name": "景静",
+  "realName": "景静",
+  "gender": "female",
+  "age": 39,
+  "location": "广州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

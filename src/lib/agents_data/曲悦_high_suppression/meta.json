@@ -1,0 +1,13 @@
+{
+  "id": "agent_387",
+  "name": "曲悦",
+  "realName": "曲悦",
+  "gender": "female",
+  "age": 19,
+  "location": "泉州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.03,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

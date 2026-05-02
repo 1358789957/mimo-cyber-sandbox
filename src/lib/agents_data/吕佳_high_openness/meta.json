@@ -1,0 +1,13 @@
+{
+  "id": "agent_1160",
+  "name": "吕佳",
+  "realName": "吕佳",
+  "gender": "female",
+  "age": 39,
+  "location": "温州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.22,
+  "avatarType": "high_openness"
+}

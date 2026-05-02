@@ -1,0 +1,13 @@
+{
+  "id": "agent_940",
+  "name": "翟芬",
+  "realName": "翟芬",
+  "gender": "female",
+  "age": 44,
+  "location": "东莞市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

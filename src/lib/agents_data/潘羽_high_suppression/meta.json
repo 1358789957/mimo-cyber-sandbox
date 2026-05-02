@@ -1,0 +1,13 @@
+{
+  "id": "agent_1142",
+  "name": "潘羽",
+  "realName": "潘羽",
+  "gender": "female",
+  "age": 27,
+  "location": "太原市",
+  "occupation": "程序员",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

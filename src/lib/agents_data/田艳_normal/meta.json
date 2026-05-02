@@ -1,0 +1,13 @@
+{
+  "id": "agent_1460",
+  "name": "田艳",
+  "realName": "田艳",
+  "gender": "female",
+  "age": 20,
+  "location": "泉州市",
+  "occupation": "学生",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.1,
+  "avatarType": "normal"
+}

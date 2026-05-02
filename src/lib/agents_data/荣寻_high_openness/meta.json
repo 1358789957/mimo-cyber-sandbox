@@ -1,0 +1,13 @@
+{
+  "id": "agent_452",
+  "name": "荣寻",
+  "realName": "荣寻",
+  "gender": "female",
+  "age": 55,
+  "location": "哈尔滨市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

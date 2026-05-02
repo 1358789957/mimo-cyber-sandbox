@@ -1,0 +1,13 @@
+{
+  "id": "agent_297",
+  "name": "娄月",
+  "realName": "娄月",
+  "gender": "female",
+  "age": 48,
+  "location": "台州市",
+  "occupation": "店长",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

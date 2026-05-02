@@ -1,0 +1,13 @@
+{
+  "id": "agent_806",
+  "name": "康亦",
+  "realName": "康亦",
+  "gender": "female",
+  "age": 39,
+  "location": "北京市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

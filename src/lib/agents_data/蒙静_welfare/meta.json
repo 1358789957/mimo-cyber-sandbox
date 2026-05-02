@@ -1,0 +1,13 @@
+{
+  "id": "agent_653",
+  "name": "蒙静",
+  "realName": "蒙静",
+  "gender": "female",
+  "age": 29,
+  "location": "北京市",
+  "occupation": "美工",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.11,
+  "arousalLevel": 0.21,
+  "avatarType": "welfare"
+}

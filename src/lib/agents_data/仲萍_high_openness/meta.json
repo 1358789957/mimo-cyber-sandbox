@@ -1,0 +1,13 @@
+{
+  "id": "agent_103",
+  "name": "仲萍",
+  "realName": "仲萍",
+  "gender": "female",
+  "age": 35,
+  "location": "长沙市",
+  "occupation": "销售",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.24,
+  "avatarType": "high_openness"
+}

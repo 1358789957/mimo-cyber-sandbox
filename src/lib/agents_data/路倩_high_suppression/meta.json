@@ -1,0 +1,13 @@
+{
+  "id": "agent_1585",
+  "name": "路倩",
+  "realName": "路倩",
+  "gender": "female",
+  "age": 54,
+  "location": "福州市",
+  "occupation": "店长",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

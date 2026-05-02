@@ -1,0 +1,13 @@
+{
+  "id": "agent_681",
+  "name": "戚琳",
+  "realName": "戚琳",
+  "gender": "female",
+  "age": 42,
+  "location": "无锡市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

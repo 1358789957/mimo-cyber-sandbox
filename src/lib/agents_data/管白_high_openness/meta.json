@@ -1,0 +1,13 @@
+{
+  "id": "agent_1467",
+  "name": "管白",
+  "realName": "管白",
+  "gender": "female",
+  "age": 55,
+  "location": "绍兴市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

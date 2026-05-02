@@ -1,0 +1,13 @@
+{
+  "id": "agent_1333",
+  "name": "钱竹",
+  "realName": "钱竹",
+  "gender": "female",
+  "age": 24,
+  "location": "哈尔滨市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

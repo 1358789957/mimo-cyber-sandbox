@@ -1,0 +1,13 @@
+{
+  "id": "agent_414",
+  "name": "高雪梅",
+  "realName": "高雪梅",
+  "gender": "female",
+  "age": 26,
+  "location": "泉州市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

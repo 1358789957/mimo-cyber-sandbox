@@ -1,0 +1,13 @@
+{
+  "id": "agent_1547",
+  "name": "梅娜",
+  "realName": "梅娜",
+  "gender": "female",
+  "age": 37,
+  "location": "哈尔滨市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

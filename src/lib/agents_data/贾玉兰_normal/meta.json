@@ -1,0 +1,13 @@
+{
+  "id": "agent_948",
+  "name": "贾玉兰",
+  "realName": "贾玉兰",
+  "gender": "female",
+  "age": 39,
+  "location": "厦门市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

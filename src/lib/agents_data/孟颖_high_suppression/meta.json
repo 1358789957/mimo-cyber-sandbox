@@ -1,0 +1,13 @@
+{
+  "id": "agent_1450",
+  "name": "孟颖",
+  "realName": "孟颖",
+  "gender": "female",
+  "age": 30,
+  "location": "石家庄市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.14,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

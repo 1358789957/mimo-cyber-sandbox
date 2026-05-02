@@ -1,0 +1,13 @@
+{
+  "id": "agent_1059",
+  "name": "连燕",
+  "realName": "连燕",
+  "gender": "female",
+  "age": 45,
+  "location": "天津市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

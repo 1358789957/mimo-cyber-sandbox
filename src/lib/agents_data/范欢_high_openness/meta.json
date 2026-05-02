@@ -1,0 +1,13 @@
+{
+  "id": "agent_1861",
+  "name": "范欢",
+  "realName": "范欢",
+  "gender": "female",
+  "age": 18,
+  "location": "徐州市",
+  "occupation": "待业",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.07,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1890",
+  "name": "汤妍",
+  "realName": "汤妍",
+  "gender": "female",
+  "age": 18,
+  "location": "东莞市",
+  "occupation": "实习生",
+  "opennessIndex": 0.2,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

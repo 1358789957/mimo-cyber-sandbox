@@ -1,0 +1,13 @@
+{
+  "id": "agent_529",
+  "name": "梅静",
+  "realName": "梅静",
+  "gender": "female",
+  "age": 54,
+  "location": "东莞市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

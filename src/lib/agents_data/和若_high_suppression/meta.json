@@ -1,0 +1,13 @@
+{
+  "id": "agent_1729",
+  "name": "和若",
+  "realName": "和若",
+  "gender": "female",
+  "age": 37,
+  "location": "烟台市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

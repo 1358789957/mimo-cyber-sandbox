@@ -1,0 +1,13 @@
+{
+  "id": "agent_1566",
+  "name": "池微",
+  "realName": "池微",
+  "gender": "female",
+  "age": 53,
+  "location": "沈阳市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.33,
+  "avatarType": "high_openness"
+}

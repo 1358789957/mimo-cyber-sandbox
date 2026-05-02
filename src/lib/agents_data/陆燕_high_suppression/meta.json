@@ -1,0 +1,13 @@
+{
+  "id": "agent_89",
+  "name": "陆燕",
+  "realName": "陆燕",
+  "gender": "female",
+  "age": 24,
+  "location": "重庆市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

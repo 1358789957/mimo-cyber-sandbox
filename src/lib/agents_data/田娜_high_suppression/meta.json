@@ -1,0 +1,13 @@
+{
+  "id": "agent_921",
+  "name": "田娜",
+  "realName": "田娜",
+  "gender": "female",
+  "age": 45,
+  "location": "太原市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

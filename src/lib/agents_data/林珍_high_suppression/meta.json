@@ -1,0 +1,13 @@
+{
+  "id": "agent_559",
+  "name": "林珍",
+  "realName": "林珍",
+  "gender": "female",
+  "age": 28,
+  "location": "广州市",
+  "occupation": "护士",
+  "opennessIndex": 0.26,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

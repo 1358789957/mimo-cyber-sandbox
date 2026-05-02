@@ -1,0 +1,13 @@
+{
+  "id": "agent_1053",
+  "name": "施清",
+  "realName": "施清",
+  "gender": "female",
+  "age": 42,
+  "location": "重庆市",
+  "occupation": "店长",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.23,
+  "avatarType": "high_openness"
+}

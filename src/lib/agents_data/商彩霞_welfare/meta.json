@@ -1,0 +1,13 @@
+{
+  "id": "agent_1560",
+  "name": "商彩霞",
+  "realName": "商彩霞",
+  "gender": "female",
+  "age": 28,
+  "location": "郑州市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.15,
+  "avatarType": "welfare"
+}

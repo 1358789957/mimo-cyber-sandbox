@@ -1,0 +1,13 @@
+{
+  "id": "agent_954",
+  "name": "宋依",
+  "realName": "宋依",
+  "gender": "female",
+  "age": 44,
+  "location": "金华市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_210",
+  "name": "吴秋",
+  "realName": "吴秋",
+  "gender": "female",
+  "age": 28,
+  "location": "泉州市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

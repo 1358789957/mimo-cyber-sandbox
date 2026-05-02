@@ -1,0 +1,13 @@
+{
+  "id": "agent_1554",
+  "name": "卜淑英",
+  "realName": "卜淑英",
+  "gender": "female",
+  "age": 44,
+  "location": "成都市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

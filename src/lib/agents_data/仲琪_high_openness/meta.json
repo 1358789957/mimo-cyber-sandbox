@@ -1,0 +1,13 @@
+{
+  "id": "agent_1110",
+  "name": "仲琪",
+  "realName": "仲琪",
+  "gender": "female",
+  "age": 41,
+  "location": "无锡市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.38,
+  "arousalLevel": 0.26,
+  "avatarType": "high_openness"
+}

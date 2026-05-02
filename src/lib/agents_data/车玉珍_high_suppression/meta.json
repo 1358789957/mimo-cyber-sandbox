@@ -1,0 +1,13 @@
+{
+  "id": "agent_1644",
+  "name": "车玉珍",
+  "realName": "车玉珍",
+  "gender": "female",
+  "age": 44,
+  "location": "长春市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

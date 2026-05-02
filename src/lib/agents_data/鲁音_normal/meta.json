@@ -1,0 +1,13 @@
+{
+  "id": "agent_558",
+  "name": "鲁音",
+  "realName": "鲁音",
+  "gender": "female",
+  "age": 36,
+  "location": "上海市",
+  "occupation": "医生",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

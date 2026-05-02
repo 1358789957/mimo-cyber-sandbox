@@ -1,0 +1,13 @@
+{
+  "id": "agent_636",
+  "name": "蒋音",
+  "realName": "蒋音",
+  "gender": "female",
+  "age": 35,
+  "location": "佛山市",
+  "occupation": "销售",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

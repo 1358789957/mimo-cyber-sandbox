@@ -1,0 +1,13 @@
+{
+  "id": "agent_787",
+  "name": "师菲",
+  "realName": "师菲",
+  "gender": "female",
+  "age": 23,
+  "location": "厦门市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

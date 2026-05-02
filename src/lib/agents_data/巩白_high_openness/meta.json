@@ -1,0 +1,13 @@
+{
+  "id": "agent_929",
+  "name": "巩白",
+  "realName": "巩白",
+  "gender": "female",
+  "age": 39,
+  "location": "金华市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.39,
+  "avatarType": "high_openness"
+}

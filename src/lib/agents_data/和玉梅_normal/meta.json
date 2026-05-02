@@ -1,0 +1,13 @@
+{
+  "id": "agent_1625",
+  "name": "和玉梅",
+  "realName": "和玉梅",
+  "gender": "female",
+  "age": 38,
+  "location": "西安市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

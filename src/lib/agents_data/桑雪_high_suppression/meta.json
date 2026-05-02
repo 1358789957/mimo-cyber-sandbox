@@ -1,0 +1,13 @@
+{
+  "id": "agent_1280",
+  "name": "桑雪",
+  "realName": "桑雪",
+  "gender": "female",
+  "age": 40,
+  "location": "泉州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

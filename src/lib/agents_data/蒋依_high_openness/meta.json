@@ -1,0 +1,13 @@
+{
+  "id": "agent_1614",
+  "name": "蒋依",
+  "realName": "蒋依",
+  "gender": "female",
+  "age": 54,
+  "location": "泉州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

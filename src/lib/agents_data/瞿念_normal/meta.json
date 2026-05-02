@@ -1,0 +1,13 @@
+{
+  "id": "agent_1048",
+  "name": "瞿念",
+  "realName": "瞿念",
+  "gender": "female",
+  "age": 29,
+  "location": "沈阳市",
+  "occupation": "美工",
+  "opennessIndex": 0.17,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

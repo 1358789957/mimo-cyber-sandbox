@@ -1,0 +1,13 @@
+{
+  "id": "agent_1408",
+  "name": "牟雨",
+  "realName": "牟雨",
+  "gender": "female",
+  "age": 26,
+  "location": "常州市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.18,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.1,
+  "avatarType": "normal"
+}

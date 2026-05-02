@@ -1,0 +1,13 @@
+{
+  "id": "agent_1183",
+  "name": "宁青",
+  "realName": "宁青",
+  "gender": "female",
+  "age": 28,
+  "location": "福州市",
+  "occupation": "客服",
+  "opennessIndex": 0.42,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

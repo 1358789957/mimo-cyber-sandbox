@@ -1,0 +1,13 @@
+{
+  "id": "agent_1051",
+  "name": "周竹",
+  "realName": "周竹",
+  "gender": "female",
+  "age": 23,
+  "location": "兰州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.39,
+  "avatarType": "normal"
+}

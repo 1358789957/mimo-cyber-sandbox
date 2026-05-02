@@ -1,0 +1,13 @@
+{
+  "id": "agent_736",
+  "name": "虞琳",
+  "realName": "虞琳",
+  "gender": "female",
+  "age": 21,
+  "location": "长春市",
+  "occupation": "在校生",
+  "opennessIndex": 0.33,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

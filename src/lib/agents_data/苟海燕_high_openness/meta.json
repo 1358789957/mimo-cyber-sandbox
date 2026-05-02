@@ -1,0 +1,13 @@
+{
+  "id": "agent_599",
+  "name": "苟海燕",
+  "realName": "苟海燕",
+  "gender": "female",
+  "age": 45,
+  "location": "嘉兴市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

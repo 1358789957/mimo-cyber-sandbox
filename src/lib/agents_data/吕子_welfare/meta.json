@@ -1,0 +1,13 @@
+{
+  "id": "agent_1525",
+  "name": "吕子",
+  "realName": "吕子",
+  "gender": "female",
+  "age": 28,
+  "location": "常州市",
+  "occupation": "程序员",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.28,
+  "arousalLevel": 0.11,
+  "avatarType": "welfare"
+}

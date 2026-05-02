@@ -1,0 +1,13 @@
+{
+  "id": "agent_666",
+  "name": "秦萍",
+  "realName": "秦萍",
+  "gender": "female",
+  "age": 24,
+  "location": "深圳市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.23,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1192",
+  "name": "迟如",
+  "realName": "迟如",
+  "gender": "female",
+  "age": 20,
+  "location": "珠海市",
+  "occupation": "学生",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

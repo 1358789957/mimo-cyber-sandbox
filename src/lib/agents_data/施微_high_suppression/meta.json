@@ -1,0 +1,13 @@
+{
+  "id": "agent_616",
+  "name": "施微",
+  "realName": "施微",
+  "gender": "female",
+  "age": 54,
+  "location": "石家庄市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1001",
+  "name": "金琴",
+  "realName": "金琴",
+  "gender": "female",
+  "age": 39,
+  "location": "北京市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_276",
+  "name": "赵妍",
+  "realName": "赵妍",
+  "gender": "female",
+  "age": 19,
+  "location": "大连市",
+  "occupation": "待业",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

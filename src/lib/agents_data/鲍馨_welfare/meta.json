@@ -1,0 +1,13 @@
+{
+  "id": "agent_1572",
+  "name": "鲍馨",
+  "realName": "鲍馨",
+  "gender": "female",
+  "age": 31,
+  "location": "泉州市",
+  "occupation": "HR",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.12,
+  "arousalLevel": 0.09,
+  "avatarType": "welfare"
+}

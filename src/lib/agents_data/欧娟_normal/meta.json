@@ -1,0 +1,13 @@
+{
+  "id": "agent_1880",
+  "name": "欧娟",
+  "realName": "欧娟",
+  "gender": "female",
+  "age": 27,
+  "location": "哈尔滨市",
+  "occupation": "客服",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.26,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1905",
+  "name": "张玥",
+  "realName": "张玥",
+  "gender": "female",
+  "age": 28,
+  "location": "济南市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.4,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

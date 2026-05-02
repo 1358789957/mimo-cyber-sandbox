@@ -1,0 +1,13 @@
+{
+  "id": "agent_1795",
+  "name": "凌青",
+  "realName": "凌青",
+  "gender": "female",
+  "age": 26,
+  "location": "绍兴市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.31,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

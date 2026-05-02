@@ -1,0 +1,13 @@
+{
+  "id": "agent_1358",
+  "name": "骆音",
+  "realName": "骆音",
+  "gender": "female",
+  "age": 50,
+  "location": "北京市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

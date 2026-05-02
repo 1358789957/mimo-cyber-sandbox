@@ -1,0 +1,13 @@
+{
+  "id": "agent_708",
+  "name": "童未",
+  "realName": "童未",
+  "gender": "female",
+  "age": 23,
+  "location": "南通市",
+  "occupation": "护士",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

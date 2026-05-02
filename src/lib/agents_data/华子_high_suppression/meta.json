@@ -1,0 +1,13 @@
+{
+  "id": "agent_995",
+  "name": "华子",
+  "realName": "华子",
+  "gender": "female",
+  "age": 39,
+  "location": "珠海市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_768",
+  "name": "田洁",
+  "realName": "田洁",
+  "gender": "female",
+  "age": 55,
+  "location": "乌鲁木齐市",
+  "occupation": "投资人",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

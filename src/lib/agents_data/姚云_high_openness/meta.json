@@ -1,0 +1,13 @@
+{
+  "id": "agent_296",
+  "name": "姚云",
+  "realName": "姚云",
+  "gender": "female",
+  "age": 23,
+  "location": "哈尔滨市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1063",
+  "name": "翁丹",
+  "realName": "翁丹",
+  "gender": "female",
+  "age": 51,
+  "location": "徐州市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

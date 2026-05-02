@@ -1,0 +1,13 @@
+{
+  "id": "agent_572",
+  "name": "池佳",
+  "realName": "池佳",
+  "gender": "female",
+  "age": 34,
+  "location": "泉州市",
+  "occupation": "客服",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.25,
+  "arousalLevel": 0.33,
+  "avatarType": "welfare"
+}

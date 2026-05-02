@@ -1,0 +1,13 @@
+{
+  "id": "agent_766",
+  "name": "陆南",
+  "realName": "陆南",
+  "gender": "female",
+  "age": 50,
+  "location": "贵阳市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

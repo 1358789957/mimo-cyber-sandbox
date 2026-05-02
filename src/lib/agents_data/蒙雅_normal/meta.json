@@ -1,0 +1,13 @@
+{
+  "id": "agent_757",
+  "name": "蒙雅",
+  "realName": "蒙雅",
+  "gender": "female",
+  "age": 29,
+  "location": "哈尔滨市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.23,
+  "avatarType": "normal"
+}

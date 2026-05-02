@@ -1,0 +1,13 @@
+{
+  "id": "agent_1752",
+  "name": "和南",
+  "realName": "和南",
+  "gender": "female",
+  "age": 45,
+  "location": "绍兴市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.22,
+  "avatarType": "high_openness"
+}

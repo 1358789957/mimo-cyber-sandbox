@@ -1,0 +1,13 @@
+{
+  "id": "agent_778",
+  "name": "乔雅",
+  "realName": "乔雅",
+  "gender": "female",
+  "age": 30,
+  "location": "兰州市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_266",
+  "name": "申夜",
+  "realName": "申夜",
+  "gender": "female",
+  "age": 51,
+  "location": "泉州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

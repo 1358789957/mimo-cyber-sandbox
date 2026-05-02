@@ -1,0 +1,13 @@
+{
+  "id": "agent_170",
+  "name": "栾语",
+  "realName": "栾语",
+  "gender": "female",
+  "age": 19,
+  "location": "哈尔滨市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.33,
+  "avatarType": "high_openness"
+}

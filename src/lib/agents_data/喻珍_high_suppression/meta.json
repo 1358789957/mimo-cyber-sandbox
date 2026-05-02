@@ -1,0 +1,13 @@
+{
+  "id": "agent_1965",
+  "name": "喻珍",
+  "realName": "喻珍",
+  "gender": "female",
+  "age": 51,
+  "location": "福州市",
+  "occupation": "医生",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

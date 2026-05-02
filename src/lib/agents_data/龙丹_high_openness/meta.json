@@ -1,0 +1,13 @@
+{
+  "id": "agent_1612",
+  "name": "龙丹",
+  "realName": "龙丹",
+  "gender": "female",
+  "age": 44,
+  "location": "台州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

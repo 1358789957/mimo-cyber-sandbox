@@ -1,0 +1,13 @@
+{
+  "id": "agent_449",
+  "name": "艾桂兰",
+  "realName": "艾桂兰",
+  "gender": "female",
+  "age": 50,
+  "location": "绍兴市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

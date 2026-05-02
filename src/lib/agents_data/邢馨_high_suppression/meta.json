@@ -1,0 +1,13 @@
+{
+  "id": "agent_1624",
+  "name": "邢馨",
+  "realName": "邢馨",
+  "gender": "female",
+  "age": 32,
+  "location": "昆明市",
+  "occupation": "美工",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

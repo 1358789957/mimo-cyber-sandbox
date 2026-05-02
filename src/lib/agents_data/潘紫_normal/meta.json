@@ -1,0 +1,13 @@
+{
+  "id": "agent_883",
+  "name": "潘紫",
+  "realName": "潘紫",
+  "gender": "female",
+  "age": 18,
+  "location": "金华市",
+  "occupation": "待业",
+  "opennessIndex": 0.67,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

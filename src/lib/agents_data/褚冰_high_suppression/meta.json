@@ -1,0 +1,13 @@
+{
+  "id": "agent_2",
+  "name": "褚冰",
+  "realName": "褚冰",
+  "gender": "female",
+  "age": 44,
+  "location": "郑州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

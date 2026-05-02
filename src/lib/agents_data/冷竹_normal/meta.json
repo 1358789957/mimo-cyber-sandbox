@@ -1,0 +1,13 @@
+{
+  "id": "agent_1887",
+  "name": "冷竹",
+  "realName": "冷竹",
+  "gender": "female",
+  "age": 28,
+  "location": "南宁市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.14,
+  "arousalLevel": 0.32,
+  "avatarType": "normal"
+}

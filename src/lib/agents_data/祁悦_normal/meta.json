@@ -1,0 +1,13 @@
+{
+  "id": "agent_1047",
+  "name": "祁悦",
+  "realName": "祁悦",
+  "gender": "female",
+  "age": 30,
+  "location": "济南市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.17,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.19,
+  "avatarType": "normal"
+}

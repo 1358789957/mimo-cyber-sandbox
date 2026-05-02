@@ -1,0 +1,13 @@
+{
+  "id": "agent_629",
+  "name": "倪秀珍",
+  "realName": "倪秀珍",
+  "gender": "female",
+  "age": 25,
+  "location": "珠海市",
+  "occupation": "客服",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.29,
+  "avatarType": "normal"
+}

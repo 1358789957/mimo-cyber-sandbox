@@ -1,0 +1,13 @@
+{
+  "id": "agent_80",
+  "name": "饶婷",
+  "realName": "饶婷",
+  "gender": "female",
+  "age": 37,
+  "location": "苏州市",
+  "occupation": "店长",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_355",
+  "name": "颜诗",
+  "realName": "颜诗",
+  "gender": "female",
+  "age": 48,
+  "location": "太原市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

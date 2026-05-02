@@ -1,0 +1,13 @@
+{
+  "id": "agent_1646",
+  "name": "尹慧",
+  "realName": "尹慧",
+  "gender": "female",
+  "age": 43,
+  "location": "贵阳市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

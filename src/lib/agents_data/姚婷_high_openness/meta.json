@@ -1,0 +1,13 @@
+{
+  "id": "agent_1126",
+  "name": "姚婷",
+  "realName": "姚婷",
+  "gender": "female",
+  "age": 40,
+  "location": "惠州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.22,
+  "avatarType": "high_openness"
+}

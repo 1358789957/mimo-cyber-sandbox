@@ -1,0 +1,13 @@
+{
+  "id": "agent_1030",
+  "name": "仲娟",
+  "realName": "仲娟",
+  "gender": "female",
+  "age": 44,
+  "location": "无锡市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

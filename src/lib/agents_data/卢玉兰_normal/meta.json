@@ -1,0 +1,13 @@
+{
+  "id": "agent_956",
+  "name": "卢玉兰",
+  "realName": "卢玉兰",
+  "gender": "female",
+  "age": 25,
+  "location": "长沙市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_281",
+  "name": "鲁兮",
+  "realName": "鲁兮",
+  "gender": "female",
+  "age": 46,
+  "location": "兰州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

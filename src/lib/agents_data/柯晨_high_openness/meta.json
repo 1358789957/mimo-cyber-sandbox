@@ -1,0 +1,13 @@
+{
+  "id": "agent_1979",
+  "name": "柯晨",
+  "realName": "柯晨",
+  "gender": "female",
+  "age": 46,
+  "location": "广州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1851",
+  "name": "易子",
+  "realName": "易子",
+  "gender": "female",
+  "age": 27,
+  "location": "珠海市",
+  "occupation": "策划",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

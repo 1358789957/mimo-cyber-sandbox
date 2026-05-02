@@ -1,0 +1,13 @@
+{
+  "id": "agent_295",
+  "name": "桂秋",
+  "realName": "桂秋",
+  "gender": "female",
+  "age": 33,
+  "location": "绍兴市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.08,
+  "suppressionIndex": 0.05,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1864",
+  "name": "邹诗",
+  "realName": "邹诗",
+  "gender": "female",
+  "age": 24,
+  "location": "佛山市",
+  "occupation": "策划",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

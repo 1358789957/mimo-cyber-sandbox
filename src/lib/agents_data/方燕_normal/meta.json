@@ -1,0 +1,13 @@
+{
+  "id": "agent_1849",
+  "name": "方燕",
+  "realName": "方燕",
+  "gender": "female",
+  "age": 18,
+  "location": "宁波市",
+  "occupation": "在校生",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.03,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

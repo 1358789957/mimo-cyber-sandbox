@@ -1,0 +1,13 @@
+{
+  "id": "agent_178",
+  "name": "殷彩霞",
+  "realName": "殷彩霞",
+  "gender": "female",
+  "age": 23,
+  "location": "贵阳市",
+  "occupation": "HR",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

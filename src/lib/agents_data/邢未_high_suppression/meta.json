@@ -1,0 +1,13 @@
+{
+  "id": "agent_1593",
+  "name": "邢未",
+  "realName": "邢未",
+  "gender": "female",
+  "age": 22,
+  "location": "青岛市",
+  "occupation": "在校生",
+  "opennessIndex": 0.35,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1829",
+  "name": "单念",
+  "realName": "单念",
+  "gender": "female",
+  "age": 36,
+  "location": "哈尔滨市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

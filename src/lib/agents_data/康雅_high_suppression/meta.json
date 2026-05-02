@@ -1,0 +1,13 @@
+{
+  "id": "agent_98",
+  "name": "康雅",
+  "realName": "康雅",
+  "gender": "female",
+  "age": 36,
+  "location": "烟台市",
+  "occupation": "店长",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

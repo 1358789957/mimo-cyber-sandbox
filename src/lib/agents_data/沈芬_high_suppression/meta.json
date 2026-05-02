@@ -1,0 +1,13 @@
+{
+  "id": "agent_1005",
+  "name": "沈芬",
+  "realName": "沈芬",
+  "gender": "female",
+  "age": 45,
+  "location": "济南市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

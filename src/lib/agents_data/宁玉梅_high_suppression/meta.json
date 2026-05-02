@@ -1,0 +1,13 @@
+{
+  "id": "agent_174",
+  "name": "宁玉梅",
+  "realName": "宁玉梅",
+  "gender": "female",
+  "age": 37,
+  "location": "成都市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.82,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

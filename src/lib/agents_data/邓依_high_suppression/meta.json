@@ -1,0 +1,13 @@
+{
+  "id": "agent_1518",
+  "name": "邓依",
+  "realName": "邓依",
+  "gender": "female",
+  "age": 31,
+  "location": "台州市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.46,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

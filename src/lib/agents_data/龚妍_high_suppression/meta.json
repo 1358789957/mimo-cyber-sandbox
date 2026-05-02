@@ -1,0 +1,13 @@
+{
+  "id": "agent_823",
+  "name": "龚妍",
+  "realName": "龚妍",
+  "gender": "female",
+  "age": 55,
+  "location": "贵阳市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

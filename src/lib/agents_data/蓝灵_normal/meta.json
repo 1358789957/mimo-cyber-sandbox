@@ -1,0 +1,13 @@
+{
+  "id": "agent_181",
+  "name": "蓝灵",
+  "realName": "蓝灵",
+  "gender": "female",
+  "age": 20,
+  "location": "南京市",
+  "occupation": "在校生",
+  "opennessIndex": 0.28,
+  "suppressionIndex": 0.23,
+  "arousalLevel": 0.26,
+  "avatarType": "normal"
+}

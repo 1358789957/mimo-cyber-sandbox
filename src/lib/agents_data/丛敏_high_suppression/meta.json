@@ -1,0 +1,13 @@
+{
+  "id": "agent_149",
+  "name": "丛敏",
+  "realName": "丛敏",
+  "gender": "female",
+  "age": 55,
+  "location": "重庆市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_113",
+  "name": "简雪",
+  "realName": "简雪",
+  "gender": "female",
+  "age": 41,
+  "location": "泉州市",
+  "occupation": "医生",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.11,
+  "avatarType": "high_openness"
+}

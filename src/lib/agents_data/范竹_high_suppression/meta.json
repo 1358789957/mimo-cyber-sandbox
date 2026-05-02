@@ -1,0 +1,13 @@
+{
+  "id": "agent_1702",
+  "name": "范竹",
+  "realName": "范竹",
+  "gender": "female",
+  "age": 48,
+  "location": "南京市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

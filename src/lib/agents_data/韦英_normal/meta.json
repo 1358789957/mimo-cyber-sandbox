@@ -1,0 +1,13 @@
+{
+  "id": "agent_1946",
+  "name": "韦英",
+  "realName": "韦英",
+  "gender": "female",
+  "age": 24,
+  "location": "南通市",
+  "occupation": "程序员",
+  "opennessIndex": 0.41,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

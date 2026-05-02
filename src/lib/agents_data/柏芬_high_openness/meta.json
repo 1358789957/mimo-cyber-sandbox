@@ -1,0 +1,13 @@
+{
+  "id": "agent_471",
+  "name": "柏芬",
+  "realName": "柏芬",
+  "gender": "female",
+  "age": 46,
+  "location": "哈尔滨市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

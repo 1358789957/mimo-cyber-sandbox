@@ -1,0 +1,13 @@
+{
+  "id": "agent_1470",
+  "name": "任婷",
+  "realName": "任婷",
+  "gender": "female",
+  "age": 48,
+  "location": "厦门市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

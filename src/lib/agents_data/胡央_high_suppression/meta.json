@@ -1,0 +1,13 @@
+{
+  "id": "agent_1482",
+  "name": "胡央",
+  "realName": "胡央",
+  "gender": "female",
+  "age": 43,
+  "location": "济南市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

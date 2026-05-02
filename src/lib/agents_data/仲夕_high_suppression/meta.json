@@ -1,0 +1,13 @@
+{
+  "id": "agent_1569",
+  "name": "仲夕",
+  "realName": "仲夕",
+  "gender": "female",
+  "age": 51,
+  "location": "徐州市",
+  "occupation": "医生",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

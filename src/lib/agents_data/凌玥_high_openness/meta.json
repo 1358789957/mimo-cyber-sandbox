@@ -1,0 +1,13 @@
+{
+  "id": "agent_1535",
+  "name": "凌玥",
+  "realName": "凌玥",
+  "gender": "female",
+  "age": 27,
+  "location": "南京市",
+  "occupation": "客服",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_129",
+  "name": "祁如",
+  "realName": "祁如",
+  "gender": "female",
+  "age": 47,
+  "location": "常州市",
+  "occupation": "店长",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

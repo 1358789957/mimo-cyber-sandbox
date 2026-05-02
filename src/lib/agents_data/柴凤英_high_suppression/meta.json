@@ -1,0 +1,13 @@
+{
+  "id": "agent_354",
+  "name": "柴凤英",
+  "realName": "柴凤英",
+  "gender": "female",
+  "age": 21,
+  "location": "温州市",
+  "occupation": "待业",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

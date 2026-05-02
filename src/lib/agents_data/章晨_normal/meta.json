@@ -1,0 +1,13 @@
+{
+  "id": "agent_415",
+  "name": "章晨",
+  "realName": "章晨",
+  "gender": "female",
+  "age": 32,
+  "location": "宁波市",
+  "occupation": "客服",
+  "opennessIndex": 0.08,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

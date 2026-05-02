@@ -1,0 +1,13 @@
+{
+  "id": "agent_126",
+  "name": "方南",
+  "realName": "方南",
+  "gender": "female",
+  "age": 45,
+  "location": "绍兴市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

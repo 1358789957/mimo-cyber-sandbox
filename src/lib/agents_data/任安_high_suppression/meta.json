@@ -1,0 +1,13 @@
+{
+  "id": "agent_1708",
+  "name": "任安",
+  "realName": "任安",
+  "gender": "female",
+  "age": 30,
+  "location": "南通市",
+  "occupation": "会计",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

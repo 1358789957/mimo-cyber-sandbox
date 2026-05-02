@@ -1,0 +1,13 @@
+{
+  "id": "agent_1104",
+  "name": "罗晶",
+  "realName": "罗晶",
+  "gender": "female",
+  "age": 39,
+  "location": "嘉兴市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.29,
+  "avatarType": "high_openness"
+}

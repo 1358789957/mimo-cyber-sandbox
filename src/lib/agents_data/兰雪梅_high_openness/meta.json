@@ -1,0 +1,13 @@
+{
+  "id": "agent_121",
+  "name": "兰雪梅",
+  "realName": "兰雪梅",
+  "gender": "female",
+  "age": 45,
+  "location": "烟台市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

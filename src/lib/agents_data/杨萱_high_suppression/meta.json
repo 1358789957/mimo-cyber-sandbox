@@ -1,0 +1,13 @@
+{
+  "id": "agent_227",
+  "name": "杨萱",
+  "realName": "杨萱",
+  "gender": "female",
+  "age": 37,
+  "location": "深圳市",
+  "occupation": "医生",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1762",
+  "name": "沈海燕",
+  "realName": "沈海燕",
+  "gender": "female",
+  "age": 35,
+  "location": "温州市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

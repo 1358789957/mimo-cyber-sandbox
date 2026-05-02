@@ -1,0 +1,13 @@
+{
+  "id": "agent_1984",
+  "name": "虞桂兰",
+  "realName": "虞桂兰",
+  "gender": "female",
+  "age": 55,
+  "location": "济南市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

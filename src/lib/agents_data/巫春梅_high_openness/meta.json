@@ -1,0 +1,13 @@
+{
+  "id": "agent_1445",
+  "name": "巫春梅",
+  "realName": "巫春梅",
+  "gender": "female",
+  "age": 42,
+  "location": "南通市",
+  "occupation": "投资人",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

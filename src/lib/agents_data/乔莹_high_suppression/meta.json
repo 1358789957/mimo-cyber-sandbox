@@ -1,0 +1,13 @@
+{
+  "id": "agent_1493",
+  "name": "乔莹",
+  "realName": "乔莹",
+  "gender": "female",
+  "age": 41,
+  "location": "绍兴市",
+  "occupation": "医生",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

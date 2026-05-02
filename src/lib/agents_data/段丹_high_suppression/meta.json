@@ -1,0 +1,13 @@
+{
+  "id": "agent_1956",
+  "name": "段丹",
+  "realName": "段丹",
+  "gender": "female",
+  "age": 53,
+  "location": "济南市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

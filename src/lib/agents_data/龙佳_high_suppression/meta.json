@@ -1,0 +1,13 @@
+{
+  "id": "agent_1871",
+  "name": "龙佳",
+  "realName": "龙佳",
+  "gender": "female",
+  "age": 53,
+  "location": "乌鲁木齐市",
+  "occupation": "投资人",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1661",
+  "name": "宋丽",
+  "realName": "宋丽",
+  "gender": "female",
+  "age": 52,
+  "location": "太原市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

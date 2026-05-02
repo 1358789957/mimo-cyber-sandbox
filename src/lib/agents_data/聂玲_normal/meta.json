@@ -1,0 +1,13 @@
+{
+  "id": "agent_197",
+  "name": "聂玲",
+  "realName": "聂玲",
+  "gender": "female",
+  "age": 55,
+  "location": "沈阳市",
+  "occupation": "医生",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

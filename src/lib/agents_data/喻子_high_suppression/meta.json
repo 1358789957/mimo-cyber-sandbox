@@ -1,0 +1,13 @@
+{
+  "id": "agent_343",
+  "name": "喻子",
+  "realName": "喻子",
+  "gender": "female",
+  "age": 35,
+  "location": "长春市",
+  "occupation": "幼师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

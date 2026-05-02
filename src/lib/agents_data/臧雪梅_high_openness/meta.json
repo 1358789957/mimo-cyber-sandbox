@@ -1,0 +1,13 @@
+{
+  "id": "agent_1719",
+  "name": "臧雪梅",
+  "realName": "臧雪梅",
+  "gender": "female",
+  "age": 53,
+  "location": "郑州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_582",
+  "name": "凌霞",
+  "realName": "凌霞",
+  "gender": "female",
+  "age": 35,
+  "location": "徐州市",
+  "occupation": "策划",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

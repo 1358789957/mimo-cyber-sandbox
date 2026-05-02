@@ -1,0 +1,13 @@
+{
+  "id": "agent_1736",
+  "name": "耿星",
+  "realName": "耿星",
+  "gender": "female",
+  "age": 24,
+  "location": "兰州市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

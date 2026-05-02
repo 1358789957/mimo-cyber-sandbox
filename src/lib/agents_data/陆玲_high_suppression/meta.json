@@ -1,0 +1,13 @@
+{
+  "id": "agent_1834",
+  "name": "陆玲",
+  "realName": "陆玲",
+  "gender": "female",
+  "age": 54,
+  "location": "台州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

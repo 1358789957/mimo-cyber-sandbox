@@ -1,0 +1,13 @@
+{
+  "id": "agent_1440",
+  "name": "钟夕",
+  "realName": "钟夕",
+  "gender": "female",
+  "age": 48,
+  "location": "乌鲁木齐市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

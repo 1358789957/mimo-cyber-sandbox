@@ -1,0 +1,13 @@
+{
+  "id": "agent_581",
+  "name": "孟菲",
+  "realName": "孟菲",
+  "gender": "female",
+  "age": 38,
+  "location": "上海市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

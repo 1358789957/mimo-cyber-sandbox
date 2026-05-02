@@ -1,0 +1,13 @@
+{
+  "id": "agent_781",
+  "name": "巩敏",
+  "realName": "巩敏",
+  "gender": "female",
+  "age": 38,
+  "location": "广州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.1,
+  "avatarType": "normal"
+}

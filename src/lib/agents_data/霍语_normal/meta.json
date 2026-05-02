@@ -1,0 +1,13 @@
+{
+  "id": "agent_1876",
+  "name": "霍语",
+  "realName": "霍语",
+  "gender": "female",
+  "age": 33,
+  "location": "南宁市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.09,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

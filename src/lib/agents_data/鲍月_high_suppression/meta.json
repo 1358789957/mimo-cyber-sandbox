@@ -1,0 +1,13 @@
+{
+  "id": "agent_1246",
+  "name": "鲍月",
+  "realName": "鲍月",
+  "gender": "female",
+  "age": 50,
+  "location": "沈阳市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

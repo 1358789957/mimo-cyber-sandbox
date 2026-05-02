@@ -1,0 +1,13 @@
+{
+  "id": "agent_106",
+  "name": "党夕",
+  "realName": "党夕",
+  "gender": "female",
+  "age": 55,
+  "location": "泉州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

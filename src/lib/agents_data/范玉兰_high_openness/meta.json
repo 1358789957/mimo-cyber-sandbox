@@ -1,0 +1,13 @@
+{
+  "id": "agent_1980",
+  "name": "范玉兰",
+  "realName": "范玉兰",
+  "gender": "female",
+  "age": 28,
+  "location": "广州市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

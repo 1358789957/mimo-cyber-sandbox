@@ -1,0 +1,13 @@
+{
+  "id": "agent_1200",
+  "name": "刘月",
+  "realName": "刘月",
+  "gender": "female",
+  "age": 33,
+  "location": "南昌市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.03,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

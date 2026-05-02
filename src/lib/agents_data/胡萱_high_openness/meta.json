@@ -1,0 +1,13 @@
+{
+  "id": "agent_1106",
+  "name": "胡萱",
+  "realName": "胡萱",
+  "gender": "female",
+  "age": 43,
+  "location": "北京市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

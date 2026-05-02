@@ -1,0 +1,13 @@
+{
+  "id": "agent_1476",
+  "name": "宫芳",
+  "realName": "宫芳",
+  "gender": "female",
+  "age": 32,
+  "location": "长沙市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.47,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

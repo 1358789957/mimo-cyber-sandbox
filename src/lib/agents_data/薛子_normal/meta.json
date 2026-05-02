@@ -1,0 +1,13 @@
+{
+  "id": "agent_1244",
+  "name": "薛子",
+  "realName": "薛子",
+  "gender": "female",
+  "age": 22,
+  "location": "深圳市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.07,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

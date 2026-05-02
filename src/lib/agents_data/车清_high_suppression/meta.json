@@ -1,0 +1,13 @@
+{
+  "id": "agent_36",
+  "name": "车清",
+  "realName": "车清",
+  "gender": "female",
+  "age": 48,
+  "location": "温州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

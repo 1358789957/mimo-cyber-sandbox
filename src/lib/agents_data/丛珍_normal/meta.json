@@ -1,0 +1,13 @@
+{
+  "id": "agent_188",
+  "name": "丛珍",
+  "realName": "丛珍",
+  "gender": "female",
+  "age": 30,
+  "location": "东莞市",
+  "occupation": "程序员",
+  "opennessIndex": 0.36,
+  "suppressionIndex": 0.1,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

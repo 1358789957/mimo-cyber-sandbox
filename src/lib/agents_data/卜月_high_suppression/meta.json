@@ -1,0 +1,13 @@
+{
+  "id": "agent_1",
+  "name": "卜月",
+  "realName": "卜月",
+  "gender": "female",
+  "age": 51,
+  "location": "嘉兴市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

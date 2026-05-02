@@ -1,0 +1,13 @@
+{
+  "id": "agent_1294",
+  "name": "宋莹",
+  "realName": "宋莹",
+  "gender": "female",
+  "age": 44,
+  "location": "广州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.01,
+  "avatarType": "high_openness"
+}

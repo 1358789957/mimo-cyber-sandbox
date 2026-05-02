@@ -1,0 +1,13 @@
+{
+  "id": "agent_546",
+  "name": "闵梦",
+  "realName": "闵梦",
+  "gender": "female",
+  "age": 22,
+  "location": "烟台市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.23,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1668",
+  "name": "孔玉英",
+  "realName": "孔玉英",
+  "gender": "female",
+  "age": 42,
+  "location": "北京市",
+  "occupation": "投资人",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.21,
+  "avatarType": "normal"
+}

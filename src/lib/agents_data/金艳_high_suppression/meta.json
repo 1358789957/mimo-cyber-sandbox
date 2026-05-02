@@ -1,0 +1,13 @@
+{
+  "id": "agent_1403",
+  "name": "金艳",
+  "realName": "金艳",
+  "gender": "female",
+  "age": 22,
+  "location": "常州市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

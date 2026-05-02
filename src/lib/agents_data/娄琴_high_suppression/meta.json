@@ -1,0 +1,13 @@
+{
+  "id": "agent_1262",
+  "name": "娄琴",
+  "realName": "娄琴",
+  "gender": "female",
+  "age": 37,
+  "location": "上海市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0,
+  "avatarType": "high_suppression"
+}

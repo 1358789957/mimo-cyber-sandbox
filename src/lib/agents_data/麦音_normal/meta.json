@@ -1,0 +1,13 @@
+{
+  "id": "agent_1605",
+  "name": "麦音",
+  "realName": "麦音",
+  "gender": "female",
+  "age": 18,
+  "location": "嘉兴市",
+  "occupation": "在校生",
+  "opennessIndex": 0.46,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

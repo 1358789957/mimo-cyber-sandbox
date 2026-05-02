@@ -1,0 +1,13 @@
+{
+  "id": "agent_633",
+  "name": "宁颖",
+  "realName": "宁颖",
+  "gender": "female",
+  "age": 47,
+  "location": "佛山市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

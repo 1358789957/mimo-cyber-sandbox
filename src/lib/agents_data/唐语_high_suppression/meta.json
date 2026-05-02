@@ -1,0 +1,13 @@
+{
+  "id": "agent_1321",
+  "name": "唐语",
+  "realName": "唐语",
+  "gender": "female",
+  "age": 47,
+  "location": "中山市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

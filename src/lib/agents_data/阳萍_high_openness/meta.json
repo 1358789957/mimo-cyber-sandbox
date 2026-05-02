@@ -1,0 +1,13 @@
+{
+  "id": "agent_1000",
+  "name": "阳萍",
+  "realName": "阳萍",
+  "gender": "female",
+  "age": 50,
+  "location": "长春市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

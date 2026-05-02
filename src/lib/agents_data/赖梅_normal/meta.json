@@ -1,0 +1,13 @@
+{
+  "id": "agent_252",
+  "name": "赖梅",
+  "realName": "赖梅",
+  "gender": "female",
+  "age": 25,
+  "location": "南宁市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.55,
+  "suppressionIndex": 0.58,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

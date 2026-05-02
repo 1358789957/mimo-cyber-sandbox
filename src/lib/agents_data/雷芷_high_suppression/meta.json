@@ -1,0 +1,13 @@
+{
+  "id": "agent_120",
+  "name": "雷芷",
+  "realName": "雷芷",
+  "gender": "female",
+  "age": 49,
+  "location": "烟台市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

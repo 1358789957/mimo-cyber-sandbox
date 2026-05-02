@@ -1,0 +1,13 @@
+{
+  "id": "agent_461",
+  "name": "蒙颖",
+  "realName": "蒙颖",
+  "gender": "female",
+  "age": 25,
+  "location": "兰州市",
+  "occupation": "美工",
+  "opennessIndex": 0.06,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

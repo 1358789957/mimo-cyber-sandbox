@@ -1,0 +1,13 @@
+{
+  "id": "agent_536",
+  "name": "伍欢",
+  "realName": "伍欢",
+  "gender": "female",
+  "age": 45,
+  "location": "珠海市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

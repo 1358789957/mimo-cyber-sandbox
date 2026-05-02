@@ -1,0 +1,13 @@
+{
+  "id": "agent_534",
+  "name": "乔颖",
+  "realName": "乔颖",
+  "gender": "female",
+  "age": 31,
+  "location": "烟台市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

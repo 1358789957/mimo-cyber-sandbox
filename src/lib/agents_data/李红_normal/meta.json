@@ -1,0 +1,13 @@
+{
+  "id": "agent_654",
+  "name": "李红",
+  "realName": "李红",
+  "gender": "female",
+  "age": 23,
+  "location": "成都市",
+  "occupation": "HR",
+  "opennessIndex": 0.14,
+  "suppressionIndex": 0.23,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

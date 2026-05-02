@@ -1,0 +1,13 @@
+{
+  "id": "agent_1305",
+  "name": "仲语",
+  "realName": "仲语",
+  "gender": "female",
+  "age": 53,
+  "location": "海口市",
+  "occupation": "投资人",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

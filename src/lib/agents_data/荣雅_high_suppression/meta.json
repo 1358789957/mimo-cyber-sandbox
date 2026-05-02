@@ -1,0 +1,13 @@
+{
+  "id": "agent_1484",
+  "name": "荣雅",
+  "realName": "荣雅",
+  "gender": "female",
+  "age": 54,
+  "location": "兰州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

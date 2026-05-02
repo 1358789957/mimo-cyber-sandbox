@@ -1,0 +1,13 @@
+{
+  "id": "agent_1974",
+  "name": "尤青",
+  "realName": "尤青",
+  "gender": "female",
+  "age": 36,
+  "location": "台州市",
+  "occupation": "店长",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.3,
+  "avatarType": "high_openness"
+}

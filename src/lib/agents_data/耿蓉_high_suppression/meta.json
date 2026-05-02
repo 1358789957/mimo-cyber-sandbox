@@ -1,0 +1,13 @@
+{
+  "id": "agent_1018",
+  "name": "耿蓉",
+  "realName": "耿蓉",
+  "gender": "female",
+  "age": 43,
+  "location": "石家庄市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

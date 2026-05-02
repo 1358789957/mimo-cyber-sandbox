@@ -1,0 +1,13 @@
+{
+  "id": "agent_1633",
+  "name": "包萍",
+  "realName": "包萍",
+  "gender": "female",
+  "age": 50,
+  "location": "长春市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

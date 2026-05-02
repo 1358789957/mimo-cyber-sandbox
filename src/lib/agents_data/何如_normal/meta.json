@@ -1,0 +1,13 @@
+{
+  "id": "agent_1791",
+  "name": "何如",
+  "realName": "何如",
+  "gender": "female",
+  "age": 20,
+  "location": "北京市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.32,
+  "avatarType": "normal"
+}

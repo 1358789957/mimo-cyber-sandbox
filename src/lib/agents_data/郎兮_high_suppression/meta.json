@@ -1,0 +1,13 @@
+{
+  "id": "agent_996",
+  "name": "郎兮",
+  "realName": "郎兮",
+  "gender": "female",
+  "age": 38,
+  "location": "厦门市",
+  "occupation": "店长",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

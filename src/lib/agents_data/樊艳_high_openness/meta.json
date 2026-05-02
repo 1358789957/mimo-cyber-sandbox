@@ -1,0 +1,13 @@
+{
+  "id": "agent_1490",
+  "name": "樊艳",
+  "realName": "樊艳",
+  "gender": "female",
+  "age": 22,
+  "location": "泉州市",
+  "occupation": "实习生",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

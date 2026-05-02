@@ -1,0 +1,13 @@
+{
+  "id": "agent_871",
+  "name": "苑灵",
+  "realName": "苑灵",
+  "gender": "female",
+  "age": 33,
+  "location": "上海市",
+  "occupation": "护士",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.26,
+  "arousalLevel": 0.06,
+  "avatarType": "welfare"
+}

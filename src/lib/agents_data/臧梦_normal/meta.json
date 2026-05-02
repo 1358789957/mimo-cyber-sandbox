@@ -1,0 +1,13 @@
+{
+  "id": "agent_358",
+  "name": "臧梦",
+  "realName": "臧梦",
+  "gender": "female",
+  "age": 26,
+  "location": "北京市",
+  "occupation": "会计",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_881",
+  "name": "解珍",
+  "realName": "解珍",
+  "gender": "female",
+  "age": 20,
+  "location": "昆明市",
+  "occupation": "学生",
+  "opennessIndex": 0.08,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

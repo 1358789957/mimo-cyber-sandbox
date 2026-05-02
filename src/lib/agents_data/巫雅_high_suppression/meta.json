@@ -1,0 +1,13 @@
+{
+  "id": "agent_472",
+  "name": "巫雅",
+  "realName": "巫雅",
+  "gender": "female",
+  "age": 50,
+  "location": "太原市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

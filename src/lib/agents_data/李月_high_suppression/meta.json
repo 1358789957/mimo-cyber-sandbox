@@ -1,0 +1,13 @@
+{
+  "id": "agent_1664",
+  "name": "李月",
+  "realName": "李月",
+  "gender": "female",
+  "age": 42,
+  "location": "西安市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

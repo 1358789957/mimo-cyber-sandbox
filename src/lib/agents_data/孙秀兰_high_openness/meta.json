@@ -1,0 +1,13 @@
+{
+  "id": "agent_1883",
+  "name": "孙秀兰",
+  "realName": "孙秀兰",
+  "gender": "female",
+  "age": 45,
+  "location": "厦门市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.24,
+  "avatarType": "high_openness"
+}

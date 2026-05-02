@@ -1,0 +1,13 @@
+{
+  "id": "agent_464",
+  "name": "常红",
+  "realName": "常红",
+  "gender": "female",
+  "age": 29,
+  "location": "天津市",
+  "occupation": "销售",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.23,
+  "avatarType": "normal"
+}

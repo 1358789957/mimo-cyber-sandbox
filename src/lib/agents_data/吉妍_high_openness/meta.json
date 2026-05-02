@@ -1,0 +1,13 @@
+{
+  "id": "agent_1437",
+  "name": "吉妍",
+  "realName": "吉妍",
+  "gender": "female",
+  "age": 49,
+  "location": "中山市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

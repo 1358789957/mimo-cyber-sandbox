@@ -1,0 +1,13 @@
+{
+  "id": "agent_1509",
+  "name": "柏春梅",
+  "realName": "柏春梅",
+  "gender": "female",
+  "age": 24,
+  "location": "徐州市",
+  "occupation": "护士",
+  "opennessIndex": 0.38,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

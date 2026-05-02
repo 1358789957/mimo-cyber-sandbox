@@ -1,0 +1,13 @@
+{
+  "id": "agent_207",
+  "name": "谷燕",
+  "realName": "谷燕",
+  "gender": "female",
+  "age": 26,
+  "location": "中山市",
+  "occupation": "文案",
+  "opennessIndex": 0.39,
+  "suppressionIndex": 0.18,
+  "arousalLevel": 0.23,
+  "avatarType": "normal"
+}

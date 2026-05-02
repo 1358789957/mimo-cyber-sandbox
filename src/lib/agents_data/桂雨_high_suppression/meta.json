@@ -1,0 +1,13 @@
+{
+  "id": "agent_1895",
+  "name": "桂雨",
+  "realName": "桂雨",
+  "gender": "female",
+  "age": 32,
+  "location": "福州市",
+  "occupation": "护士",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

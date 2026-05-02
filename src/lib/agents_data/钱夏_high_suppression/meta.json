@@ -1,0 +1,13 @@
+{
+  "id": "agent_72",
+  "name": "钱夏",
+  "realName": "钱夏",
+  "gender": "female",
+  "age": 31,
+  "location": "绍兴市",
+  "occupation": "程序员",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

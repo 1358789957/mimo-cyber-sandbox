@@ -1,0 +1,13 @@
+{
+  "id": "agent_1564",
+  "name": "余玉梅",
+  "realName": "余玉梅",
+  "gender": "female",
+  "age": 30,
+  "location": "北京市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

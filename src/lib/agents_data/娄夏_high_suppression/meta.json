@@ -1,0 +1,13 @@
+{
+  "id": "agent_947",
+  "name": "娄夏",
+  "realName": "娄夏",
+  "gender": "female",
+  "age": 30,
+  "location": "杭州市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.17,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

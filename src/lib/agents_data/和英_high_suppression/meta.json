@@ -1,0 +1,13 @@
+{
+  "id": "agent_803",
+  "name": "和英",
+  "realName": "和英",
+  "gender": "female",
+  "age": 18,
+  "location": "东莞市",
+  "occupation": "在校生",
+  "opennessIndex": 0.47,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

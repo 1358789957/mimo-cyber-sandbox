@@ -1,0 +1,13 @@
+{
+  "id": "agent_1879",
+  "name": "和婷",
+  "realName": "和婷",
+  "gender": "female",
+  "age": 20,
+  "location": "杭州市",
+  "occupation": "学生",
+  "opennessIndex": 0.31,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

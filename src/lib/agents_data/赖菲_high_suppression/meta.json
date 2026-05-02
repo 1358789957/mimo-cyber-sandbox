@@ -1,0 +1,13 @@
+{
+  "id": "agent_904",
+  "name": "赖菲",
+  "realName": "赖菲",
+  "gender": "female",
+  "age": 24,
+  "location": "宁波市",
+  "occupation": "程序员",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_119",
+  "name": "邓亦",
+  "realName": "邓亦",
+  "gender": "female",
+  "age": 19,
+  "location": "沈阳市",
+  "occupation": "学生",
+  "opennessIndex": 0.31,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

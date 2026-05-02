@@ -1,0 +1,13 @@
+{
+  "id": "agent_1084",
+  "name": "冉婷",
+  "realName": "冉婷",
+  "gender": "female",
+  "age": 36,
+  "location": "乌鲁木齐市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

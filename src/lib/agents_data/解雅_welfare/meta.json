@@ -1,0 +1,13 @@
+{
+  "id": "agent_24",
+  "name": "解雅",
+  "realName": "解雅",
+  "gender": "female",
+  "age": 30,
+  "location": "南京市",
+  "occupation": "会计",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.28,
+  "avatarType": "welfare"
+}

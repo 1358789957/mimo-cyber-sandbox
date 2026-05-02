@@ -1,0 +1,13 @@
+{
+  "id": "agent_1412",
+  "name": "车南",
+  "realName": "车南",
+  "gender": "female",
+  "age": 47,
+  "location": "温州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

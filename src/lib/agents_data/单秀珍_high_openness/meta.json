@@ -1,0 +1,13 @@
+{
+  "id": "agent_405",
+  "name": "单秀珍",
+  "realName": "单秀珍",
+  "gender": "female",
+  "age": 37,
+  "location": "北京市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.31,
+  "avatarType": "high_openness"
+}

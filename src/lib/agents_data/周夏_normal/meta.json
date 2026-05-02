@@ -1,0 +1,13 @@
+{
+  "id": "agent_150",
+  "name": "周夏",
+  "realName": "周夏",
+  "gender": "female",
+  "age": 31,
+  "location": "福州市",
+  "occupation": "文案",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.32,
+  "avatarType": "normal"
+}

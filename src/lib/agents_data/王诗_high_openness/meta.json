@@ -1,0 +1,13 @@
+{
+  "id": "agent_1696",
+  "name": "王诗",
+  "realName": "王诗",
+  "gender": "female",
+  "age": 47,
+  "location": "嘉兴市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.39,
+  "avatarType": "high_openness"
+}

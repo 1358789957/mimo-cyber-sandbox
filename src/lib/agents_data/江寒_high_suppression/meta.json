@@ -1,0 +1,13 @@
+{
+  "id": "agent_1944",
+  "name": "江寒",
+  "realName": "江寒",
+  "gender": "female",
+  "age": 32,
+  "location": "宁波市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

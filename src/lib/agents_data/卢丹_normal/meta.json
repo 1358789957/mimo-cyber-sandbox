@@ -1,0 +1,13 @@
+{
+  "id": "agent_652",
+  "name": "卢丹",
+  "realName": "卢丹",
+  "gender": "female",
+  "age": 24,
+  "location": "长沙市",
+  "occupation": "文案",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.02,
+  "avatarType": "normal"
+}

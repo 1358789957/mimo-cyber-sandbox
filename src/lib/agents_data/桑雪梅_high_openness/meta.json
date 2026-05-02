@@ -1,0 +1,13 @@
+{
+  "id": "agent_1863",
+  "name": "桑雪梅",
+  "realName": "桑雪梅",
+  "gender": "female",
+  "age": 50,
+  "location": "东莞市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.05,
+  "avatarType": "high_openness"
+}

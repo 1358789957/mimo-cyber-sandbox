@@ -1,0 +1,13 @@
+{
+  "id": "agent_1179",
+  "name": "瞿玉珍",
+  "realName": "瞿玉珍",
+  "gender": "female",
+  "age": 35,
+  "location": "天津市",
+  "occupation": "美工",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_9",
+  "name": "段心",
+  "realName": "段心",
+  "gender": "female",
+  "age": 41,
+  "location": "温州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

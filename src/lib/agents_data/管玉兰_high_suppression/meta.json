@@ -1,0 +1,13 @@
+{
+  "id": "agent_1578",
+  "name": "管玉兰",
+  "realName": "管玉兰",
+  "gender": "female",
+  "age": 24,
+  "location": "成都市",
+  "occupation": "幼师",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

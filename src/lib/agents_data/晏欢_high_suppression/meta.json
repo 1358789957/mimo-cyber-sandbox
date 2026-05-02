@@ -1,0 +1,13 @@
+{
+  "id": "agent_1367",
+  "name": "晏欢",
+  "realName": "晏欢",
+  "gender": "female",
+  "age": 25,
+  "location": "石家庄市",
+  "occupation": "HR",
+  "opennessIndex": 0.2,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

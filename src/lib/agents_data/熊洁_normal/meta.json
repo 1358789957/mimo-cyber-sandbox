@@ -1,0 +1,13 @@
+{
+  "id": "agent_1787",
+  "name": "熊洁",
+  "realName": "熊洁",
+  "gender": "female",
+  "age": 26,
+  "location": "中山市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.19,
+  "suppressionIndex": 0.05,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

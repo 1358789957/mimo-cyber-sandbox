@@ -1,0 +1,13 @@
+{
+  "id": "agent_1147",
+  "name": "葛敏",
+  "realName": "葛敏",
+  "gender": "female",
+  "age": 46,
+  "location": "无锡市",
+  "occupation": "投资人",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

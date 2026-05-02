@@ -1,0 +1,13 @@
+{
+  "id": "agent_780",
+  "name": "蒙雨",
+  "realName": "蒙雨",
+  "gender": "female",
+  "age": 36,
+  "location": "南昌市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.13,
+  "avatarType": "high_openness"
+}

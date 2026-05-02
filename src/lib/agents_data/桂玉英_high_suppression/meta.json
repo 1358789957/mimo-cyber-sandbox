@@ -1,0 +1,13 @@
+{
+  "id": "agent_1690",
+  "name": "桂玉英",
+  "realName": "桂玉英",
+  "gender": "female",
+  "age": 41,
+  "location": "惠州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

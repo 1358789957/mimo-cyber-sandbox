@@ -1,0 +1,13 @@
+{
+  "id": "agent_1198",
+  "name": "迟琴",
+  "realName": "迟琴",
+  "gender": "female",
+  "age": 37,
+  "location": "南昌市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_357",
+  "name": "武依",
+  "realName": "武依",
+  "gender": "female",
+  "age": 39,
+  "location": "东莞市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

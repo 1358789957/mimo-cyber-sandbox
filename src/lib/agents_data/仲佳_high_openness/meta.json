@@ -1,0 +1,13 @@
+{
+  "id": "agent_1697",
+  "name": "仲佳",
+  "realName": "仲佳",
+  "gender": "female",
+  "age": 54,
+  "location": "海口市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.23,
+  "avatarType": "high_openness"
+}

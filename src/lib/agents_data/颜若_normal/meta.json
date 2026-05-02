@@ -1,0 +1,13 @@
+{
+  "id": "agent_222",
+  "name": "颜若",
+  "realName": "颜若",
+  "gender": "female",
+  "age": 19,
+  "location": "泉州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.48,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

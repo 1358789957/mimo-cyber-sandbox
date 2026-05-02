@@ -1,0 +1,13 @@
+{
+  "id": "agent_341",
+  "name": "庄萍",
+  "realName": "庄萍",
+  "gender": "female",
+  "age": 19,
+  "location": "金华市",
+  "occupation": "学生",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.27,
+  "arousalLevel": 0.25,
+  "avatarType": "normal"
+}

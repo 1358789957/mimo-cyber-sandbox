@@ -1,0 +1,13 @@
+{
+  "id": "agent_848",
+  "name": "秦玥",
+  "realName": "秦玥",
+  "gender": "female",
+  "age": 45,
+  "location": "合肥市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.11,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_353",
+  "name": "缪灵",
+  "realName": "缪灵",
+  "gender": "female",
+  "age": 45,
+  "location": "南京市",
+  "occupation": "店长",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_970",
+  "name": "刘娟",
+  "realName": "刘娟",
+  "gender": "female",
+  "age": 54,
+  "location": "郑州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

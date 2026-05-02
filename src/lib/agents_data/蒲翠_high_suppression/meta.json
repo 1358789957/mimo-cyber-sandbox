@@ -1,0 +1,13 @@
+{
+  "id": "agent_850",
+  "name": "蒲翠",
+  "realName": "蒲翠",
+  "gender": "female",
+  "age": 32,
+  "location": "绍兴市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

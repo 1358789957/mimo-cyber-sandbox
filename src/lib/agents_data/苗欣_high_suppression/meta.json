@@ -1,0 +1,13 @@
+{
+  "id": "agent_533",
+  "name": "苗欣",
+  "realName": "苗欣",
+  "gender": "female",
+  "age": 50,
+  "location": "惠州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

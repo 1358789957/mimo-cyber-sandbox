@@ -1,0 +1,13 @@
+{
+  "id": "agent_101",
+  "name": "丛子",
+  "realName": "丛子",
+  "gender": "female",
+  "age": 54,
+  "location": "常州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.2,
+  "avatarType": "high_openness"
+}

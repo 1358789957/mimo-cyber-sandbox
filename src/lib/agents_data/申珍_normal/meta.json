@@ -1,0 +1,13 @@
+{
+  "id": "agent_517",
+  "name": "申珍",
+  "realName": "申珍",
+  "gender": "female",
+  "age": 24,
+  "location": "杭州市",
+  "occupation": "销售",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

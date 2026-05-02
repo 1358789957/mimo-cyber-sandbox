@@ -1,0 +1,13 @@
+{
+  "id": "agent_1238",
+  "name": "穆翠",
+  "realName": "穆翠",
+  "gender": "female",
+  "age": 22,
+  "location": "海口市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 0.04,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

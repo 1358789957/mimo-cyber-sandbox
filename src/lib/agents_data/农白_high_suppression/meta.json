@@ -1,0 +1,13 @@
+{
+  "id": "agent_438",
+  "name": "农白",
+  "realName": "农白",
+  "gender": "female",
+  "age": 21,
+  "location": "宁波市",
+  "occupation": "在校生",
+  "opennessIndex": 0.31,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

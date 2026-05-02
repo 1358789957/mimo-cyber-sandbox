@@ -1,0 +1,13 @@
+{
+  "id": "agent_641",
+  "name": "左萍",
+  "realName": "左萍",
+  "gender": "female",
+  "age": 30,
+  "location": "泉州市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.05,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

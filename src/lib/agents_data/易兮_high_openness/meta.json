@@ -1,0 +1,13 @@
+{
+  "id": "agent_749",
+  "name": "易兮",
+  "realName": "易兮",
+  "gender": "female",
+  "age": 48,
+  "location": "合肥市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.4,
+  "avatarType": "high_openness"
+}

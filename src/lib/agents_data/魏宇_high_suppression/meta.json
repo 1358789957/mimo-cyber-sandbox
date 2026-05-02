@@ -1,0 +1,13 @@
+{
+  "id": "agent_571",
+  "name": "魏宇",
+  "realName": "魏宇",
+  "gender": "female",
+  "age": 54,
+  "location": "长春市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

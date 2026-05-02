@@ -1,0 +1,13 @@
+{
+  "id": "agent_798",
+  "name": "全玉英",
+  "realName": "全玉英",
+  "gender": "female",
+  "age": 37,
+  "location": "温州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

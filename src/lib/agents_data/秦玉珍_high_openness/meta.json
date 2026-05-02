@@ -1,0 +1,13 @@
+{
+  "id": "agent_870",
+  "name": "秦玉珍",
+  "realName": "秦玉珍",
+  "gender": "female",
+  "age": 25,
+  "location": "珠海市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.2,
+  "avatarType": "high_openness"
+}

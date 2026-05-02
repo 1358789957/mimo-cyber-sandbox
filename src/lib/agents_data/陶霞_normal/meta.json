@@ -1,0 +1,13 @@
+{
+  "id": "agent_1884",
+  "name": "陶霞",
+  "realName": "陶霞",
+  "gender": "female",
+  "age": 31,
+  "location": "厦门市",
+  "occupation": "会计",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.26,
+  "arousalLevel": 0.32,
+  "avatarType": "normal"
+}

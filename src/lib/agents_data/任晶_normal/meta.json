@@ -1,0 +1,13 @@
+{
+  "id": "agent_728",
+  "name": "任晶",
+  "realName": "任晶",
+  "gender": "female",
+  "age": 31,
+  "location": "上海市",
+  "occupation": "HR",
+  "opennessIndex": 0.16,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

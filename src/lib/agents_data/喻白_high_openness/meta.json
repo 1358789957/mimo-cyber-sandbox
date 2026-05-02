@@ -1,0 +1,13 @@
+{
+  "id": "agent_1166",
+  "name": "喻白",
+  "realName": "喻白",
+  "gender": "female",
+  "age": 44,
+  "location": "西安市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

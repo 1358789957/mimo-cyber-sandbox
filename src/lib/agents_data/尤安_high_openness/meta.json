@@ -1,0 +1,13 @@
+{
+  "id": "agent_58",
+  "name": "尤安",
+  "realName": "尤安",
+  "gender": "female",
+  "age": 35,
+  "location": "苏州市",
+  "occupation": "电商运营",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

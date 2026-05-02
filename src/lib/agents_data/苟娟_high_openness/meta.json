@@ -1,0 +1,13 @@
+{
+  "id": "agent_1898",
+  "name": "苟娟",
+  "realName": "苟娟",
+  "gender": "female",
+  "age": 51,
+  "location": "南昌市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

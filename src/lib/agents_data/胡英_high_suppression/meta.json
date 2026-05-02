@@ -1,0 +1,13 @@
+{
+  "id": "agent_122",
+  "name": "胡英",
+  "realName": "胡英",
+  "gender": "female",
+  "age": 44,
+  "location": "上海市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

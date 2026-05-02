@@ -1,0 +1,13 @@
+{
+  "id": "agent_203",
+  "name": "卓语",
+  "realName": "卓语",
+  "gender": "female",
+  "age": 39,
+  "location": "宁波市",
+  "occupation": "医生",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

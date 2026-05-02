@@ -1,0 +1,13 @@
+{
+  "id": "agent_846",
+  "name": "侯雪梅",
+  "realName": "侯雪梅",
+  "gender": "female",
+  "age": 55,
+  "location": "嘉兴市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

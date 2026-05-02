@@ -1,0 +1,13 @@
+{
+  "id": "agent_453",
+  "name": "唐玥",
+  "realName": "唐玥",
+  "gender": "female",
+  "age": 50,
+  "location": "太原市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

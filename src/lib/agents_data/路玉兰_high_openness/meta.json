@@ -1,0 +1,13 @@
+{
+  "id": "agent_826",
+  "name": "路玉兰",
+  "realName": "路玉兰",
+  "gender": "female",
+  "age": 42,
+  "location": "天津市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

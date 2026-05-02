@@ -1,0 +1,13 @@
+{
+  "id": "agent_682",
+  "name": "郎星",
+  "realName": "郎星",
+  "gender": "female",
+  "age": 54,
+  "location": "嘉兴市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

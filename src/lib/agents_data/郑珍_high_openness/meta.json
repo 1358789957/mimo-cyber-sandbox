@@ -1,0 +1,13 @@
+{
+  "id": "agent_899",
+  "name": "郑珍",
+  "realName": "郑珍",
+  "gender": "female",
+  "age": 44,
+  "location": "泉州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0,
+  "avatarType": "high_openness"
+}

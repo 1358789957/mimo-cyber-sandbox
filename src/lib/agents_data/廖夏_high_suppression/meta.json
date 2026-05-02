@@ -1,0 +1,13 @@
+{
+  "id": "agent_1897",
+  "name": "廖夏",
+  "realName": "廖夏",
+  "gender": "female",
+  "age": 46,
+  "location": "广州市",
+  "occupation": "医生",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_166",
+  "name": "郑婷",
+  "realName": "郑婷",
+  "gender": "female",
+  "age": 19,
+  "location": "武汉市",
+  "occupation": "待业",
+  "opennessIndex": 0.44,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

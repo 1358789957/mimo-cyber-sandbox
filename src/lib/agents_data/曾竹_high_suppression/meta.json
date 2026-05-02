@@ -1,0 +1,13 @@
+{
+  "id": "agent_1854",
+  "name": "曾竹",
+  "realName": "曾竹",
+  "gender": "female",
+  "age": 48,
+  "location": "东莞市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

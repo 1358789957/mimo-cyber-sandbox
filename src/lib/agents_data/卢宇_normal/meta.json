@@ -1,0 +1,13 @@
+{
+  "id": "agent_1590",
+  "name": "卢宇",
+  "realName": "卢宇",
+  "gender": "female",
+  "age": 44,
+  "location": "海口市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.34,
+  "avatarType": "normal"
+}

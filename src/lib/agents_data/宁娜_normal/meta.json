@@ -1,0 +1,13 @@
+{
+  "id": "agent_1551",
+  "name": "宁娜",
+  "realName": "宁娜",
+  "gender": "female",
+  "age": 30,
+  "location": "福州市",
+  "occupation": "护士",
+  "opennessIndex": 0.33,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

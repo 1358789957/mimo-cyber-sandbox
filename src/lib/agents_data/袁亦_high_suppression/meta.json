@@ -1,0 +1,13 @@
+{
+  "id": "agent_1519",
+  "name": "袁亦",
+  "realName": "袁亦",
+  "gender": "female",
+  "age": 51,
+  "location": "济南市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

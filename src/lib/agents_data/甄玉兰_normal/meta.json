@@ -1,0 +1,13 @@
+{
+  "id": "agent_73",
+  "name": "甄玉兰",
+  "realName": "甄玉兰",
+  "gender": "female",
+  "age": 24,
+  "location": "绍兴市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.15,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.12,
+  "avatarType": "normal"
+}

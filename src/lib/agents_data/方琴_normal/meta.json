@@ -1,0 +1,13 @@
+{
+  "id": "agent_460",
+  "name": "方琴",
+  "realName": "方琴",
+  "gender": "female",
+  "age": 28,
+  "location": "郑州市",
+  "occupation": "程序员",
+  "opennessIndex": 0.05,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

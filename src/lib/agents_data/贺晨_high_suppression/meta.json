@@ -1,0 +1,13 @@
+{
+  "id": "agent_48",
+  "name": "贺晨",
+  "realName": "贺晨",
+  "gender": "female",
+  "age": 27,
+  "location": "南宁市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.38,
+  "suppressionIndex": 0.82,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

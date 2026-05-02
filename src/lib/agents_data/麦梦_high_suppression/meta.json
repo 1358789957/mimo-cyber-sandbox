@@ -1,0 +1,13 @@
+{
+  "id": "agent_1742",
+  "name": "麦梦",
+  "realName": "麦梦",
+  "gender": "female",
+  "age": 46,
+  "location": "成都市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

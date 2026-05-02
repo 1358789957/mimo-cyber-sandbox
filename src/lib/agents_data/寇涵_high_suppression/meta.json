@@ -1,0 +1,13 @@
+{
+  "id": "agent_1052",
+  "name": "寇涵",
+  "realName": "寇涵",
+  "gender": "female",
+  "age": 46,
+  "location": "合肥市",
+  "occupation": "投资人",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

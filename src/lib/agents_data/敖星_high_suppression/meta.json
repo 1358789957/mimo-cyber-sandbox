@@ -1,0 +1,13 @@
+{
+  "id": "agent_662",
+  "name": "敖星",
+  "realName": "敖星",
+  "gender": "female",
+  "age": 32,
+  "location": "宁波市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

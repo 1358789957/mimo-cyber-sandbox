@@ -1,0 +1,13 @@
+{
+  "id": "agent_1926",
+  "name": "史静",
+  "realName": "史静",
+  "gender": "female",
+  "age": 53,
+  "location": "上海市",
+  "occupation": "医生",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

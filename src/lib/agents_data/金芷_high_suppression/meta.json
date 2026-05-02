@@ -1,0 +1,13 @@
+{
+  "id": "agent_1364",
+  "name": "金芷",
+  "realName": "金芷",
+  "gender": "female",
+  "age": 47,
+  "location": "无锡市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1154",
+  "name": "闵娜",
+  "realName": "闵娜",
+  "gender": "female",
+  "age": 20,
+  "location": "西安市",
+  "occupation": "学生",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

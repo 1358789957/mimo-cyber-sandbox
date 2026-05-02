@@ -1,0 +1,13 @@
+{
+  "id": "agent_1421",
+  "name": "甄晶",
+  "realName": "甄晶",
+  "gender": "female",
+  "age": 21,
+  "location": "南京市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

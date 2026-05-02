@@ -1,0 +1,13 @@
+{
+  "id": "agent_1935",
+  "name": "章丽",
+  "realName": "章丽",
+  "gender": "female",
+  "age": 29,
+  "location": "宁波市",
+  "occupation": "美工",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

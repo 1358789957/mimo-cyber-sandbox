@@ -1,0 +1,13 @@
+{
+  "id": "agent_1860",
+  "name": "吴涵",
+  "realName": "吴涵",
+  "gender": "female",
+  "age": 46,
+  "location": "沈阳市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

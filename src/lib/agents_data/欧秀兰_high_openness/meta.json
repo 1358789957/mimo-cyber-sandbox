@@ -1,0 +1,13 @@
+{
+  "id": "agent_1622",
+  "name": "欧秀兰",
+  "realName": "欧秀兰",
+  "gender": "female",
+  "age": 46,
+  "location": "宁波市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

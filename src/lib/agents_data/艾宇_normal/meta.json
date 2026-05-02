@@ -1,0 +1,13 @@
+{
+  "id": "agent_816",
+  "name": "艾宇",
+  "realName": "艾宇",
+  "gender": "female",
+  "age": 24,
+  "location": "武汉市",
+  "occupation": "美工",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 0.27,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

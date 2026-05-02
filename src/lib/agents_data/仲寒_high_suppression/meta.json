@@ -1,0 +1,13 @@
+{
+  "id": "agent_285",
+  "name": "仲寒",
+  "realName": "仲寒",
+  "gender": "female",
+  "age": 51,
+  "location": "杭州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

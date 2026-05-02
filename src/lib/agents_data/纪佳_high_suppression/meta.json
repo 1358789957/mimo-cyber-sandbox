@@ -1,0 +1,13 @@
+{
+  "id": "agent_1022",
+  "name": "纪佳",
+  "realName": "纪佳",
+  "gender": "female",
+  "age": 50,
+  "location": "中山市",
+  "occupation": "投资人",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

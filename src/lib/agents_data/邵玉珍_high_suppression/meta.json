@@ -1,0 +1,13 @@
+{
+  "id": "agent_373",
+  "name": "邵玉珍",
+  "realName": "邵玉珍",
+  "gender": "female",
+  "age": 33,
+  "location": "佛山市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

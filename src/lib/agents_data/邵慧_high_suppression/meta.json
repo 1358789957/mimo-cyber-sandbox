@@ -1,0 +1,13 @@
+{
+  "id": "agent_370",
+  "name": "邵慧",
+  "realName": "邵慧",
+  "gender": "female",
+  "age": 24,
+  "location": "杭州市",
+  "occupation": "美工",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

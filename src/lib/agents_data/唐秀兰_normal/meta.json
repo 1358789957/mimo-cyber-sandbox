@@ -1,0 +1,13 @@
+{
+  "id": "agent_179",
+  "name": "唐秀兰",
+  "realName": "唐秀兰",
+  "gender": "female",
+  "age": 31,
+  "location": "成都市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.1,
+  "avatarType": "normal"
+}

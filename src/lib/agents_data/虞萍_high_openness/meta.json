@@ -1,0 +1,13 @@
+{
+  "id": "agent_651",
+  "name": "虞萍",
+  "realName": "虞萍",
+  "gender": "female",
+  "age": 30,
+  "location": "兰州市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.13,
+  "avatarType": "high_openness"
+}

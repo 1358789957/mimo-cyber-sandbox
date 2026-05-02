@@ -1,0 +1,13 @@
+{
+  "id": "agent_658",
+  "name": "柳秀兰",
+  "realName": "柳秀兰",
+  "gender": "female",
+  "age": 54,
+  "location": "无锡市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

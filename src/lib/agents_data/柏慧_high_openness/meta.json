@@ -1,0 +1,13 @@
+{
+  "id": "agent_560",
+  "name": "柏慧",
+  "realName": "柏慧",
+  "gender": "female",
+  "age": 35,
+  "location": "郑州市",
+  "occupation": "销售",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.29,
+  "avatarType": "high_openness"
+}

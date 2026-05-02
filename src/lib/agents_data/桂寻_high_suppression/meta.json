@@ -1,0 +1,13 @@
+{
+  "id": "agent_1388",
+  "name": "桂寻",
+  "realName": "桂寻",
+  "gender": "female",
+  "age": 20,
+  "location": "合肥市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

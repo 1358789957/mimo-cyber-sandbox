@@ -1,0 +1,13 @@
+{
+  "id": "agent_609",
+  "name": "赖萱",
+  "realName": "赖萱",
+  "gender": "female",
+  "age": 54,
+  "location": "天津市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

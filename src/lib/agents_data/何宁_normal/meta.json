@@ -1,0 +1,13 @@
+{
+  "id": "agent_1195",
+  "name": "何宁",
+  "realName": "何宁",
+  "gender": "female",
+  "age": 23,
+  "location": "嘉兴市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.33,
+  "suppressionIndex": 0.01,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

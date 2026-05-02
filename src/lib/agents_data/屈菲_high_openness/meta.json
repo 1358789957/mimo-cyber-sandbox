@@ -1,0 +1,13 @@
+{
+  "id": "agent_1055",
+  "name": "屈菲",
+  "realName": "屈菲",
+  "gender": "female",
+  "age": 47,
+  "location": "乌鲁木齐市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.38,
+  "arousalLevel": 0.33,
+  "avatarType": "high_openness"
+}

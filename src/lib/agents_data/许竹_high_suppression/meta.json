@@ -1,0 +1,13 @@
+{
+  "id": "agent_726",
+  "name": "许竹",
+  "realName": "许竹",
+  "gender": "female",
+  "age": 36,
+  "location": "北京市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

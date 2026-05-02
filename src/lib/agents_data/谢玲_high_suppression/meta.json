@@ -1,0 +1,13 @@
+{
+  "id": "agent_670",
+  "name": "谢玲",
+  "realName": "谢玲",
+  "gender": "female",
+  "age": 46,
+  "location": "深圳市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

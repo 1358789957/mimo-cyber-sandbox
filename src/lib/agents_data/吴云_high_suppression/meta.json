@@ -1,0 +1,13 @@
+{
+  "id": "agent_669",
+  "name": "吴云",
+  "realName": "吴云",
+  "gender": "female",
+  "age": 39,
+  "location": "杭州市",
+  "occupation": "店长",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

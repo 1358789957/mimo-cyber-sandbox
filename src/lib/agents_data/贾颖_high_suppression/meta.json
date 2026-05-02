@@ -1,0 +1,13 @@
+{
+  "id": "agent_254",
+  "name": "贾颖",
+  "realName": "贾颖",
+  "gender": "female",
+  "age": 23,
+  "location": "济南市",
+  "occupation": "护士",
+  "opennessIndex": 0.34,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

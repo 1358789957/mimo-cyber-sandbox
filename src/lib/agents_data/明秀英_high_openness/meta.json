@@ -1,0 +1,13 @@
+{
+  "id": "agent_1874",
+  "name": "明秀英",
+  "realName": "明秀英",
+  "gender": "female",
+  "age": 25,
+  "location": "温州市",
+  "occupation": "设计师",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.04,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

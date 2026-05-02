@@ -1,0 +1,13 @@
+{
+  "id": "agent_1800",
+  "name": "陆寒",
+  "realName": "陆寒",
+  "gender": "female",
+  "age": 35,
+  "location": "大连市",
+  "occupation": "会计",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

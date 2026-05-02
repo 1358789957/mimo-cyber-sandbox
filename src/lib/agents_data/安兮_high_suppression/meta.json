@@ -1,0 +1,13 @@
+{
+  "id": "agent_253",
+  "name": "安兮",
+  "realName": "安兮",
+  "gender": "female",
+  "age": 18,
+  "location": "北京市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

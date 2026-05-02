@@ -1,0 +1,13 @@
+{
+  "id": "agent_1675",
+  "name": "符夕",
+  "realName": "符夕",
+  "gender": "female",
+  "age": 20,
+  "location": "南宁市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.35,
+  "suppressionIndex": 0.11,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

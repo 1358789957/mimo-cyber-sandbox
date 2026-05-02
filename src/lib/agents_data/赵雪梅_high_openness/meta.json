@@ -1,0 +1,13 @@
+{
+  "id": "agent_427",
+  "name": "赵雪梅",
+  "realName": "赵雪梅",
+  "gender": "female",
+  "age": 25,
+  "location": "北京市",
+  "occupation": "美工",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.09,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

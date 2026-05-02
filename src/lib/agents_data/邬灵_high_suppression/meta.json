@@ -1,0 +1,13 @@
+{
+  "id": "agent_1648",
+  "name": "邬灵",
+  "realName": "邬灵",
+  "gender": "female",
+  "age": 30,
+  "location": "广州市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

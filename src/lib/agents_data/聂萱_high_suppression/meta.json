@@ -1,0 +1,13 @@
+{
+  "id": "agent_97",
+  "name": "聂萱",
+  "realName": "聂萱",
+  "gender": "female",
+  "age": 54,
+  "location": "上海市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

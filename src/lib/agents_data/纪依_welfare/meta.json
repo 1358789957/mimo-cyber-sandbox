@@ -1,0 +1,13 @@
+{
+  "id": "agent_820",
+  "name": "纪依",
+  "realName": "纪依",
+  "gender": "female",
+  "age": 30,
+  "location": "珠海市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.26,
+  "arousalLevel": 0.28,
+  "avatarType": "welfare"
+}

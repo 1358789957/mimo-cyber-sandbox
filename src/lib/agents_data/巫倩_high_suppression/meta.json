@@ -1,0 +1,13 @@
+{
+  "id": "agent_628",
+  "name": "巫倩",
+  "realName": "巫倩",
+  "gender": "female",
+  "age": 50,
+  "location": "台州市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

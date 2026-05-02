@@ -1,0 +1,13 @@
+{
+  "id": "agent_264",
+  "name": "白丹",
+  "realName": "白丹",
+  "gender": "female",
+  "age": 54,
+  "location": "北京市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

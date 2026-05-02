@@ -1,0 +1,13 @@
+{
+  "id": "agent_138",
+  "name": "阳云",
+  "realName": "阳云",
+  "gender": "female",
+  "age": 32,
+  "location": "天津市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

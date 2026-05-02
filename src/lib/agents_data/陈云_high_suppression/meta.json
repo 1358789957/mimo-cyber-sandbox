@@ -1,0 +1,13 @@
+{
+  "id": "agent_997",
+  "name": "陈云",
+  "realName": "陈云",
+  "gender": "female",
+  "age": 18,
+  "location": "苏州市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.13,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

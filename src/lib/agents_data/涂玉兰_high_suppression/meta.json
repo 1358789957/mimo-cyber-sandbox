@@ -1,0 +1,13 @@
+{
+  "id": "agent_239",
+  "name": "涂玉兰",
+  "realName": "涂玉兰",
+  "gender": "female",
+  "age": 41,
+  "location": "佛山市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

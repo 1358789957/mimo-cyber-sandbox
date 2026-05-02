@@ -1,0 +1,13 @@
+{
+  "id": "agent_300",
+  "name": "葛子",
+  "realName": "葛子",
+  "gender": "female",
+  "age": 33,
+  "location": "西安市",
+  "occupation": "文案",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

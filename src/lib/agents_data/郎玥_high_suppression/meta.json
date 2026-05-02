@@ -1,0 +1,13 @@
+{
+  "id": "agent_1709",
+  "name": "郎玥",
+  "realName": "郎玥",
+  "gender": "female",
+  "age": 26,
+  "location": "天津市",
+  "occupation": "策划",
+  "opennessIndex": 0.17,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

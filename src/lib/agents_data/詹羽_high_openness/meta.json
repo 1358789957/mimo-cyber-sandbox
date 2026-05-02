@@ -1,0 +1,13 @@
+{
+  "id": "agent_1900",
+  "name": "詹羽",
+  "realName": "詹羽",
+  "gender": "female",
+  "age": 35,
+  "location": "青岛市",
+  "occupation": "策划",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

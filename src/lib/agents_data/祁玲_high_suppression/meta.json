@@ -1,0 +1,13 @@
+{
+  "id": "agent_588",
+  "name": "祁玲",
+  "realName": "祁玲",
+  "gender": "female",
+  "age": 19,
+  "location": "成都市",
+  "occupation": "画师",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

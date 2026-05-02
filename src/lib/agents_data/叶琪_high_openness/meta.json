@@ -1,0 +1,13 @@
+{
+  "id": "agent_994",
+  "name": "叶琪",
+  "realName": "叶琪",
+  "gender": "female",
+  "age": 37,
+  "location": "金华市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1120",
+  "name": "梁晶",
+  "realName": "梁晶",
+  "gender": "female",
+  "age": 31,
+  "location": "苏州市",
+  "occupation": "文案",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.07,
+  "avatarType": "normal"
+}

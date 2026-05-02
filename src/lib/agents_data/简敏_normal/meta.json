@@ -1,0 +1,13 @@
+{
+  "id": "agent_1298",
+  "name": "简敏",
+  "realName": "简敏",
+  "gender": "female",
+  "age": 31,
+  "location": "台州市",
+  "occupation": "销售",
+  "opennessIndex": 0.26,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

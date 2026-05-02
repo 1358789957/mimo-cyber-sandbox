@@ -1,0 +1,13 @@
+{
+  "id": "agent_963",
+  "name": "金若",
+  "realName": "金若",
+  "gender": "female",
+  "age": 21,
+  "location": "武汉市",
+  "occupation": "待业",
+  "opennessIndex": 0.46,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.34,
+  "avatarType": "normal"
+}

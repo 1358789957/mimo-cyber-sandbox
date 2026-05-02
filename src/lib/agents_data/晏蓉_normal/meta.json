@@ -1,0 +1,13 @@
+{
+  "id": "agent_1377",
+  "name": "晏蓉",
+  "realName": "晏蓉",
+  "gender": "female",
+  "age": 45,
+  "location": "西安市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.4,
+  "avatarType": "normal"
+}

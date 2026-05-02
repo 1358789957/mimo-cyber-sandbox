@@ -1,0 +1,13 @@
+{
+  "id": "agent_586",
+  "name": "农翠",
+  "realName": "农翠",
+  "gender": "female",
+  "age": 18,
+  "location": "南宁市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.05,
+  "suppressionIndex": 0.16,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

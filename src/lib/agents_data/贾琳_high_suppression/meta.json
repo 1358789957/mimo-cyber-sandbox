@@ -1,0 +1,13 @@
+{
+  "id": "agent_1407",
+  "name": "贾琳",
+  "realName": "贾琳",
+  "gender": "female",
+  "age": 50,
+  "location": "珠海市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

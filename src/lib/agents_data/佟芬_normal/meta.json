@@ -1,0 +1,13 @@
+{
+  "id": "agent_331",
+  "name": "佟芬",
+  "realName": "佟芬",
+  "gender": "female",
+  "age": 24,
+  "location": "杭州市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.28,
+  "avatarType": "normal"
+}

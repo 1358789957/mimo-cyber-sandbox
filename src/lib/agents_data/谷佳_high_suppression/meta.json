@@ -1,0 +1,13 @@
+{
+  "id": "agent_1478",
+  "name": "谷佳",
+  "realName": "谷佳",
+  "gender": "female",
+  "age": 35,
+  "location": "常州市",
+  "occupation": "美工",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

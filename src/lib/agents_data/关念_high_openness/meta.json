@@ -1,0 +1,13 @@
+{
+  "id": "agent_109",
+  "name": "关念",
+  "realName": "关念",
+  "gender": "female",
+  "age": 48,
+  "location": "北京市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.17,
+  "avatarType": "high_openness"
+}

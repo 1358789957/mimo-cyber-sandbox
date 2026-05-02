@@ -1,0 +1,13 @@
+{
+  "id": "agent_860",
+  "name": "卢玥",
+  "realName": "卢玥",
+  "gender": "female",
+  "age": 23,
+  "location": "西安市",
+  "occupation": "会计",
+  "opennessIndex": 0.08,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

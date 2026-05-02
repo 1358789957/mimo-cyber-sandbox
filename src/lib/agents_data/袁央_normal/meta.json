@@ -1,0 +1,13 @@
+{
+  "id": "agent_1017",
+  "name": "袁央",
+  "realName": "袁央",
+  "gender": "female",
+  "age": 34,
+  "location": "重庆市",
+  "occupation": "HR",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

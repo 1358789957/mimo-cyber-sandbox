@@ -1,0 +1,13 @@
+{
+  "id": "agent_1613",
+  "name": "车凤",
+  "realName": "车凤",
+  "gender": "female",
+  "age": 39,
+  "location": "海口市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.26,
+  "avatarType": "high_openness"
+}

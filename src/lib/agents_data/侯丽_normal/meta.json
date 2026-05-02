@@ -1,0 +1,13 @@
+{
+  "id": "agent_580",
+  "name": "侯丽",
+  "realName": "侯丽",
+  "gender": "female",
+  "age": 34,
+  "location": "常州市",
+  "occupation": "HR",
+  "opennessIndex": 0.02,
+  "suppressionIndex": 0.11,
+  "arousalLevel": 0.02,
+  "avatarType": "normal"
+}

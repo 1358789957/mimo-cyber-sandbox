@@ -1,0 +1,13 @@
+{
+  "id": "agent_420",
+  "name": "苟如",
+  "realName": "苟如",
+  "gender": "female",
+  "age": 33,
+  "location": "珠海市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_552",
+  "name": "任玥",
+  "realName": "任玥",
+  "gender": "female",
+  "age": 27,
+  "location": "济南市",
+  "occupation": "程序员",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

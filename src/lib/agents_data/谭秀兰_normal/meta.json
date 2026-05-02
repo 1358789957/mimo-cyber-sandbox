@@ -1,0 +1,13 @@
+{
+  "id": "agent_1207",
+  "name": "谭秀兰",
+  "realName": "谭秀兰",
+  "gender": "female",
+  "age": 47,
+  "location": "佛山市",
+  "occupation": "店长",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.23,
+  "avatarType": "normal"
+}

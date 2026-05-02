@@ -1,0 +1,13 @@
+{
+  "id": "agent_139",
+  "name": "司心",
+  "realName": "司心",
+  "gender": "female",
+  "age": 42,
+  "location": "乌鲁木齐市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

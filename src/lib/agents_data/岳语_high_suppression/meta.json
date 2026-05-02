@@ -1,0 +1,13 @@
+{
+  "id": "agent_1095",
+  "name": "岳语",
+  "realName": "岳语",
+  "gender": "female",
+  "age": 20,
+  "location": "郑州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1906",
+  "name": "仇琪",
+  "realName": "仇琪",
+  "gender": "female",
+  "age": 22,
+  "location": "北京市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.12,
+  "avatarType": "normal"
+}

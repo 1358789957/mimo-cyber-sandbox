@@ -1,0 +1,13 @@
+{
+  "id": "agent_601",
+  "name": "沙凤英",
+  "realName": "沙凤英",
+  "gender": "female",
+  "age": 47,
+  "location": "深圳市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

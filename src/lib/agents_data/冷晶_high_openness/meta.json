@@ -1,0 +1,13 @@
+{
+  "id": "agent_1405",
+  "name": "冷晶",
+  "realName": "冷晶",
+  "gender": "female",
+  "age": 47,
+  "location": "兰州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.29,
+  "avatarType": "high_openness"
+}

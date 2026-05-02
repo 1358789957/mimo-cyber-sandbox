@@ -1,0 +1,13 @@
+{
+  "id": "agent_1141",
+  "name": "朱芷",
+  "realName": "朱芷",
+  "gender": "female",
+  "age": 18,
+  "location": "兰州市",
+  "occupation": "画师",
+  "opennessIndex": 0.09,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

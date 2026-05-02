@@ -1,0 +1,13 @@
+{
+  "id": "agent_225",
+  "name": "商凤英",
+  "realName": "商凤英",
+  "gender": "female",
+  "age": 18,
+  "location": "南宁市",
+  "occupation": "待业",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

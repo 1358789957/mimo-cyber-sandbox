@@ -1,0 +1,13 @@
+{
+  "id": "agent_763",
+  "name": "敖兮",
+  "realName": "敖兮",
+  "gender": "female",
+  "age": 23,
+  "location": "无锡市",
+  "occupation": "设计师",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

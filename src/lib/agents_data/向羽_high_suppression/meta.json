@@ -1,0 +1,13 @@
+{
+  "id": "agent_293",
+  "name": "向羽",
+  "realName": "向羽",
+  "gender": "female",
+  "age": 24,
+  "location": "嘉兴市",
+  "occupation": "HR",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

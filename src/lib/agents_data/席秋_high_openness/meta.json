@@ -1,0 +1,13 @@
+{
+  "id": "agent_967",
+  "name": "席秋",
+  "realName": "席秋",
+  "gender": "female",
+  "age": 22,
+  "location": "温州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

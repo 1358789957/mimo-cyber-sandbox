@@ -1,0 +1,13 @@
+{
+  "id": "agent_1850",
+  "name": "钱寻",
+  "realName": "钱寻",
+  "gender": "female",
+  "age": 52,
+  "location": "长春市",
+  "occupation": "投资人",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

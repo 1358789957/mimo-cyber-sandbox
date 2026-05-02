@@ -1,0 +1,13 @@
+{
+  "id": "agent_1778",
+  "name": "蓝敏",
+  "realName": "蓝敏",
+  "gender": "female",
+  "age": 48,
+  "location": "西安市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.11,
+  "avatarType": "high_openness"
+}

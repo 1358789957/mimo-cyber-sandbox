@@ -1,0 +1,13 @@
+{
+  "id": "agent_1473",
+  "name": "倪萍",
+  "realName": "倪萍",
+  "gender": "female",
+  "age": 24,
+  "location": "深圳市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.15,
+  "arousalLevel": 0.36,
+  "avatarType": "high_openness"
+}

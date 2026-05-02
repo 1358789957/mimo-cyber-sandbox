@@ -1,0 +1,13 @@
+{
+  "id": "agent_1915",
+  "name": "石灵",
+  "realName": "石灵",
+  "gender": "female",
+  "age": 23,
+  "location": "常州市",
+  "occupation": "程序员",
+  "opennessIndex": 0.13,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

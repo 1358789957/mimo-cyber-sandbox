@@ -1,0 +1,13 @@
+{
+  "id": "agent_57",
+  "name": "覃玲",
+  "realName": "覃玲",
+  "gender": "female",
+  "age": 50,
+  "location": "南京市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.03,
+  "avatarType": "high_openness"
+}

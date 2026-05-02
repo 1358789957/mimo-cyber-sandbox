@@ -1,0 +1,13 @@
+{
+  "id": "agent_204",
+  "name": "涂雪梅",
+  "realName": "涂雪梅",
+  "gender": "female",
+  "age": 31,
+  "location": "杭州市",
+  "occupation": "美工",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.01,
+  "arousalLevel": 0.28,
+  "avatarType": "welfare"
+}

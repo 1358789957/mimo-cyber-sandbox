@@ -1,0 +1,13 @@
+{
+  "id": "agent_1846",
+  "name": "蔡未",
+  "realName": "蔡未",
+  "gender": "female",
+  "age": 18,
+  "location": "南京市",
+  "occupation": "待业",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.28,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

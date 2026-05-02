@@ -1,0 +1,13 @@
+{
+  "id": "agent_235",
+  "name": "麻竹",
+  "realName": "麻竹",
+  "gender": "female",
+  "age": 38,
+  "location": "郑州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.13,
+  "avatarType": "high_openness"
+}

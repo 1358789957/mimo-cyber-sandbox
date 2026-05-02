@@ -1,0 +1,13 @@
+{
+  "id": "agent_322",
+  "name": "全梅",
+  "realName": "全梅",
+  "gender": "female",
+  "age": 36,
+  "location": "珠海市",
+  "occupation": "店长",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

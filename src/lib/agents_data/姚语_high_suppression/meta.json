@@ -1,0 +1,13 @@
+{
+  "id": "agent_621",
+  "name": "姚语",
+  "realName": "姚语",
+  "gender": "female",
+  "age": 51,
+  "location": "广州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_639",
+  "name": "卫燕",
+  "realName": "卫燕",
+  "gender": "female",
+  "age": 18,
+  "location": "广州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.18,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_378",
+  "name": "潘红",
+  "realName": "潘红",
+  "gender": "female",
+  "age": 30,
+  "location": "兰州市",
+  "occupation": "会计",
+  "opennessIndex": 0.06,
+  "suppressionIndex": 0.16,
+  "arousalLevel": 0.26,
+  "avatarType": "normal"
+}

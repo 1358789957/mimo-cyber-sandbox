@@ -1,0 +1,13 @@
+{
+  "id": "agent_786",
+  "name": "宁亦",
+  "realName": "宁亦",
+  "gender": "female",
+  "age": 38,
+  "location": "东莞市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.1,
+  "avatarType": "high_openness"
+}

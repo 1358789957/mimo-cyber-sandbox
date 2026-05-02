@@ -1,0 +1,13 @@
+{
+  "id": "agent_218",
+  "name": "苗霞",
+  "realName": "苗霞",
+  "gender": "female",
+  "age": 42,
+  "location": "绍兴市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

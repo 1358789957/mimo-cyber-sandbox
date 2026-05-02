@@ -1,0 +1,13 @@
+{
+  "id": "agent_1924",
+  "name": "金丽",
+  "realName": "金丽",
+  "gender": "female",
+  "age": 49,
+  "location": "中山市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

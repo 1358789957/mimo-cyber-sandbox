@@ -1,0 +1,13 @@
+{
+  "id": "agent_1153",
+  "name": "闵莉",
+  "realName": "闵莉",
+  "gender": "female",
+  "age": 29,
+  "location": "福州市",
+  "occupation": "策划",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

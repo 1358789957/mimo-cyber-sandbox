@@ -1,0 +1,13 @@
+{
+  "id": "agent_1144",
+  "name": "游盼",
+  "realName": "游盼",
+  "gender": "female",
+  "age": 20,
+  "location": "长春市",
+  "occupation": "实习生",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

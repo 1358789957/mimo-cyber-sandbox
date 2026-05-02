@@ -1,0 +1,13 @@
+{
+  "id": "agent_1258",
+  "name": "吉冰",
+  "realName": "吉冰",
+  "gender": "female",
+  "age": 41,
+  "location": "济南市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.05,
+  "avatarType": "high_openness"
+}

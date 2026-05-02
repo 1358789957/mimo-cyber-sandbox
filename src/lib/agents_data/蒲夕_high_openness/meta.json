@@ -1,0 +1,13 @@
+{
+  "id": "agent_1306",
+  "name": "蒲夕",
+  "realName": "蒲夕",
+  "gender": "female",
+  "age": 34,
+  "location": "绍兴市",
+  "occupation": "会计",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_622",
+  "name": "薛兮",
+  "realName": "薛兮",
+  "gender": "female",
+  "age": 42,
+  "location": "贵阳市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_604",
+  "name": "吕莉",
+  "realName": "吕莉",
+  "gender": "female",
+  "age": 36,
+  "location": "郑州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.39,
+  "avatarType": "high_openness"
+}

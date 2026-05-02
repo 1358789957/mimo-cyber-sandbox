@@ -1,0 +1,13 @@
+{
+  "id": "agent_1186",
+  "name": "郭芬",
+  "realName": "郭芬",
+  "gender": "female",
+  "age": 35,
+  "location": "昆明市",
+  "occupation": "策划",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

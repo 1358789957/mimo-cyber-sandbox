@@ -1,0 +1,13 @@
+{
+  "id": "agent_294",
+  "name": "尚琳",
+  "realName": "尚琳",
+  "gender": "female",
+  "age": 32,
+  "location": "长春市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.09,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

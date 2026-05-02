@@ -1,0 +1,13 @@
+{
+  "id": "agent_966",
+  "name": "陶玉珍",
+  "realName": "陶玉珍",
+  "gender": "female",
+  "age": 48,
+  "location": "哈尔滨市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.05,
+  "avatarType": "high_openness"
+}

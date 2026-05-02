@@ -1,0 +1,13 @@
+{
+  "id": "agent_231",
+  "name": "孔月",
+  "realName": "孔月",
+  "gender": "female",
+  "age": 50,
+  "location": "无锡市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

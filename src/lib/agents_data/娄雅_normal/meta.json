@@ -1,0 +1,13 @@
+{
+  "id": "agent_116",
+  "name": "娄雅",
+  "realName": "娄雅",
+  "gender": "female",
+  "age": 22,
+  "location": "绍兴市",
+  "occupation": "在校生",
+  "opennessIndex": 0.12,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

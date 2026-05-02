@@ -1,0 +1,13 @@
+{
+  "id": "agent_209",
+  "name": "臧凤",
+  "realName": "臧凤",
+  "gender": "female",
+  "age": 34,
+  "location": "无锡市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.33,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1094",
+  "name": "侯倩",
+  "realName": "侯倩",
+  "gender": "female",
+  "age": 53,
+  "location": "长沙市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

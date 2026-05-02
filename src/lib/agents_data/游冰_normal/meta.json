@@ -1,0 +1,13 @@
+{
+  "id": "agent_638",
+  "name": "游冰",
+  "realName": "游冰",
+  "gender": "female",
+  "age": 37,
+  "location": "福州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

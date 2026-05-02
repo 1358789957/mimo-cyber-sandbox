@@ -1,0 +1,13 @@
+{
+  "id": "agent_721",
+  "name": "许白",
+  "realName": "许白",
+  "gender": "female",
+  "age": 42,
+  "location": "福州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0.18,
+  "avatarType": "high_openness"
+}

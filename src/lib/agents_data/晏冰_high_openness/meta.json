@@ -1,0 +1,13 @@
+{
+  "id": "agent_510",
+  "name": "晏冰",
+  "realName": "晏冰",
+  "gender": "female",
+  "age": 34,
+  "location": "青岛市",
+  "occupation": "策划",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.33,
+  "avatarType": "high_openness"
+}

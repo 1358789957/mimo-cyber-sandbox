@@ -1,0 +1,13 @@
+{
+  "id": "agent_423",
+  "name": "陆雅",
+  "realName": "陆雅",
+  "gender": "female",
+  "age": 41,
+  "location": "北京市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

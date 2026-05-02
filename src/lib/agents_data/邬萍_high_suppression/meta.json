@@ -1,0 +1,13 @@
+{
+  "id": "agent_412",
+  "name": "邬萍",
+  "realName": "邬萍",
+  "gender": "female",
+  "age": 31,
+  "location": "金华市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_131",
+  "name": "杨依",
+  "realName": "杨依",
+  "gender": "female",
+  "age": 35,
+  "location": "深圳市",
+  "occupation": "电商运营",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.39,
+  "avatarType": "high_openness"
+}

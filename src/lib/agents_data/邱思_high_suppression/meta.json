@@ -1,0 +1,13 @@
+{
+  "id": "agent_1480",
+  "name": "邱思",
+  "realName": "邱思",
+  "gender": "female",
+  "age": 41,
+  "location": "绍兴市",
+  "occupation": "店长",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1932",
+  "name": "岑竹",
+  "realName": "岑竹",
+  "gender": "female",
+  "age": 47,
+  "location": "惠州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.23,
+  "avatarType": "high_openness"
+}

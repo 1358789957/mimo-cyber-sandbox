@@ -1,0 +1,13 @@
+{
+  "id": "agent_1785",
+  "name": "师初",
+  "realName": "师初",
+  "gender": "female",
+  "age": 41,
+  "location": "长沙市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1256",
+  "name": "柴欣",
+  "realName": "柴欣",
+  "gender": "female",
+  "age": 42,
+  "location": "台州市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

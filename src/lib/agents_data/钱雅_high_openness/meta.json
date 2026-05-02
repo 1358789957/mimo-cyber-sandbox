@@ -1,0 +1,13 @@
+{
+  "id": "agent_1802",
+  "name": "钱雅",
+  "realName": "钱雅",
+  "gender": "female",
+  "age": 51,
+  "location": "广州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.58,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

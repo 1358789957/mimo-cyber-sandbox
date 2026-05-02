@@ -1,0 +1,13 @@
+{
+  "id": "agent_541",
+  "name": "秦星",
+  "realName": "秦星",
+  "gender": "female",
+  "age": 35,
+  "location": "北京市",
+  "occupation": "销售",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

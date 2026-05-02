@@ -1,0 +1,13 @@
+{
+  "id": "agent_623",
+  "name": "徐清",
+  "realName": "徐清",
+  "gender": "female",
+  "age": 52,
+  "location": "南昌市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

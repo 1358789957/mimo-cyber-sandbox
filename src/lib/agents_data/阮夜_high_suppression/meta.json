@@ -1,0 +1,13 @@
+{
+  "id": "agent_1714",
+  "name": "阮夜",
+  "realName": "阮夜",
+  "gender": "female",
+  "age": 19,
+  "location": "西安市",
+  "occupation": "实习生",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

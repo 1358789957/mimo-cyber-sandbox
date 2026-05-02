@@ -1,0 +1,13 @@
+{
+  "id": "agent_321",
+  "name": "毛未",
+  "realName": "毛未",
+  "gender": "female",
+  "age": 51,
+  "location": "乌鲁木齐市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.26,
+  "avatarType": "high_openness"
+}

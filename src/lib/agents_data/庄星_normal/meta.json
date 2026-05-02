@@ -1,0 +1,13 @@
+{
+  "id": "agent_96",
+  "name": "庄星",
+  "realName": "庄星",
+  "gender": "female",
+  "age": 30,
+  "location": "烟台市",
+  "occupation": "护士",
+  "opennessIndex": 0.08,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

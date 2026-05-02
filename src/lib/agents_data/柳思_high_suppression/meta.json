@@ -1,0 +1,13 @@
+{
+  "id": "agent_162",
+  "name": "柳思",
+  "realName": "柳思",
+  "gender": "female",
+  "age": 53,
+  "location": "中山市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

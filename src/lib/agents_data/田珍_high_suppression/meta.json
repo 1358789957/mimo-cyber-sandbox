@@ -1,0 +1,13 @@
+{
+  "id": "agent_275",
+  "name": "田珍",
+  "realName": "田珍",
+  "gender": "female",
+  "age": 30,
+  "location": "东莞市",
+  "occupation": "文案",
+  "opennessIndex": 0.49,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

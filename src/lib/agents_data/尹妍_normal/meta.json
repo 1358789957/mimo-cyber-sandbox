@@ -1,0 +1,13 @@
+{
+  "id": "agent_299",
+  "name": "尹妍",
+  "realName": "尹妍",
+  "gender": "female",
+  "age": 36,
+  "location": "沈阳市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

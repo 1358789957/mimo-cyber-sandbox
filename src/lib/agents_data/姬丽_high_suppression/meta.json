@@ -1,0 +1,13 @@
+{
+  "id": "agent_1234",
+  "name": "姬丽",
+  "realName": "姬丽",
+  "gender": "female",
+  "age": 36,
+  "location": "杭州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

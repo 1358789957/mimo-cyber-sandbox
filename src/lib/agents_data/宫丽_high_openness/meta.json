@@ -1,0 +1,13 @@
+{
+  "id": "agent_886",
+  "name": "宫丽",
+  "realName": "宫丽",
+  "gender": "female",
+  "age": 52,
+  "location": "海口市",
+  "occupation": "投资人",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.31,
+  "avatarType": "high_openness"
+}

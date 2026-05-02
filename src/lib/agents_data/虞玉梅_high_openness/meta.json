@@ -1,0 +1,13 @@
+{
+  "id": "agent_845",
+  "name": "虞玉梅",
+  "realName": "虞玉梅",
+  "gender": "female",
+  "age": 48,
+  "location": "杭州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.22,
+  "avatarType": "high_openness"
+}

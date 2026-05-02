@@ -1,0 +1,13 @@
+{
+  "id": "agent_1149",
+  "name": "朱晶",
+  "realName": "朱晶",
+  "gender": "female",
+  "age": 21,
+  "location": "兰州市",
+  "occupation": "待业",
+  "opennessIndex": 0,
+  "suppressionIndex": 0.07,
+  "arousalLevel": 0.19,
+  "avatarType": "normal"
+}

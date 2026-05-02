@@ -1,0 +1,13 @@
+{
+  "id": "agent_1866",
+  "name": "贾未",
+  "realName": "贾未",
+  "gender": "female",
+  "age": 22,
+  "location": "沈阳市",
+  "occupation": "画师",
+  "opennessIndex": 0.22,
+  "suppressionIndex": 0.26,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

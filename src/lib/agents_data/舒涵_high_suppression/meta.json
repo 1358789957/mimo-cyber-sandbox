@@ -1,0 +1,13 @@
+{
+  "id": "agent_1086",
+  "name": "舒涵",
+  "realName": "舒涵",
+  "gender": "female",
+  "age": 27,
+  "location": "佛山市",
+  "occupation": "设计师",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

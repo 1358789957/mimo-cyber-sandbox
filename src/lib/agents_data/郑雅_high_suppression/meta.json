@@ -1,0 +1,13 @@
+{
+  "id": "agent_135",
+  "name": "郑雅",
+  "realName": "郑雅",
+  "gender": "female",
+  "age": 47,
+  "location": "绍兴市",
+  "occupation": "投资人",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

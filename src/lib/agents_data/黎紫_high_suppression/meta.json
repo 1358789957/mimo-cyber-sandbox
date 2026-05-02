@@ -1,0 +1,13 @@
+{
+  "id": "agent_703",
+  "name": "黎紫",
+  "realName": "黎紫",
+  "gender": "female",
+  "age": 49,
+  "location": "宁波市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

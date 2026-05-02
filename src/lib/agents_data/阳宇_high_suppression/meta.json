@@ -1,0 +1,13 @@
+{
+  "id": "agent_1912",
+  "name": "阳宇",
+  "realName": "阳宇",
+  "gender": "female",
+  "age": 53,
+  "location": "温州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

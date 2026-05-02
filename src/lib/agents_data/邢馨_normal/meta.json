@@ -1,0 +1,13 @@
+{
+  "id": "agent_1185",
+  "name": "邢馨",
+  "realName": "邢馨",
+  "gender": "female",
+  "age": 21,
+  "location": "南通市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

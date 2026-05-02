@@ -1,0 +1,13 @@
+{
+  "id": "agent_1776",
+  "name": "全桂兰",
+  "realName": "全桂兰",
+  "gender": "female",
+  "age": 55,
+  "location": "贵阳市",
+  "occupation": "店长",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.26,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_463",
+  "name": "卜秀英",
+  "realName": "卜秀英",
+  "gender": "female",
+  "age": 32,
+  "location": "常州市",
+  "occupation": "会计",
+  "opennessIndex": 0.4,
+  "suppressionIndex": 0.18,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

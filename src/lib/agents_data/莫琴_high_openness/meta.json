@@ -1,0 +1,13 @@
+{
+  "id": "agent_1608",
+  "name": "莫琴",
+  "realName": "莫琴",
+  "gender": "female",
+  "age": 44,
+  "location": "嘉兴市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

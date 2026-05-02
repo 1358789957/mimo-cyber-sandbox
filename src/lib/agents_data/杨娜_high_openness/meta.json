@@ -1,0 +1,13 @@
+{
+  "id": "agent_1777",
+  "name": "杨娜",
+  "realName": "杨娜",
+  "gender": "female",
+  "age": 54,
+  "location": "无锡市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.4,
+  "avatarType": "high_openness"
+}

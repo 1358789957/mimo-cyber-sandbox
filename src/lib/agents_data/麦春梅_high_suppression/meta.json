@@ -1,0 +1,13 @@
+{
+  "id": "agent_301",
+  "name": "麦春梅",
+  "realName": "麦春梅",
+  "gender": "female",
+  "age": 18,
+  "location": "沈阳市",
+  "occupation": "实习生",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

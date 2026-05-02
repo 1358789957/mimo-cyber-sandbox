@@ -1,0 +1,13 @@
+{
+  "id": "agent_268",
+  "name": "宗慧",
+  "realName": "宗慧",
+  "gender": "female",
+  "age": 31,
+  "location": "上海市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.18,
+  "avatarType": "high_openness"
+}

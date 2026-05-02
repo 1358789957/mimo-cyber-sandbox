@@ -1,0 +1,13 @@
+{
+  "id": "agent_1917",
+  "name": "柏紫",
+  "realName": "柏紫",
+  "gender": "female",
+  "age": 25,
+  "location": "东莞市",
+  "occupation": "文案",
+  "opennessIndex": 0.1,
+  "suppressionIndex": 0.03,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

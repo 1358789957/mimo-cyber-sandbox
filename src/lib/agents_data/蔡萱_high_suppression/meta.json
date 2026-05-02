@@ -1,0 +1,13 @@
+{
+  "id": "agent_442",
+  "name": "蔡萱",
+  "realName": "蔡萱",
+  "gender": "female",
+  "age": 22,
+  "location": "中山市",
+  "occupation": "在校生",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

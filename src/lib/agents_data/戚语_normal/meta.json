@@ -1,0 +1,13 @@
+{
+  "id": "agent_1447",
+  "name": "戚语",
+  "realName": "戚语",
+  "gender": "female",
+  "age": 20,
+  "location": "金华市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.14,
+  "arousalLevel": 0.34,
+  "avatarType": "normal"
+}

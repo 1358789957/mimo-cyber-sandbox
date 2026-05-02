@@ -1,0 +1,13 @@
+{
+  "id": "agent_1369",
+  "name": "付芷",
+  "realName": "付芷",
+  "gender": "female",
+  "age": 23,
+  "location": "乌鲁木齐市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.24,
+  "avatarType": "high_openness"
+}

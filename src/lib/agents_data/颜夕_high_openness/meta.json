@@ -1,0 +1,13 @@
+{
+  "id": "agent_43",
+  "name": "颜夕",
+  "realName": "颜夕",
+  "gender": "female",
+  "age": 49,
+  "location": "西安市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

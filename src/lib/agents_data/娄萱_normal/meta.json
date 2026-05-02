@@ -1,0 +1,13 @@
+{
+  "id": "agent_1255",
+  "name": "娄萱",
+  "realName": "娄萱",
+  "gender": "female",
+  "age": 30,
+  "location": "东莞市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

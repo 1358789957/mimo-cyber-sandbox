@@ -1,0 +1,13 @@
+{
+  "id": "agent_34",
+  "name": "窦玉兰",
+  "realName": "窦玉兰",
+  "gender": "female",
+  "age": 36,
+  "location": "沈阳市",
+  "occupation": "医生",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

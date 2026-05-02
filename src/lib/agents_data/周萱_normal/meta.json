@@ -1,0 +1,13 @@
+{
+  "id": "agent_1418",
+  "name": "周萱",
+  "realName": "周萱",
+  "gender": "female",
+  "age": 31,
+  "location": "南昌市",
+  "occupation": "HR",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.38,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

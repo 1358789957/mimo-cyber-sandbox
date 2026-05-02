@@ -1,0 +1,13 @@
+{
+  "id": "agent_351",
+  "name": "蒲燕",
+  "realName": "蒲燕",
+  "gender": "female",
+  "age": 23,
+  "location": "兰州市",
+  "occupation": "HR",
+  "opennessIndex": 0.17,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.21,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_869",
+  "name": "席初",
+  "realName": "席初",
+  "gender": "female",
+  "age": 39,
+  "location": "中山市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

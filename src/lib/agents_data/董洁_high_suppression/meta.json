@@ -1,0 +1,13 @@
+{
+  "id": "agent_1755",
+  "name": "董洁",
+  "realName": "董洁",
+  "gender": "female",
+  "age": 24,
+  "location": "大连市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

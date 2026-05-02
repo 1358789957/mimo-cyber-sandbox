@@ -1,0 +1,13 @@
+{
+  "id": "agent_196",
+  "name": "席锦",
+  "realName": "席锦",
+  "gender": "female",
+  "age": 50,
+  "location": "常州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.13,
+  "avatarType": "high_openness"
+}

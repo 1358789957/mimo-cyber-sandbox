@@ -1,0 +1,13 @@
+{
+  "id": "agent_82",
+  "name": "米芷",
+  "realName": "米芷",
+  "gender": "female",
+  "age": 20,
+  "location": "合肥市",
+  "occupation": "学生",
+  "opennessIndex": 0.07,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

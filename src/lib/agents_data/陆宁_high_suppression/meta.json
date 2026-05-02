@@ -1,0 +1,13 @@
+{
+  "id": "agent_1886",
+  "name": "陆宁",
+  "realName": "陆宁",
+  "gender": "female",
+  "age": 53,
+  "location": "贵阳市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

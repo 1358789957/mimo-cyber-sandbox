@@ -1,0 +1,13 @@
+{
+  "id": "agent_1996",
+  "name": "付芷",
+  "realName": "付芷",
+  "gender": "female",
+  "age": 30,
+  "location": "大连市",
+  "occupation": "销售",
+  "opennessIndex": 0.48,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

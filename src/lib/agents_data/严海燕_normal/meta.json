@@ -1,0 +1,13 @@
+{
+  "id": "agent_1629",
+  "name": "严海燕",
+  "realName": "严海燕",
+  "gender": "female",
+  "age": 18,
+  "location": "台州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

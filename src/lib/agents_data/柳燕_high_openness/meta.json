@@ -1,0 +1,13 @@
+{
+  "id": "agent_672",
+  "name": "柳燕",
+  "realName": "柳燕",
+  "gender": "female",
+  "age": 35,
+  "location": "郑州市",
+  "occupation": "程序员",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.21,
+  "avatarType": "high_openness"
+}

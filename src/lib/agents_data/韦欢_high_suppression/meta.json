@@ -1,0 +1,13 @@
+{
+  "id": "agent_761",
+  "name": "韦欢",
+  "realName": "韦欢",
+  "gender": "female",
+  "age": 34,
+  "location": "昆明市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

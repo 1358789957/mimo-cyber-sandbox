@@ -1,0 +1,13 @@
+{
+  "id": "agent_271",
+  "name": "尚玥",
+  "realName": "尚玥",
+  "gender": "female",
+  "age": 24,
+  "location": "厦门市",
+  "occupation": "文案",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

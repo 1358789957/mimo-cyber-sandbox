@@ -1,0 +1,13 @@
+{
+  "id": "agent_772",
+  "name": "冉馨",
+  "realName": "冉馨",
+  "gender": "female",
+  "age": 37,
+  "location": "福州市",
+  "occupation": "店长",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

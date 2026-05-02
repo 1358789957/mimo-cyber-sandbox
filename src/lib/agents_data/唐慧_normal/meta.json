@@ -1,0 +1,13 @@
+{
+  "id": "agent_1058",
+  "name": "唐慧",
+  "realName": "唐慧",
+  "gender": "female",
+  "age": 39,
+  "location": "嘉兴市",
+  "occupation": "投资人",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

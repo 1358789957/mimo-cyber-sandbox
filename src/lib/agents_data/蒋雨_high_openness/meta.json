@@ -1,0 +1,13 @@
+{
+  "id": "agent_422",
+  "name": "蒋雨",
+  "realName": "蒋雨",
+  "gender": "female",
+  "age": 52,
+  "location": "重庆市",
+  "occupation": "医生",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

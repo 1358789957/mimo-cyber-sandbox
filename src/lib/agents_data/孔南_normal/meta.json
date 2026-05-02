@@ -1,0 +1,13 @@
+{
+  "id": "agent_1394",
+  "name": "孔南",
+  "realName": "孔南",
+  "gender": "female",
+  "age": 23,
+  "location": "宁波市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.21,
+  "avatarType": "normal"
+}

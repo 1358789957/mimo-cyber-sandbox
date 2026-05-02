@@ -1,0 +1,13 @@
+{
+  "id": "agent_1464",
+  "name": "甘娟",
+  "realName": "甘娟",
+  "gender": "female",
+  "age": 30,
+  "location": "青岛市",
+  "occupation": "客服",
+  "opennessIndex": 0,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

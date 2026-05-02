@@ -1,0 +1,13 @@
+{
+  "id": "agent_1665",
+  "name": "巩娜",
+  "realName": "巩娜",
+  "gender": "female",
+  "age": 40,
+  "location": "青岛市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1099",
+  "name": "左云",
+  "realName": "左云",
+  "gender": "female",
+  "age": 50,
+  "location": "青岛市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

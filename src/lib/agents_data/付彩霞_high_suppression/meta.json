@@ -1,0 +1,13 @@
+{
+  "id": "agent_1274",
+  "name": "付彩霞",
+  "realName": "付彩霞",
+  "gender": "female",
+  "age": 49,
+  "location": "贵阳市",
+  "occupation": "店长",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

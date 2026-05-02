@@ -1,0 +1,13 @@
+{
+  "id": "agent_583",
+  "name": "单语",
+  "realName": "单语",
+  "gender": "female",
+  "age": 20,
+  "location": "重庆市",
+  "occupation": "画师",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.82,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1155",
+  "name": "蒋倩",
+  "realName": "蒋倩",
+  "gender": "female",
+  "age": 43,
+  "location": "苏州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1788",
+  "name": "甄初",
+  "realName": "甄初",
+  "gender": "female",
+  "age": 33,
+  "location": "宁波市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.33,
+  "avatarType": "high_openness"
+}

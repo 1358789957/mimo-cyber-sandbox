@@ -1,0 +1,13 @@
+{
+  "id": "agent_441",
+  "name": "左慧",
+  "realName": "左慧",
+  "gender": "female",
+  "age": 33,
+  "location": "南昌市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_773",
+  "name": "颜婷",
+  "realName": "颜婷",
+  "gender": "female",
+  "age": 28,
+  "location": "大连市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.15,
+  "arousalLevel": 0.11,
+  "avatarType": "high_openness"
+}

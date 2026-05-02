@@ -1,0 +1,13 @@
+{
+  "id": "agent_1495",
+  "name": "常诗",
+  "realName": "常诗",
+  "gender": "female",
+  "age": 38,
+  "location": "徐州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

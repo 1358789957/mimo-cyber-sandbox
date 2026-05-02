@@ -1,0 +1,13 @@
+{
+  "id": "agent_1814",
+  "name": "叶萍",
+  "realName": "叶萍",
+  "gender": "female",
+  "age": 37,
+  "location": "深圳市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

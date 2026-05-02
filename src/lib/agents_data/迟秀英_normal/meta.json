@@ -1,0 +1,13 @@
+{
+  "id": "agent_1295",
+  "name": "迟秀英",
+  "realName": "迟秀英",
+  "gender": "female",
+  "age": 30,
+  "location": "哈尔滨市",
+  "occupation": "会计",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.28,
+  "avatarType": "normal"
+}

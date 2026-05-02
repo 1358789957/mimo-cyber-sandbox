@@ -1,0 +1,13 @@
+{
+  "id": "agent_624",
+  "name": "柏倩",
+  "realName": "柏倩",
+  "gender": "female",
+  "age": 36,
+  "location": "郑州市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

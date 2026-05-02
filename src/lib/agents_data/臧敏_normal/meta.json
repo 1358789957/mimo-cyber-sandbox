@@ -1,0 +1,13 @@
+{
+  "id": "agent_1241",
+  "name": "臧敏",
+  "realName": "臧敏",
+  "gender": "female",
+  "age": 33,
+  "location": "中山市",
+  "occupation": "文案",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.1,
+  "avatarType": "normal"
+}

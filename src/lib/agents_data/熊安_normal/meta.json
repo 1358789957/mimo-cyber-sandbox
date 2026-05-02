@@ -1,0 +1,13 @@
+{
+  "id": "agent_908",
+  "name": "熊安",
+  "realName": "熊安",
+  "gender": "female",
+  "age": 18,
+  "location": "沈阳市",
+  "occupation": "实习生",
+  "opennessIndex": 0.42,
+  "suppressionIndex": 0.24,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

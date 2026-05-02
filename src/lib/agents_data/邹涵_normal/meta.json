@@ -1,0 +1,13 @@
+{
+  "id": "agent_1683",
+  "name": "邹涵",
+  "realName": "邹涵",
+  "gender": "female",
+  "age": 31,
+  "location": "台州市",
+  "occupation": "美工",
+  "opennessIndex": 0.01,
+  "suppressionIndex": 0.09,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

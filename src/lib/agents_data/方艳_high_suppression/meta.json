@@ -1,0 +1,13 @@
+{
+  "id": "agent_1503",
+  "name": "方艳",
+  "realName": "方艳",
+  "gender": "female",
+  "age": 38,
+  "location": "沈阳市",
+  "occupation": "医生",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

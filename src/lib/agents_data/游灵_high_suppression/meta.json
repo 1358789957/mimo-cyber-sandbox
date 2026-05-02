@@ -1,0 +1,13 @@
+{
+  "id": "agent_1757",
+  "name": "游灵",
+  "realName": "游灵",
+  "gender": "female",
+  "age": 50,
+  "location": "南宁市",
+  "occupation": "投资人",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1678",
+  "name": "冯羽",
+  "realName": "冯羽",
+  "gender": "female",
+  "age": 24,
+  "location": "绍兴市",
+  "occupation": "程序员",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

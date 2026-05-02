@@ -1,0 +1,13 @@
+{
+  "id": "agent_242",
+  "name": "高芬",
+  "realName": "高芬",
+  "gender": "female",
+  "age": 26,
+  "location": "绍兴市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

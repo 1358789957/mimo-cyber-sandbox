@@ -1,0 +1,13 @@
+{
+  "id": "agent_425",
+  "name": "屈初",
+  "realName": "屈初",
+  "gender": "female",
+  "age": 32,
+  "location": "广州市",
+  "occupation": "会计",
+  "opennessIndex": 0.38,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

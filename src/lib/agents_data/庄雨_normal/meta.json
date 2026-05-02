@@ -1,0 +1,13 @@
+{
+  "id": "agent_1220",
+  "name": "庄雨",
+  "realName": "庄雨",
+  "gender": "female",
+  "age": 28,
+  "location": "昆明市",
+  "occupation": "HR",
+  "opennessIndex": 0.05,
+  "suppressionIndex": 0.08,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

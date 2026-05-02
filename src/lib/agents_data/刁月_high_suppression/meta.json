@@ -1,0 +1,13 @@
+{
+  "id": "agent_329",
+  "name": "刁月",
+  "realName": "刁月",
+  "gender": "female",
+  "age": 51,
+  "location": "石家庄市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

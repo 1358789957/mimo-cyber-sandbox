@@ -1,0 +1,13 @@
+{
+  "id": "agent_610",
+  "name": "季音",
+  "realName": "季音",
+  "gender": "female",
+  "age": 23,
+  "location": "上海市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.39,
+  "avatarType": "high_openness"
+}

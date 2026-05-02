@@ -1,0 +1,13 @@
+{
+  "id": "agent_1291",
+  "name": "仇玉珍",
+  "realName": "仇玉珍",
+  "gender": "female",
+  "age": 50,
+  "location": "郑州市",
+  "occupation": "医生",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.38,
+  "arousalLevel": 0.35,
+  "avatarType": "high_openness"
+}

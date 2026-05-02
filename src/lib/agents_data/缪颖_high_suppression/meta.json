@@ -1,0 +1,13 @@
+{
+  "id": "agent_716",
+  "name": "缪颖",
+  "realName": "缪颖",
+  "gender": "female",
+  "age": 54,
+  "location": "南宁市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

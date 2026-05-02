@@ -1,0 +1,13 @@
+{
+  "id": "agent_1209",
+  "name": "孔竹",
+  "realName": "孔竹",
+  "gender": "female",
+  "age": 31,
+  "location": "长春市",
+  "occupation": "客服",
+  "opennessIndex": 0.55,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

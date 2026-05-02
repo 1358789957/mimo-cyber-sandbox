@@ -1,0 +1,13 @@
+{
+  "id": "agent_429",
+  "name": "聂宇",
+  "realName": "聂宇",
+  "gender": "female",
+  "age": 52,
+  "location": "沈阳市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

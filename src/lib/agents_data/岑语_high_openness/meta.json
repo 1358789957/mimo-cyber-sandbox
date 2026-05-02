@@ -1,0 +1,13 @@
+{
+  "id": "agent_555",
+  "name": "岑语",
+  "realName": "岑语",
+  "gender": "female",
+  "age": 53,
+  "location": "济南市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.23,
+  "avatarType": "high_openness"
+}

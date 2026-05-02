@@ -1,0 +1,13 @@
+{
+  "id": "agent_1882",
+  "name": "孙竹",
+  "realName": "孙竹",
+  "gender": "female",
+  "age": 55,
+  "location": "温州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

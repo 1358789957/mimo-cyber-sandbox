@@ -1,0 +1,13 @@
+{
+  "id": "agent_577",
+  "name": "关婷",
+  "realName": "关婷",
+  "gender": "female",
+  "age": 47,
+  "location": "嘉兴市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

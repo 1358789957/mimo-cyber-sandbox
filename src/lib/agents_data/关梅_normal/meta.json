@@ -1,0 +1,13 @@
+{
+  "id": "agent_259",
+  "name": "关梅",
+  "realName": "关梅",
+  "gender": "female",
+  "age": 30,
+  "location": "厦门市",
+  "occupation": "客服",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.08,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

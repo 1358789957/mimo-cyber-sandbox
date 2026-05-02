@@ -1,0 +1,13 @@
+{
+  "id": "agent_648",
+  "name": "游念",
+  "realName": "游念",
+  "gender": "female",
+  "age": 20,
+  "location": "广州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.02,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

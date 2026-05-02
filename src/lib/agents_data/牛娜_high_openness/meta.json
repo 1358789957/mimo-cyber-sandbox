@@ -1,0 +1,13 @@
+{
+  "id": "agent_1576",
+  "name": "牛娜",
+  "realName": "牛娜",
+  "gender": "female",
+  "age": 45,
+  "location": "长春市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

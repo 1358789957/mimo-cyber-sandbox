@@ -1,0 +1,13 @@
+{
+  "id": "agent_288",
+  "name": "明珍",
+  "realName": "明珍",
+  "gender": "female",
+  "age": 46,
+  "location": "台州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

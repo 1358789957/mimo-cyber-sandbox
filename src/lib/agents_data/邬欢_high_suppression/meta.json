@@ -1,0 +1,13 @@
+{
+  "id": "agent_1798",
+  "name": "邬欢",
+  "realName": "邬欢",
+  "gender": "female",
+  "age": 50,
+  "location": "无锡市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

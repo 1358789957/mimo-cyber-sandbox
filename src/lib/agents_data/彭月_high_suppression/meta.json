@@ -1,0 +1,13 @@
+{
+  "id": "agent_328",
+  "name": "彭月",
+  "realName": "彭月",
+  "gender": "female",
+  "age": 33,
+  "location": "哈尔滨市",
+  "occupation": "策划",
+  "opennessIndex": 0.15,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

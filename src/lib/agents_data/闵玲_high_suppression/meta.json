@@ -1,0 +1,13 @@
+{
+  "id": "agent_1771",
+  "name": "闵玲",
+  "realName": "闵玲",
+  "gender": "female",
+  "age": 48,
+  "location": "佛山市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

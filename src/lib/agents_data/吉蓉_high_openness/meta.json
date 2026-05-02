@@ -1,0 +1,13 @@
+{
+  "id": "agent_1233",
+  "name": "吉蓉",
+  "realName": "吉蓉",
+  "gender": "female",
+  "age": 48,
+  "location": "天津市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.01,
+  "avatarType": "high_openness"
+}

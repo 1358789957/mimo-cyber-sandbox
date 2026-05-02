@@ -1,0 +1,13 @@
+{
+  "id": "agent_873",
+  "name": "司妍",
+  "realName": "司妍",
+  "gender": "female",
+  "age": 24,
+  "location": "南通市",
+  "occupation": "幼师",
+  "opennessIndex": 0.14,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

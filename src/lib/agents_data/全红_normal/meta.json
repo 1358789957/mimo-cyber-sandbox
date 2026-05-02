@@ -1,0 +1,13 @@
+{
+  "id": "agent_631",
+  "name": "全红",
+  "realName": "全红",
+  "gender": "female",
+  "age": 26,
+  "location": "海口市",
+  "occupation": "销售",
+  "opennessIndex": 0.35,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

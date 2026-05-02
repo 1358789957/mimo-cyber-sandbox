@@ -1,0 +1,13 @@
+{
+  "id": "agent_1360",
+  "name": "周若",
+  "realName": "周若",
+  "gender": "female",
+  "age": 52,
+  "location": "广州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.2,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_439",
+  "name": "边莹",
+  "realName": "边莹",
+  "gender": "female",
+  "age": 33,
+  "location": "贵阳市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

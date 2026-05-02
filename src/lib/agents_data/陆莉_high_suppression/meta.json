@@ -1,0 +1,13 @@
+{
+  "id": "agent_1843",
+  "name": "陆莉",
+  "realName": "陆莉",
+  "gender": "female",
+  "age": 42,
+  "location": "长沙市",
+  "occupation": "店长",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

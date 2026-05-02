@@ -1,0 +1,13 @@
+{
+  "id": "agent_1536",
+  "name": "翁婉",
+  "realName": "翁婉",
+  "gender": "female",
+  "age": 43,
+  "location": "天津市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

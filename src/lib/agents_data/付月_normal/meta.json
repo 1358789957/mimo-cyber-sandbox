@@ -1,0 +1,13 @@
+{
+  "id": "agent_1628",
+  "name": "付月",
+  "realName": "付月",
+  "gender": "female",
+  "age": 32,
+  "location": "惠州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.15,
+  "suppressionIndex": 0.04,
+  "arousalLevel": 0.07,
+  "avatarType": "normal"
+}

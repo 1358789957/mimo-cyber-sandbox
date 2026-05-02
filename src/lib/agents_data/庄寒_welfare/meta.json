@@ -1,0 +1,13 @@
+{
+  "id": "agent_856",
+  "name": "庄寒",
+  "realName": "庄寒",
+  "gender": "female",
+  "age": 29,
+  "location": "西安市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.12,
+  "arousalLevel": 0.06,
+  "avatarType": "welfare"
+}

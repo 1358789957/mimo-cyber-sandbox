@@ -1,0 +1,13 @@
+{
+  "id": "agent_849",
+  "name": "翟萱",
+  "realName": "翟萱",
+  "gender": "female",
+  "age": 36,
+  "location": "绍兴市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.03,
+  "avatarType": "high_openness"
+}

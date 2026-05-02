@@ -1,0 +1,13 @@
+{
+  "id": "agent_477",
+  "name": "曾语",
+  "realName": "曾语",
+  "gender": "female",
+  "age": 54,
+  "location": "北京市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

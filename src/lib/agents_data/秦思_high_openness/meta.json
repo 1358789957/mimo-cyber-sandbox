@@ -1,0 +1,13 @@
+{
+  "id": "agent_332",
+  "name": "秦思",
+  "realName": "秦思",
+  "gender": "female",
+  "age": 45,
+  "location": "天津市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

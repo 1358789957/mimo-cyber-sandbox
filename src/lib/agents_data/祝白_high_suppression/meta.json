@@ -1,0 +1,13 @@
+{
+  "id": "agent_679",
+  "name": "祝白",
+  "realName": "祝白",
+  "gender": "female",
+  "age": 39,
+  "location": "昆明市",
+  "occupation": "投资人",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

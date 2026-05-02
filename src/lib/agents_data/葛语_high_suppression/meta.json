@@ -1,0 +1,13 @@
+{
+  "id": "agent_1524",
+  "name": "葛语",
+  "realName": "葛语",
+  "gender": "female",
+  "age": 36,
+  "location": "烟台市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

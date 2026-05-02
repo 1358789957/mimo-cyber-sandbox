@@ -1,0 +1,13 @@
+{
+  "id": "agent_500",
+  "name": "季未",
+  "realName": "季未",
+  "gender": "female",
+  "age": 44,
+  "location": "南昌市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

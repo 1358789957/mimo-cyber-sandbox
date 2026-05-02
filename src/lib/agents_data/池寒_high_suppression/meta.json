@@ -1,0 +1,13 @@
+{
+  "id": "agent_426",
+  "name": "池寒",
+  "realName": "池寒",
+  "gender": "female",
+  "age": 18,
+  "location": "广州市",
+  "occupation": "学生",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

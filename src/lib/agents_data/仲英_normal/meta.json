@@ -1,0 +1,13 @@
+{
+  "id": "agent_1875",
+  "name": "仲英",
+  "realName": "仲英",
+  "gender": "female",
+  "age": 33,
+  "location": "哈尔滨市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.08,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

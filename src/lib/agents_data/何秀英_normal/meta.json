@@ -1,0 +1,13 @@
+{
+  "id": "agent_1054",
+  "name": "何秀英",
+  "realName": "何秀英",
+  "gender": "female",
+  "age": 29,
+  "location": "南昌市",
+  "occupation": "幼师",
+  "opennessIndex": 0.31,
+  "suppressionIndex": 0.02,
+  "arousalLevel": 0.12,
+  "avatarType": "normal"
+}

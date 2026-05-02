@@ -1,0 +1,13 @@
+{
+  "id": "agent_33",
+  "name": "明丽",
+  "realName": "明丽",
+  "gender": "female",
+  "age": 36,
+  "location": "沈阳市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.21,
+  "avatarType": "high_openness"
+}

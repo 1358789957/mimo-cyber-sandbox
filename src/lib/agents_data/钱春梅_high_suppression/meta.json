@@ -1,0 +1,13 @@
+{
+  "id": "agent_735",
+  "name": "钱春梅",
+  "realName": "钱春梅",
+  "gender": "female",
+  "age": 42,
+  "location": "杭州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

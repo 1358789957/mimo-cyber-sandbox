@@ -1,0 +1,13 @@
+{
+  "id": "agent_1118",
+  "name": "纪莉",
+  "realName": "纪莉",
+  "gender": "female",
+  "age": 52,
+  "location": "台州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.38,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

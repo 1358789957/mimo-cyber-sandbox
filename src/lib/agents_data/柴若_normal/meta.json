@@ -1,0 +1,13 @@
+{
+  "id": "agent_90",
+  "name": "柴若",
+  "realName": "柴若",
+  "gender": "female",
+  "age": 23,
+  "location": "石家庄市",
+  "occupation": "设计师",
+  "opennessIndex": 0.18,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.16,
+  "avatarType": "normal"
+}

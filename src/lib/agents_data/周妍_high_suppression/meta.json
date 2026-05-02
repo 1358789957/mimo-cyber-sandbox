@@ -1,0 +1,13 @@
+{
+  "id": "agent_224",
+  "name": "周妍",
+  "realName": "周妍",
+  "gender": "female",
+  "age": 53,
+  "location": "深圳市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

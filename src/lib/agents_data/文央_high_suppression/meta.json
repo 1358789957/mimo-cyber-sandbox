@@ -1,0 +1,13 @@
+{
+  "id": "agent_1108",
+  "name": "文央",
+  "realName": "文央",
+  "gender": "female",
+  "age": 46,
+  "location": "金华市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_697",
+  "name": "邢婉",
+  "realName": "邢婉",
+  "gender": "female",
+  "age": 23,
+  "location": "青岛市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.31,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

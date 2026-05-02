@@ -1,0 +1,13 @@
+{
+  "id": "agent_1324",
+  "name": "景雪梅",
+  "realName": "景雪梅",
+  "gender": "female",
+  "age": 40,
+  "location": "郑州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1746",
+  "name": "龙慧",
+  "realName": "龙慧",
+  "gender": "female",
+  "age": 21,
+  "location": "郑州市",
+  "occupation": "画师",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.05,
+  "arousalLevel": 0.11,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_897",
+  "name": "郭冰",
+  "realName": "郭冰",
+  "gender": "female",
+  "age": 44,
+  "location": "重庆市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

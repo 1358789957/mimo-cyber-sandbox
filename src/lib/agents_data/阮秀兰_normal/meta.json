@@ -1,0 +1,13 @@
+{
+  "id": "agent_1521",
+  "name": "阮秀兰",
+  "realName": "阮秀兰",
+  "gender": "female",
+  "age": 30,
+  "location": "绍兴市",
+  "occupation": "HR",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.05,
+  "arousalLevel": 0.25,
+  "avatarType": "normal"
+}

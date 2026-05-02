@@ -1,0 +1,13 @@
+{
+  "id": "agent_1603",
+  "name": "宋宁",
+  "realName": "宋宁",
+  "gender": "female",
+  "age": 35,
+  "location": "杭州市",
+  "occupation": "咖啡师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

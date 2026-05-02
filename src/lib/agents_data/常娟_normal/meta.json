@@ -1,0 +1,13 @@
+{
+  "id": "agent_112",
+  "name": "常娟",
+  "realName": "常娟",
+  "gender": "female",
+  "age": 27,
+  "location": "泉州市",
+  "occupation": "HR",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.37,
+  "avatarType": "normal"
+}

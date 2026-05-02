@@ -1,0 +1,13 @@
+{
+  "id": "agent_664",
+  "name": "成菲",
+  "realName": "成菲",
+  "gender": "female",
+  "age": 27,
+  "location": "珠海市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.02,
+  "suppressionIndex": 0.01,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

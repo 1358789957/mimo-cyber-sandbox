@@ -1,0 +1,13 @@
+{
+  "id": "agent_1508",
+  "name": "蒲慧",
+  "realName": "蒲慧",
+  "gender": "female",
+  "age": 54,
+  "location": "深圳市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

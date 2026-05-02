@@ -1,0 +1,13 @@
+{
+  "id": "agent_228",
+  "name": "褚如",
+  "realName": "褚如",
+  "gender": "female",
+  "age": 24,
+  "location": "无锡市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.01,
+  "avatarType": "high_openness"
+}

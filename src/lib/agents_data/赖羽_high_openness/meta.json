@@ -1,0 +1,13 @@
+{
+  "id": "agent_1685",
+  "name": "赖羽",
+  "realName": "赖羽",
+  "gender": "female",
+  "age": 50,
+  "location": "无锡市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_313",
+  "name": "俞念",
+  "realName": "俞念",
+  "gender": "female",
+  "age": 35,
+  "location": "天津市",
+  "occupation": "护士",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

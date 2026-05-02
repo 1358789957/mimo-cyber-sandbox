@@ -1,0 +1,13 @@
+{
+  "id": "agent_1455",
+  "name": "白琳",
+  "realName": "白琳",
+  "gender": "female",
+  "age": 24,
+  "location": "南京市",
+  "occupation": "HR",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.24,
+  "avatarType": "high_openness"
+}

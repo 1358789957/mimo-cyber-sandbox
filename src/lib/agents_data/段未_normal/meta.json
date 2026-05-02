@@ -1,0 +1,13 @@
+{
+  "id": "agent_366",
+  "name": "段未",
+  "realName": "段未",
+  "gender": "female",
+  "age": 33,
+  "location": "武汉市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.05,
+  "arousalLevel": 0.16,
+  "avatarType": "normal"
+}

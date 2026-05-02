@@ -1,0 +1,13 @@
+{
+  "id": "agent_1151",
+  "name": "陶春梅",
+  "realName": "陶春梅",
+  "gender": "female",
+  "age": 39,
+  "location": "郑州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

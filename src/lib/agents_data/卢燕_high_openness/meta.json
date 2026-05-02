@@ -1,0 +1,13 @@
+{
+  "id": "agent_93",
+  "name": "卢燕",
+  "realName": "卢燕",
+  "gender": "female",
+  "age": 55,
+  "location": "深圳市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

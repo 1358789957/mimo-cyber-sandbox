@@ -1,0 +1,13 @@
+{
+  "id": "agent_504",
+  "name": "童夏",
+  "realName": "童夏",
+  "gender": "female",
+  "age": 23,
+  "location": "上海市",
+  "occupation": "销售",
+  "opennessIndex": 0.24,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.34,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_843",
+  "name": "申夕",
+  "realName": "申夕",
+  "gender": "female",
+  "age": 43,
+  "location": "昆明市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_755",
+  "name": "吉秋",
+  "realName": "吉秋",
+  "gender": "female",
+  "age": 29,
+  "location": "珠海市",
+  "occupation": "策划",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 0.07,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

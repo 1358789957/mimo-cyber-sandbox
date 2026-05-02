@@ -1,0 +1,13 @@
+{
+  "id": "agent_1623",
+  "name": "任凤",
+  "realName": "任凤",
+  "gender": "female",
+  "age": 39,
+  "location": "苏州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

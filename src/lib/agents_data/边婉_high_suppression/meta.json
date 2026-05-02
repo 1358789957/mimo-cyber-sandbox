@@ -1,0 +1,13 @@
+{
+  "id": "agent_1715",
+  "name": "边婉",
+  "realName": "边婉",
+  "gender": "female",
+  "age": 36,
+  "location": "台州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

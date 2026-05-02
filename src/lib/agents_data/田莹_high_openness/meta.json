@@ -1,0 +1,13 @@
+{
+  "id": "agent_1014",
+  "name": "田莹",
+  "realName": "田莹",
+  "gender": "female",
+  "age": 39,
+  "location": "青岛市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

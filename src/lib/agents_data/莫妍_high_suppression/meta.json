@@ -1,0 +1,13 @@
+{
+  "id": "agent_554",
+  "name": "莫妍",
+  "realName": "莫妍",
+  "gender": "female",
+  "age": 27,
+  "location": "乌鲁木齐市",
+  "occupation": "美工",
+  "opennessIndex": 0.12,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

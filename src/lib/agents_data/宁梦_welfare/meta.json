@@ -1,0 +1,13 @@
+{
+  "id": "agent_1704",
+  "name": "宁梦",
+  "realName": "宁梦",
+  "gender": "female",
+  "age": 21,
+  "location": "西安市",
+  "occupation": "学生",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.22,
+  "arousalLevel": 0.36,
+  "avatarType": "welfare"
+}

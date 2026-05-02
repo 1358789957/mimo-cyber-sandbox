@@ -1,0 +1,13 @@
+{
+  "id": "agent_626",
+  "name": "连梅",
+  "realName": "连梅",
+  "gender": "female",
+  "age": 18,
+  "location": "海口市",
+  "occupation": "学生",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.16,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

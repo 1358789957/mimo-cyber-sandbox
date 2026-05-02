@@ -1,0 +1,13 @@
+{
+  "id": "agent_671",
+  "name": "荣馨",
+  "realName": "荣馨",
+  "gender": "female",
+  "age": 23,
+  "location": "福州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.07,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

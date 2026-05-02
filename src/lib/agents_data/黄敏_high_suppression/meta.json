@@ -1,0 +1,13 @@
+{
+  "id": "agent_1801",
+  "name": "黄敏",
+  "realName": "黄敏",
+  "gender": "female",
+  "age": 48,
+  "location": "乌鲁木齐市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_592",
+  "name": "沙静",
+  "realName": "沙静",
+  "gender": "female",
+  "age": 21,
+  "location": "南通市",
+  "occupation": "学生",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.06,
+  "arousalLevel": 0.21,
+  "avatarType": "normal"
+}

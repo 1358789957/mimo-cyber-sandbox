@@ -1,0 +1,13 @@
+{
+  "id": "agent_989",
+  "name": "仲云",
+  "realName": "仲云",
+  "gender": "female",
+  "age": 51,
+  "location": "南宁市",
+  "occupation": "店长",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

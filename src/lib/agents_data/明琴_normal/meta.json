@@ -1,0 +1,13 @@
+{
+  "id": "agent_790",
+  "name": "明琴",
+  "realName": "明琴",
+  "gender": "female",
+  "age": 26,
+  "location": "大连市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.08,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

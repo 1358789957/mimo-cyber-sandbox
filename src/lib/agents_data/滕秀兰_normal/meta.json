@@ -1,0 +1,13 @@
+{
+  "id": "agent_473",
+  "name": "滕秀兰",
+  "realName": "滕秀兰",
+  "gender": "female",
+  "age": 33,
+  "location": "长春市",
+  "occupation": "客服",
+  "opennessIndex": 0.1,
+  "suppressionIndex": 0.1,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

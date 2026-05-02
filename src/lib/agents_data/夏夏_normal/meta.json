@@ -1,0 +1,13 @@
+{
+  "id": "agent_1877",
+  "name": "夏夏",
+  "realName": "夏夏",
+  "gender": "female",
+  "age": 24,
+  "location": "泉州市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.1,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

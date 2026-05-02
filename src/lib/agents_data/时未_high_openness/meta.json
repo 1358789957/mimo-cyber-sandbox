@@ -1,0 +1,13 @@
+{
+  "id": "agent_1012",
+  "name": "时未",
+  "realName": "时未",
+  "gender": "female",
+  "age": 47,
+  "location": "青岛市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

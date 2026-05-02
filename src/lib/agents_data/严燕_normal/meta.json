@@ -1,0 +1,13 @@
+{
+  "id": "agent_1457",
+  "name": "严燕",
+  "realName": "严燕",
+  "gender": "female",
+  "age": 18,
+  "location": "苏州市",
+  "occupation": "画师",
+  "opennessIndex": 0.33,
+  "suppressionIndex": 0.13,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_49",
+  "name": "白秋",
+  "realName": "白秋",
+  "gender": "female",
+  "age": 43,
+  "location": "金华市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.23,
+  "avatarType": "high_openness"
+}

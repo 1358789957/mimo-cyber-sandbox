@@ -1,0 +1,13 @@
+{
+  "id": "agent_1341",
+  "name": "符清",
+  "realName": "符清",
+  "gender": "female",
+  "age": 37,
+  "location": "西安市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

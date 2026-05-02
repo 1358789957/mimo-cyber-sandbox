@@ -1,0 +1,13 @@
+{
+  "id": "agent_214",
+  "name": "卫丽",
+  "realName": "卫丽",
+  "gender": "female",
+  "age": 26,
+  "location": "西安市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

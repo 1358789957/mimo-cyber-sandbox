@@ -1,0 +1,13 @@
+{
+  "id": "agent_487",
+  "name": "寇桂英",
+  "realName": "寇桂英",
+  "gender": "female",
+  "age": 18,
+  "location": "海口市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

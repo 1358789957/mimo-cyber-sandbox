@@ -1,0 +1,13 @@
+{
+  "id": "agent_1544",
+  "name": "崔寒",
+  "realName": "崔寒",
+  "gender": "female",
+  "age": 43,
+  "location": "海口市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

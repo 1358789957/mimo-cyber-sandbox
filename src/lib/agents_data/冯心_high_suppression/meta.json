@@ -1,0 +1,13 @@
+{
+  "id": "agent_141",
+  "name": "冯心",
+  "realName": "冯心",
+  "gender": "female",
+  "age": 37,
+  "location": "常州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

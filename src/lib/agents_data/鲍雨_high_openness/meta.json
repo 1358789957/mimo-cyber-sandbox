@@ -1,0 +1,13 @@
+{
+  "id": "agent_1808",
+  "name": "鲍雨",
+  "realName": "鲍雨",
+  "gender": "female",
+  "age": 32,
+  "location": "福州市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.16,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_3",
+  "name": "董颖",
+  "realName": "董颖",
+  "gender": "female",
+  "age": 24,
+  "location": "珠海市",
+  "occupation": "程序员",
+  "opennessIndex": 0.44,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

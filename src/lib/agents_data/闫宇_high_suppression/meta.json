@@ -1,0 +1,13 @@
+{
+  "id": "agent_1214",
+  "name": "闫宇",
+  "realName": "闫宇",
+  "gender": "female",
+  "age": 35,
+  "location": "重庆市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0,
+  "avatarType": "high_suppression"
+}

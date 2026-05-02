@@ -1,0 +1,13 @@
+{
+  "id": "agent_999",
+  "name": "关诗",
+  "realName": "关诗",
+  "gender": "female",
+  "age": 29,
+  "location": "重庆市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

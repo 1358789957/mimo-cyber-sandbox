@@ -1,0 +1,13 @@
+{
+  "id": "agent_1268",
+  "name": "邢琪",
+  "realName": "邢琪",
+  "gender": "female",
+  "age": 31,
+  "location": "太原市",
+  "occupation": "设计师",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

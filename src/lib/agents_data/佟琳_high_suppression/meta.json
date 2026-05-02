@@ -1,0 +1,13 @@
+{
+  "id": "agent_1717",
+  "name": "佟琳",
+  "realName": "佟琳",
+  "gender": "female",
+  "age": 43,
+  "location": "烟台市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

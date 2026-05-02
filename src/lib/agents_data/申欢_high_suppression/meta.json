@@ -1,0 +1,13 @@
+{
+  "id": "agent_992",
+  "name": "申欢",
+  "realName": "申欢",
+  "gender": "female",
+  "age": 31,
+  "location": "济南市",
+  "occupation": "客服",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

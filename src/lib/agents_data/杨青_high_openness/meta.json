@@ -1,0 +1,13 @@
+{
+  "id": "agent_861",
+  "name": "杨青",
+  "realName": "杨青",
+  "gender": "female",
+  "age": 18,
+  "location": "贵阳市",
+  "occupation": "待业",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_678",
+  "name": "高竹",
+  "realName": "高竹",
+  "gender": "female",
+  "age": 24,
+  "location": "泉州市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.49,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1773",
+  "name": "连紫",
+  "realName": "连紫",
+  "gender": "female",
+  "age": 28,
+  "location": "大连市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.32,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

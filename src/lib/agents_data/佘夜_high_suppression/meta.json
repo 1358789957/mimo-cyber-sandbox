@@ -1,0 +1,13 @@
+{
+  "id": "agent_184",
+  "name": "佘夜",
+  "realName": "佘夜",
+  "gender": "female",
+  "age": 42,
+  "location": "中山市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

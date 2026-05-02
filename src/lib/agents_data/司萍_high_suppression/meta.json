@@ -1,0 +1,13 @@
+{
+  "id": "agent_312",
+  "name": "司萍",
+  "realName": "司萍",
+  "gender": "female",
+  "age": 32,
+  "location": "合肥市",
+  "occupation": "幼师",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1688",
+  "name": "麻音",
+  "realName": "麻音",
+  "gender": "female",
+  "age": 25,
+  "location": "惠州市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.39,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

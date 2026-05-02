@@ -1,0 +1,13 @@
+{
+  "id": "agent_991",
+  "name": "卫萱",
+  "realName": "卫萱",
+  "gender": "female",
+  "age": 53,
+  "location": "广州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

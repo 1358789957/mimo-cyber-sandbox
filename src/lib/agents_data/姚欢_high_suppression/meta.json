@@ -1,0 +1,13 @@
+{
+  "id": "agent_1385",
+  "name": "姚欢",
+  "realName": "姚欢",
+  "gender": "female",
+  "age": 49,
+  "location": "南通市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

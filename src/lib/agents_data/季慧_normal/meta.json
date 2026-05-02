@@ -1,0 +1,13 @@
+{
+  "id": "agent_1837",
+  "name": "季慧",
+  "realName": "季慧",
+  "gender": "female",
+  "age": 34,
+  "location": "兰州市",
+  "occupation": "设计师",
+  "opennessIndex": 0.05,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

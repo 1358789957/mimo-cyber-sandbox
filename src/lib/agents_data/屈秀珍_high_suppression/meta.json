@@ -1,0 +1,13 @@
+{
+  "id": "agent_1068",
+  "name": "屈秀珍",
+  "realName": "屈秀珍",
+  "gender": "female",
+  "age": 39,
+  "location": "台州市",
+  "occupation": "店长",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

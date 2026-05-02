@@ -1,0 +1,13 @@
+{
+  "id": "agent_1836",
+  "name": "殷悦",
+  "realName": "殷悦",
+  "gender": "female",
+  "age": 43,
+  "location": "大连市",
+  "occupation": "投资人",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

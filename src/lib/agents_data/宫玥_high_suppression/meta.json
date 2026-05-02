@@ -1,0 +1,13 @@
+{
+  "id": "agent_998",
+  "name": "宫玥",
+  "realName": "宫玥",
+  "gender": "female",
+  "age": 50,
+  "location": "海口市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

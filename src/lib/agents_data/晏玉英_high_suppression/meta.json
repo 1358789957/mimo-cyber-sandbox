@@ -1,0 +1,13 @@
+{
+  "id": "agent_134",
+  "name": "晏玉英",
+  "realName": "晏玉英",
+  "gender": "female",
+  "age": 34,
+  "location": "南通市",
+  "occupation": "会计",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

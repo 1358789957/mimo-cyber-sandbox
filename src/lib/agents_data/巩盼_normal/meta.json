@@ -1,0 +1,13 @@
+{
+  "id": "agent_1410",
+  "name": "巩盼",
+  "realName": "巩盼",
+  "gender": "female",
+  "age": 30,
+  "location": "南宁市",
+  "occupation": "会计",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.08,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

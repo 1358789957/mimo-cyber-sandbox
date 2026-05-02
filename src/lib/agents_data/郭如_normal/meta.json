@@ -1,0 +1,13 @@
+{
+  "id": "agent_1963",
+  "name": "郭如",
+  "realName": "郭如",
+  "gender": "female",
+  "age": 24,
+  "location": "沈阳市",
+  "occupation": "销售",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

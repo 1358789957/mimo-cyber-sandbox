@@ -1,0 +1,13 @@
+{
+  "id": "agent_744",
+  "name": "侯玥",
+  "realName": "侯玥",
+  "gender": "female",
+  "age": 36,
+  "location": "乌鲁木齐市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

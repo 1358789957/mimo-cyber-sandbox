@@ -1,0 +1,13 @@
+{
+  "id": "agent_287",
+  "name": "顾凤英",
+  "realName": "顾凤英",
+  "gender": "female",
+  "age": 23,
+  "location": "西安市",
+  "occupation": "护士",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.03,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

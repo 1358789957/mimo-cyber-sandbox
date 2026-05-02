@@ -1,0 +1,13 @@
+{
+  "id": "agent_1821",
+  "name": "尤如",
+  "realName": "尤如",
+  "gender": "female",
+  "age": 45,
+  "location": "重庆市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

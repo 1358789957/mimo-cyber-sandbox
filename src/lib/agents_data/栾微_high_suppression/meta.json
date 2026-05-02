@@ -1,0 +1,13 @@
+{
+  "id": "agent_1422",
+  "name": "栾微",
+  "realName": "栾微",
+  "gender": "female",
+  "age": 18,
+  "location": "长沙市",
+  "occupation": "实习生",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

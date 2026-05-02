@@ -1,0 +1,13 @@
+{
+  "id": "agent_389",
+  "name": "汤琪",
+  "realName": "汤琪",
+  "gender": "female",
+  "age": 26,
+  "location": "南通市",
+  "occupation": "文案",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.02,
+  "avatarType": "normal"
+}

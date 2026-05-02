@@ -1,0 +1,13 @@
+{
+  "id": "agent_337",
+  "name": "汪悦",
+  "realName": "汪悦",
+  "gender": "female",
+  "age": 51,
+  "location": "温州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

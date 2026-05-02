@@ -1,0 +1,13 @@
+{
+  "id": "agent_764",
+  "name": "白寒",
+  "realName": "白寒",
+  "gender": "female",
+  "age": 54,
+  "location": "烟台市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.35,
+  "avatarType": "high_openness"
+}

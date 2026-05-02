@@ -1,0 +1,13 @@
+{
+  "id": "agent_927",
+  "name": "蓝寒",
+  "realName": "蓝寒",
+  "gender": "female",
+  "age": 37,
+  "location": "南通市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

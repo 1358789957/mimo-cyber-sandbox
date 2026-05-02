@@ -1,0 +1,13 @@
+{
+  "id": "agent_1721",
+  "name": "华艳",
+  "realName": "华艳",
+  "gender": "female",
+  "age": 18,
+  "location": "贵阳市",
+  "occupation": "实习生",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

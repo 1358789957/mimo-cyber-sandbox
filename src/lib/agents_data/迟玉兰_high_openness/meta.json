@@ -1,0 +1,13 @@
+{
+  "id": "agent_889",
+  "name": "迟玉兰",
+  "realName": "迟玉兰",
+  "gender": "female",
+  "age": 47,
+  "location": "南宁市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.38,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

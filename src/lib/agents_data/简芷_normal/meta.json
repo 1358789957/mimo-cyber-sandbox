@@ -1,0 +1,13 @@
+{
+  "id": "agent_323",
+  "name": "简芷",
+  "realName": "简芷",
+  "gender": "female",
+  "age": 21,
+  "location": "沈阳市",
+  "occupation": "在校生",
+  "opennessIndex": 0.06,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.19,
+  "avatarType": "normal"
+}

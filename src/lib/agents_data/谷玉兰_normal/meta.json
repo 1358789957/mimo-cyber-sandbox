@@ -1,0 +1,13 @@
+{
+  "id": "agent_1163",
+  "name": "谷玉兰",
+  "realName": "谷玉兰",
+  "gender": "female",
+  "age": 27,
+  "location": "贵阳市",
+  "occupation": "会计",
+  "opennessIndex": 0.23,
+  "suppressionIndex": 0.22,
+  "arousalLevel": 0.16,
+  "avatarType": "normal"
+}

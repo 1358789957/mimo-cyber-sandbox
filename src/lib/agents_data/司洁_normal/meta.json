@@ -1,0 +1,13 @@
+{
+  "id": "agent_1689",
+  "name": "司洁",
+  "realName": "司洁",
+  "gender": "female",
+  "age": 26,
+  "location": "南通市",
+  "occupation": "美工",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

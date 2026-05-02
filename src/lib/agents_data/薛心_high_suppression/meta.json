@@ -1,0 +1,13 @@
+{
+  "id": "agent_833",
+  "name": "薛心",
+  "realName": "薛心",
+  "gender": "female",
+  "age": 50,
+  "location": "武汉市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

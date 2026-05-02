@@ -1,0 +1,13 @@
+{
+  "id": "agent_1356",
+  "name": "常娜",
+  "realName": "常娜",
+  "gender": "female",
+  "age": 29,
+  "location": "绍兴市",
+  "occupation": "程序员",
+  "opennessIndex": 0.09,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

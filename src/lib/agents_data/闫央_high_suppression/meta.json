@@ -1,0 +1,13 @@
+{
+  "id": "agent_1004",
+  "name": "闫央",
+  "realName": "闫央",
+  "gender": "female",
+  "age": 55,
+  "location": "佛山市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

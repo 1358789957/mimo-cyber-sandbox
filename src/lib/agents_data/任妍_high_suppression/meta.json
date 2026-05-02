@@ -1,0 +1,13 @@
+{
+  "id": "agent_1703",
+  "name": "任妍",
+  "realName": "任妍",
+  "gender": "female",
+  "age": 41,
+  "location": "太原市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

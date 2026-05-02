@@ -1,0 +1,13 @@
+{
+  "id": "agent_1096",
+  "name": "牟芳",
+  "realName": "牟芳",
+  "gender": "female",
+  "age": 27,
+  "location": "重庆市",
+  "occupation": "销售",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

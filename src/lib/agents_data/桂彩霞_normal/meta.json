@@ -1,0 +1,13 @@
+{
+  "id": "agent_1072",
+  "name": "桂彩霞",
+  "realName": "桂彩霞",
+  "gender": "female",
+  "age": 22,
+  "location": "太原市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.16,
+  "suppressionIndex": 0.28,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

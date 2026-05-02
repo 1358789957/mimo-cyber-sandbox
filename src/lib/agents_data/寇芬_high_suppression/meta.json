@@ -1,0 +1,13 @@
+{
+  "id": "agent_663",
+  "name": "寇芬",
+  "realName": "寇芬",
+  "gender": "female",
+  "age": 54,
+  "location": "海口市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1842",
+  "name": "兰琳",
+  "realName": "兰琳",
+  "gender": "female",
+  "age": 33,
+  "location": "广州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.2,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

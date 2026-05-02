@@ -1,0 +1,13 @@
+{
+  "id": "agent_760",
+  "name": "舒羽",
+  "realName": "舒羽",
+  "gender": "female",
+  "age": 46,
+  "location": "重庆市",
+  "occupation": "医生",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

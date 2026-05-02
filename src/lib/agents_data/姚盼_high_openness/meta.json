@@ -1,0 +1,13 @@
+{
+  "id": "agent_1901",
+  "name": "姚盼",
+  "realName": "姚盼",
+  "gender": "female",
+  "age": 48,
+  "location": "上海市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1765",
+  "name": "田燕",
+  "realName": "田燕",
+  "gender": "female",
+  "age": 49,
+  "location": "昆明市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.24,
+  "avatarType": "high_openness"
+}

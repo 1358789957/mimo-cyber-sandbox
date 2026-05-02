@@ -1,0 +1,13 @@
+{
+  "id": "agent_993",
+  "name": "乔秀英",
+  "realName": "乔秀英",
+  "gender": "female",
+  "age": 42,
+  "location": "南京市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.55,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1500",
+  "name": "韦晨",
+  "realName": "韦晨",
+  "gender": "female",
+  "age": 43,
+  "location": "福州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

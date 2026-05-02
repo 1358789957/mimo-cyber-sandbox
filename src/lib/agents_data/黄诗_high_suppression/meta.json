@@ -1,0 +1,13 @@
+{
+  "id": "agent_1024",
+  "name": "黄诗",
+  "realName": "黄诗",
+  "gender": "female",
+  "age": 21,
+  "location": "成都市",
+  "occupation": "待业",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

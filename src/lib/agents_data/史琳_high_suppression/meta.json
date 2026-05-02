@@ -1,0 +1,13 @@
+{
+  "id": "agent_1859",
+  "name": "史琳",
+  "realName": "史琳",
+  "gender": "female",
+  "age": 43,
+  "location": "石家庄市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

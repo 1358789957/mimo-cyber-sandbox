@@ -1,0 +1,13 @@
+{
+  "id": "agent_1794",
+  "name": "霍夜",
+  "realName": "霍夜",
+  "gender": "female",
+  "age": 51,
+  "location": "昆明市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

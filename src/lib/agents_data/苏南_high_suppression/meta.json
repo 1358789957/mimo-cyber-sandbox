@@ -1,0 +1,13 @@
+{
+  "id": "agent_591",
+  "name": "苏南",
+  "realName": "苏南",
+  "gender": "female",
+  "age": 54,
+  "location": "郑州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

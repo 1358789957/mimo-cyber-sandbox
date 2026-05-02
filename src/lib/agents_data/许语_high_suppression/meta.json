@@ -1,0 +1,13 @@
+{
+  "id": "agent_1181",
+  "name": "许语",
+  "realName": "许语",
+  "gender": "female",
+  "age": 43,
+  "location": "南昌市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

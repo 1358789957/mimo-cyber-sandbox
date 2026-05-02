@@ -1,0 +1,13 @@
+{
+  "id": "agent_306",
+  "name": "熊玉珍",
+  "realName": "熊玉珍",
+  "gender": "female",
+  "age": 38,
+  "location": "常州市",
+  "occupation": "医生",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.13,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1930",
+  "name": "秦未",
+  "realName": "秦未",
+  "gender": "female",
+  "age": 25,
+  "location": "深圳市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.21,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

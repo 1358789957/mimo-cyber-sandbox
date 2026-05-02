@@ -1,0 +1,13 @@
+{
+  "id": "agent_484",
+  "name": "师南",
+  "realName": "师南",
+  "gender": "female",
+  "age": 50,
+  "location": "天津市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.33,
+  "avatarType": "high_openness"
+}

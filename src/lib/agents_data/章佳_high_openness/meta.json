@@ -1,0 +1,13 @@
+{
+  "id": "agent_1351",
+  "name": "章佳",
+  "realName": "章佳",
+  "gender": "female",
+  "age": 30,
+  "location": "徐州市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

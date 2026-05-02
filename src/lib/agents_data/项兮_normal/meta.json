@@ -1,0 +1,13 @@
+{
+  "id": "agent_1124",
+  "name": "项兮",
+  "realName": "项兮",
+  "gender": "female",
+  "age": 41,
+  "location": "佛山市",
+  "occupation": "店长",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.1,
+  "avatarType": "normal"
+}

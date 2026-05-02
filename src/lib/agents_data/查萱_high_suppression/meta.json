@@ -1,0 +1,13 @@
+{
+  "id": "agent_695",
+  "name": "查萱",
+  "realName": "查萱",
+  "gender": "female",
+  "age": 39,
+  "location": "长春市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

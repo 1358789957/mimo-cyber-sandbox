@@ -1,0 +1,13 @@
+{
+  "id": "agent_596",
+  "name": "费宇",
+  "realName": "费宇",
+  "gender": "female",
+  "age": 29,
+  "location": "西安市",
+  "occupation": "HR",
+  "opennessIndex": 0.09,
+  "suppressionIndex": 0.25,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

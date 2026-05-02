@@ -1,0 +1,13 @@
+{
+  "id": "agent_440",
+  "name": "柳雨",
+  "realName": "柳雨",
+  "gender": "female",
+  "age": 38,
+  "location": "大连市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

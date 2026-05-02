@@ -1,0 +1,13 @@
+{
+  "id": "agent_1116",
+  "name": "岑英",
+  "realName": "岑英",
+  "gender": "female",
+  "age": 45,
+  "location": "惠州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

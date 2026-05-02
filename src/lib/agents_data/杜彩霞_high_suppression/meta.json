@@ -1,0 +1,13 @@
+{
+  "id": "agent_523",
+  "name": "杜彩霞",
+  "realName": "杜彩霞",
+  "gender": "female",
+  "age": 29,
+  "location": "常州市",
+  "occupation": "销售",
+  "opennessIndex": 0.22,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

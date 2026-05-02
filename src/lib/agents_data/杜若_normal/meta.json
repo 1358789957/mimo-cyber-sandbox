@@ -1,0 +1,13 @@
+{
+  "id": "agent_1444",
+  "name": "杜若",
+  "realName": "杜若",
+  "gender": "female",
+  "age": 21,
+  "location": "中山市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.1,
+  "arousalLevel": 0.1,
+  "avatarType": "normal"
+}

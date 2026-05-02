@@ -1,0 +1,13 @@
+{
+  "id": "agent_1782",
+  "name": "单凤",
+  "realName": "单凤",
+  "gender": "female",
+  "age": 30,
+  "location": "大连市",
+  "occupation": "程序员",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

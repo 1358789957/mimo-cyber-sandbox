@@ -1,0 +1,13 @@
+{
+  "id": "agent_1682",
+  "name": "武灵",
+  "realName": "武灵",
+  "gender": "female",
+  "age": 28,
+  "location": "福州市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 0.27,
+  "arousalLevel": 0.26,
+  "avatarType": "welfare"
+}

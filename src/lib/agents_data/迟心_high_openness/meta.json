@@ -1,0 +1,13 @@
+{
+  "id": "agent_730",
+  "name": "迟心",
+  "realName": "迟心",
+  "gender": "female",
+  "age": 39,
+  "location": "中山市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

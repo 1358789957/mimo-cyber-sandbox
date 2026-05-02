@@ -1,0 +1,13 @@
+{
+  "id": "agent_602",
+  "name": "和语",
+  "realName": "和语",
+  "gender": "female",
+  "age": 27,
+  "location": "广州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.24,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

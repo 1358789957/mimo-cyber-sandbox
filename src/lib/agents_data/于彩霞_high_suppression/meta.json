@@ -1,0 +1,13 @@
+{
+  "id": "agent_95",
+  "name": "于彩霞",
+  "realName": "于彩霞",
+  "gender": "female",
+  "age": 34,
+  "location": "乌鲁木齐市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.67,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

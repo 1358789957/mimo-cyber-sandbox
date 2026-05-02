@@ -1,0 +1,13 @@
+{
+  "id": "agent_642",
+  "name": "刁梦",
+  "realName": "刁梦",
+  "gender": "female",
+  "age": 45,
+  "location": "无锡市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

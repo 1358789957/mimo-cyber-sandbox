@@ -1,0 +1,13 @@
+{
+  "id": "agent_26",
+  "name": "童雪",
+  "realName": "童雪",
+  "gender": "female",
+  "age": 41,
+  "location": "常州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

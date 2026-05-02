@@ -1,0 +1,13 @@
+{
+  "id": "agent_1064",
+  "name": "冯青",
+  "realName": "冯青",
+  "gender": "female",
+  "age": 43,
+  "location": "广州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

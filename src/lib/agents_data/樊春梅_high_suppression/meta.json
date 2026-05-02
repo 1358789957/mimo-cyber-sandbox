@@ -1,0 +1,13 @@
+{
+  "id": "agent_983",
+  "name": "樊春梅",
+  "realName": "樊春梅",
+  "gender": "female",
+  "age": 48,
+  "location": "贵阳市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1948",
+  "name": "耿娟",
+  "realName": "耿娟",
+  "gender": "female",
+  "age": 23,
+  "location": "西安市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.2,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

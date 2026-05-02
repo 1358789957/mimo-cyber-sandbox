@@ -1,0 +1,13 @@
+{
+  "id": "agent_1981",
+  "name": "兰清",
+  "realName": "兰清",
+  "gender": "female",
+  "age": 42,
+  "location": "兰州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

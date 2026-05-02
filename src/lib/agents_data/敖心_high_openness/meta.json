@@ -1,0 +1,13 @@
+{
+  "id": "agent_1026",
+  "name": "敖心",
+  "realName": "敖心",
+  "gender": "female",
+  "age": 36,
+  "location": "重庆市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1645",
+  "name": "魏琴",
+  "realName": "魏琴",
+  "gender": "female",
+  "age": 37,
+  "location": "贵阳市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

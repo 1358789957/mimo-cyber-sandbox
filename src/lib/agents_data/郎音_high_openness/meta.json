@@ -1,0 +1,13 @@
+{
+  "id": "agent_673",
+  "name": "郎音",
+  "realName": "郎音",
+  "gender": "female",
+  "age": 28,
+  "location": "合肥市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.25,
+  "arousalLevel": 0.22,
+  "avatarType": "high_openness"
+}

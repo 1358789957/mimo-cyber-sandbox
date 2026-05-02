@@ -1,0 +1,13 @@
+{
+  "id": "agent_1826",
+  "name": "武夜",
+  "realName": "武夜",
+  "gender": "female",
+  "age": 31,
+  "location": "绍兴市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.23,
+  "arousalLevel": 0.08,
+  "avatarType": "welfare"
+}

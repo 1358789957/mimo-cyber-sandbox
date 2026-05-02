@@ -1,0 +1,13 @@
+{
+  "id": "agent_430",
+  "name": "边淑英",
+  "realName": "边淑英",
+  "gender": "female",
+  "age": 45,
+  "location": "厦门市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

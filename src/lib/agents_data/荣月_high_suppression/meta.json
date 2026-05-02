@@ -1,0 +1,13 @@
+{
+  "id": "agent_585",
+  "name": "荣月",
+  "realName": "荣月",
+  "gender": "female",
+  "age": 42,
+  "location": "广州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

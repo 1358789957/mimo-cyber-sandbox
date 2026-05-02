@@ -1,0 +1,13 @@
+{
+  "id": "agent_1515",
+  "name": "尤菲",
+  "realName": "尤菲",
+  "gender": "female",
+  "age": 26,
+  "location": "济南市",
+  "occupation": "会计",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.17,
+  "avatarType": "high_openness"
+}

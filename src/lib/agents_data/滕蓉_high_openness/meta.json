@@ -1,0 +1,13 @@
+{
+  "id": "agent_1601",
+  "name": "滕蓉",
+  "realName": "滕蓉",
+  "gender": "female",
+  "age": 34,
+  "location": "深圳市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

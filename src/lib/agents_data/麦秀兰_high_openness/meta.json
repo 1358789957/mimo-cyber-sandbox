@@ -1,0 +1,13 @@
+{
+  "id": "agent_1953",
+  "name": "麦秀兰",
+  "realName": "麦秀兰",
+  "gender": "female",
+  "age": 21,
+  "location": "广州市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.2,
+  "avatarType": "high_openness"
+}

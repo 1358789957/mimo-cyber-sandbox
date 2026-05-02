@@ -1,0 +1,13 @@
+{
+  "id": "agent_1985",
+  "name": "米凤英",
+  "realName": "米凤英",
+  "gender": "female",
+  "age": 30,
+  "location": "重庆市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.23,
+  "avatarType": "high_openness"
+}

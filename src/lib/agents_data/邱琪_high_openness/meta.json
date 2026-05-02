@@ -1,0 +1,13 @@
+{
+  "id": "agent_1793",
+  "name": "邱琪",
+  "realName": "邱琪",
+  "gender": "female",
+  "age": 30,
+  "location": "西安市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 0.18,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

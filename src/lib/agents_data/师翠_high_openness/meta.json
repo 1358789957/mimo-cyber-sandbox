@@ -1,0 +1,13 @@
+{
+  "id": "agent_1173",
+  "name": "师翠",
+  "realName": "师翠",
+  "gender": "female",
+  "age": 39,
+  "location": "北京市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

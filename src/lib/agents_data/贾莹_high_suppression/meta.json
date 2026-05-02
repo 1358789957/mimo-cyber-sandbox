@@ -1,0 +1,13 @@
+{
+  "id": "agent_1254",
+  "name": "贾莹",
+  "realName": "贾莹",
+  "gender": "female",
+  "age": 21,
+  "location": "上海市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.15,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

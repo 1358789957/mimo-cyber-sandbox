@@ -1,0 +1,13 @@
+{
+  "id": "agent_701",
+  "name": "翁南",
+  "realName": "翁南",
+  "gender": "female",
+  "age": 33,
+  "location": "长沙市",
+  "occupation": "销售",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

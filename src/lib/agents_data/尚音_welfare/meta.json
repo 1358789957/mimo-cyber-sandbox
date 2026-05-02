@@ -1,0 +1,13 @@
+{
+  "id": "agent_702",
+  "name": "尚音",
+  "realName": "尚音",
+  "gender": "female",
+  "age": 33,
+  "location": "深圳市",
+  "occupation": "美工",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.24,
+  "arousalLevel": 0.02,
+  "avatarType": "welfare"
+}

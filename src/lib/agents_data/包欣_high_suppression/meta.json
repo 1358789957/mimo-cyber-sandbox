@@ -1,0 +1,13 @@
+{
+  "id": "agent_1469",
+  "name": "包欣",
+  "realName": "包欣",
+  "gender": "female",
+  "age": 53,
+  "location": "珠海市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

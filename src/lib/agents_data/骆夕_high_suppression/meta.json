@@ -1,0 +1,13 @@
+{
+  "id": "agent_1502",
+  "name": "骆夕",
+  "realName": "骆夕",
+  "gender": "female",
+  "age": 53,
+  "location": "济南市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

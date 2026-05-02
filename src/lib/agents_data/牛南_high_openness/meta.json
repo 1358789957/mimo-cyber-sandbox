@@ -1,0 +1,13 @@
+{
+  "id": "agent_978",
+  "name": "牛南",
+  "realName": "牛南",
+  "gender": "female",
+  "age": 26,
+  "location": "南京市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

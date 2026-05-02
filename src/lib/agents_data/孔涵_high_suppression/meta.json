@@ -1,0 +1,13 @@
+{
+  "id": "agent_750",
+  "name": "孔涵",
+  "realName": "孔涵",
+  "gender": "female",
+  "age": 21,
+  "location": "武汉市",
+  "occupation": "待业",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

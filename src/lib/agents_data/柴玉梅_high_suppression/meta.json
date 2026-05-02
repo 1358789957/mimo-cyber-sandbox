@@ -1,0 +1,13 @@
+{
+  "id": "agent_1666",
+  "name": "柴玉梅",
+  "realName": "柴玉梅",
+  "gender": "female",
+  "age": 23,
+  "location": "成都市",
+  "occupation": "HR",
+  "opennessIndex": 0.42,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

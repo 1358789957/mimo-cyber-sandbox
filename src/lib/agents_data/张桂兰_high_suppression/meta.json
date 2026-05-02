@@ -1,0 +1,13 @@
+{
+  "id": "agent_1720",
+  "name": "张桂兰",
+  "realName": "张桂兰",
+  "gender": "female",
+  "age": 41,
+  "location": "苏州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

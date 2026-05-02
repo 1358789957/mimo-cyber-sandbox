@@ -1,0 +1,13 @@
+{
+  "id": "agent_544",
+  "name": "米南",
+  "realName": "米南",
+  "gender": "female",
+  "age": 39,
+  "location": "大连市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.01,
+  "avatarType": "high_openness"
+}

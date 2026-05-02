@@ -1,0 +1,13 @@
+{
+  "id": "agent_1769",
+  "name": "华倩",
+  "realName": "华倩",
+  "gender": "female",
+  "age": 19,
+  "location": "天津市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.41,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

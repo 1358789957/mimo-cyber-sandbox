@@ -1,0 +1,13 @@
+{
+  "id": "agent_982",
+  "name": "成佳",
+  "realName": "成佳",
+  "gender": "female",
+  "age": 44,
+  "location": "天津市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

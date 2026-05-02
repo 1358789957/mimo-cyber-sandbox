@@ -1,0 +1,13 @@
+{
+  "id": "agent_255",
+  "name": "和欣",
+  "realName": "和欣",
+  "gender": "female",
+  "age": 18,
+  "location": "杭州市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.35,
+  "suppressionIndex": 0.04,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

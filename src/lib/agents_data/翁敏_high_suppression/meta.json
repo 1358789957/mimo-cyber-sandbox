@@ -1,0 +1,13 @@
+{
+  "id": "agent_1934",
+  "name": "翁敏",
+  "realName": "翁敏",
+  "gender": "female",
+  "age": 23,
+  "location": "深圳市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.34,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_367",
+  "name": "甘春梅",
+  "realName": "甘春梅",
+  "gender": "female",
+  "age": 39,
+  "location": "兰州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

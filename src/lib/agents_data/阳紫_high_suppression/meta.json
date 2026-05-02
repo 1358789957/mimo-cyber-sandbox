@@ -1,0 +1,13 @@
+{
+  "id": "agent_597",
+  "name": "阳紫",
+  "realName": "阳紫",
+  "gender": "female",
+  "age": 43,
+  "location": "常州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

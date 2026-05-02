@@ -1,0 +1,13 @@
+{
+  "id": "agent_902",
+  "name": "司芷",
+  "realName": "司芷",
+  "gender": "female",
+  "age": 54,
+  "location": "东莞市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

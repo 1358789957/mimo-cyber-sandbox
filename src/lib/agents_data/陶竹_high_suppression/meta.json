@@ -1,0 +1,13 @@
+{
+  "id": "agent_549",
+  "name": "陶竹",
+  "realName": "陶竹",
+  "gender": "female",
+  "age": 21,
+  "location": "贵阳市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.4,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

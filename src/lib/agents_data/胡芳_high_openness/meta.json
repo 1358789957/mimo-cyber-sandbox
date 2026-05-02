@@ -1,0 +1,13 @@
+{
+  "id": "agent_1159",
+  "name": "胡芳",
+  "realName": "胡芳",
+  "gender": "female",
+  "age": 33,
+  "location": "温州市",
+  "occupation": "客服",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

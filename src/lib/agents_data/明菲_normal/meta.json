@@ -1,0 +1,13 @@
+{
+  "id": "agent_1558",
+  "name": "明菲",
+  "realName": "明菲",
+  "gender": "female",
+  "age": 27,
+  "location": "惠州市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.28,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.39,
+  "avatarType": "normal"
+}

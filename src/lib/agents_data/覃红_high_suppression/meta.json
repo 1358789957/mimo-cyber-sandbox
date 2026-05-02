@@ -1,0 +1,13 @@
+{
+  "id": "agent_1589",
+  "name": "覃红",
+  "realName": "覃红",
+  "gender": "female",
+  "age": 49,
+  "location": "福州市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

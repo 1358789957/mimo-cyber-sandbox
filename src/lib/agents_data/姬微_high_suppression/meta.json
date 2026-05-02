@@ -1,0 +1,13 @@
+{
+  "id": "agent_310",
+  "name": "姬微",
+  "realName": "姬微",
+  "gender": "female",
+  "age": 36,
+  "location": "东莞市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

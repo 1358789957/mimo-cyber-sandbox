@@ -1,0 +1,13 @@
+{
+  "id": "agent_506",
+  "name": "莫珍",
+  "realName": "莫珍",
+  "gender": "female",
+  "age": 26,
+  "location": "厦门市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.4,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

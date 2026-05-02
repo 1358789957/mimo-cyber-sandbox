@@ -1,0 +1,13 @@
+{
+  "id": "agent_363",
+  "name": "赖凤",
+  "realName": "赖凤",
+  "gender": "female",
+  "age": 32,
+  "location": "金华市",
+  "occupation": "策划",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.07,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

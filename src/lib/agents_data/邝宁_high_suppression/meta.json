@@ -1,0 +1,13 @@
+{
+  "id": "agent_1239",
+  "name": "邝宁",
+  "realName": "邝宁",
+  "gender": "female",
+  "age": 22,
+  "location": "合肥市",
+  "occupation": "在校生",
+  "opennessIndex": 0.1,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

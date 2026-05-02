@@ -1,0 +1,13 @@
+{
+  "id": "agent_46",
+  "name": "白秀珍",
+  "realName": "白秀珍",
+  "gender": "female",
+  "age": 34,
+  "location": "宁波市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.36,
+  "suppressionIndex": 0.25,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_105",
+  "name": "林安",
+  "realName": "林安",
+  "gender": "female",
+  "age": 49,
+  "location": "天津市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

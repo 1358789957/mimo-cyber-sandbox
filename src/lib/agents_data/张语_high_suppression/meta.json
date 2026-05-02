@@ -1,0 +1,13 @@
+{
+  "id": "agent_346",
+  "name": "张语",
+  "realName": "张语",
+  "gender": "female",
+  "age": 18,
+  "location": "郑州市",
+  "occupation": "实习生",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

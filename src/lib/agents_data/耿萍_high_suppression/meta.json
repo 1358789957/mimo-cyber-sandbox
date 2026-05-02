@@ -1,0 +1,13 @@
+{
+  "id": "agent_1021",
+  "name": "耿萍",
+  "realName": "耿萍",
+  "gender": "female",
+  "age": 52,
+  "location": "上海市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

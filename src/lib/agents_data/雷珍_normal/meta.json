@@ -1,0 +1,13 @@
+{
+  "id": "agent_1442",
+  "name": "雷珍",
+  "realName": "雷珍",
+  "gender": "female",
+  "age": 29,
+  "location": "宁波市",
+  "occupation": "设计师",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.39,
+  "avatarType": "normal"
+}

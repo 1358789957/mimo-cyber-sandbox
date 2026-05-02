@@ -1,0 +1,13 @@
+{
+  "id": "agent_1132",
+  "name": "朱冰",
+  "realName": "朱冰",
+  "gender": "female",
+  "age": 30,
+  "location": "南昌市",
+  "occupation": "美工",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.4,
+  "avatarType": "high_openness"
+}

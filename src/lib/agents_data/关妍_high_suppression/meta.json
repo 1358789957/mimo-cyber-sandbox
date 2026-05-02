@@ -1,0 +1,13 @@
+{
+  "id": "agent_1050",
+  "name": "关妍",
+  "realName": "关妍",
+  "gender": "female",
+  "age": 39,
+  "location": "成都市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

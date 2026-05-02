@@ -1,0 +1,13 @@
+{
+  "id": "agent_1042",
+  "name": "屈蓉",
+  "realName": "屈蓉",
+  "gender": "female",
+  "age": 22,
+  "location": "东莞市",
+  "occupation": "学生",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.21,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

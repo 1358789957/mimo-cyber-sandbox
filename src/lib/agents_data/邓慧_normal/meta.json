@@ -1,0 +1,13 @@
+{
+  "id": "agent_1314",
+  "name": "邓慧",
+  "realName": "邓慧",
+  "gender": "female",
+  "age": 30,
+  "location": "苏州市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.1,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.16,
+  "avatarType": "normal"
+}

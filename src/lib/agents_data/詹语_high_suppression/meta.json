@@ -1,0 +1,13 @@
+{
+  "id": "agent_40",
+  "name": "詹语",
+  "realName": "詹语",
+  "gender": "female",
+  "age": 38,
+  "location": "深圳市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

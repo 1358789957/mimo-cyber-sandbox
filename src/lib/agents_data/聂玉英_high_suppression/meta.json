@@ -1,0 +1,13 @@
+{
+  "id": "agent_1296",
+  "name": "聂玉英",
+  "realName": "聂玉英",
+  "gender": "female",
+  "age": 26,
+  "location": "苏州市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

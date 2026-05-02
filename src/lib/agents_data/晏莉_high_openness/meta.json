@@ -1,0 +1,13 @@
+{
+  "id": "agent_1417",
+  "name": "晏莉",
+  "realName": "晏莉",
+  "gender": "female",
+  "age": 44,
+  "location": "太原市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.1,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_31",
+  "name": "武玉兰",
+  "realName": "武玉兰",
+  "gender": "female",
+  "age": 20,
+  "location": "兰州市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.19,
+  "suppressionIndex": 0.18,
+  "arousalLevel": 0.37,
+  "avatarType": "normal"
+}

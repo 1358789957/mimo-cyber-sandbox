@@ -1,0 +1,13 @@
+{
+  "id": "agent_336",
+  "name": "贾思",
+  "realName": "贾思",
+  "gender": "female",
+  "age": 38,
+  "location": "武汉市",
+  "occupation": "店长",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

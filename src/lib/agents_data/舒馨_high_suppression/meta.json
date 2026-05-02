@@ -1,0 +1,13 @@
+{
+  "id": "agent_920",
+  "name": "舒馨",
+  "realName": "舒馨",
+  "gender": "female",
+  "age": 44,
+  "location": "常州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.67,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

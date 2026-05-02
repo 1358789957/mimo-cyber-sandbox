@@ -1,0 +1,13 @@
+{
+  "id": "agent_611",
+  "name": "谢秀珍",
+  "realName": "谢秀珍",
+  "gender": "female",
+  "age": 39,
+  "location": "常州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

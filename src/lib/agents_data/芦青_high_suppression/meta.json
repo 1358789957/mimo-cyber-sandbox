@@ -1,0 +1,13 @@
+{
+  "id": "agent_1366",
+  "name": "芦青",
+  "realName": "芦青",
+  "gender": "female",
+  "age": 51,
+  "location": "杭州市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

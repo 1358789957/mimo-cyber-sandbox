@@ -1,0 +1,13 @@
+{
+  "id": "agent_1264",
+  "name": "柯语",
+  "realName": "柯语",
+  "gender": "female",
+  "age": 35,
+  "location": "成都市",
+  "occupation": "程序员",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.35,
+  "avatarType": "high_openness"
+}

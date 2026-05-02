@@ -1,0 +1,13 @@
+{
+  "id": "agent_1323",
+  "name": "刁玉珍",
+  "realName": "刁玉珍",
+  "gender": "female",
+  "age": 32,
+  "location": "苏州市",
+  "occupation": "护士",
+  "opennessIndex": 0.4,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

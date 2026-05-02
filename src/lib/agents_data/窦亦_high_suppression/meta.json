@@ -1,0 +1,13 @@
+{
+  "id": "agent_1481",
+  "name": "窦亦",
+  "realName": "窦亦",
+  "gender": "female",
+  "age": 43,
+  "location": "中山市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

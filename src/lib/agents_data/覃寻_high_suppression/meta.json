@@ -1,0 +1,13 @@
+{
+  "id": "agent_1855",
+  "name": "覃寻",
+  "realName": "覃寻",
+  "gender": "female",
+  "age": 27,
+  "location": "上海市",
+  "occupation": "客服",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

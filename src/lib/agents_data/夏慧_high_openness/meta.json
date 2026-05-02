@@ -1,0 +1,13 @@
+{
+  "id": "agent_1978",
+  "name": "夏慧",
+  "realName": "夏慧",
+  "gender": "female",
+  "age": 53,
+  "location": "烟台市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0.3,
+  "avatarType": "high_openness"
+}

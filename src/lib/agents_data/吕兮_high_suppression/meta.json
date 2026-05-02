@@ -1,0 +1,13 @@
+{
+  "id": "agent_1383",
+  "name": "吕兮",
+  "realName": "吕兮",
+  "gender": "female",
+  "age": 48,
+  "location": "沈阳市",
+  "occupation": "投资人",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

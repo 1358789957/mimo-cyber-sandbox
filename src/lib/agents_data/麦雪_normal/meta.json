@@ -1,0 +1,13 @@
+{
+  "id": "agent_933",
+  "name": "麦雪",
+  "realName": "麦雪",
+  "gender": "female",
+  "age": 19,
+  "location": "沈阳市",
+  "occupation": "待业",
+  "opennessIndex": 0.17,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

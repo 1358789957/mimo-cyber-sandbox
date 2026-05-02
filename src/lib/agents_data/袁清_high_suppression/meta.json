@@ -1,0 +1,13 @@
+{
+  "id": "agent_1510",
+  "name": "袁清",
+  "realName": "袁清",
+  "gender": "female",
+  "age": 25,
+  "location": "苏州市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1401",
+  "name": "解初",
+  "realName": "解初",
+  "gender": "female",
+  "age": 23,
+  "location": "哈尔滨市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.47,
+  "suppressionIndex": 0.02,
+  "arousalLevel": 0.28,
+  "avatarType": "normal"
+}

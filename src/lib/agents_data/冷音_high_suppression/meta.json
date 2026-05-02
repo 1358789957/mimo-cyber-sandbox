@@ -1,0 +1,13 @@
+{
+  "id": "agent_1873",
+  "name": "冷音",
+  "realName": "冷音",
+  "gender": "female",
+  "age": 46,
+  "location": "烟台市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

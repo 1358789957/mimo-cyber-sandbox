@@ -1,0 +1,13 @@
+{
+  "id": "agent_1716",
+  "name": "俞语",
+  "realName": "俞语",
+  "gender": "female",
+  "age": 45,
+  "location": "武汉市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_257",
+  "name": "甘宁",
+  "realName": "甘宁",
+  "gender": "female",
+  "age": 22,
+  "location": "南宁市",
+  "occupation": "画师",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.24,
+  "avatarType": "high_openness"
+}

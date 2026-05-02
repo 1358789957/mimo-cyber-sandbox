@@ -1,0 +1,13 @@
+{
+  "id": "agent_1078",
+  "name": "吴红",
+  "realName": "吴红",
+  "gender": "female",
+  "age": 26,
+  "location": "海口市",
+  "occupation": "HR",
+  "opennessIndex": 0.49,
+  "suppressionIndex": 0.18,
+  "arousalLevel": 0.26,
+  "avatarType": "normal"
+}

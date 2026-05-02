@@ -1,0 +1,13 @@
+{
+  "id": "agent_1257",
+  "name": "任白",
+  "realName": "任白",
+  "gender": "female",
+  "age": 22,
+  "location": "东莞市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1828",
+  "name": "屈星",
+  "realName": "屈星",
+  "gender": "female",
+  "age": 38,
+  "location": "合肥市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

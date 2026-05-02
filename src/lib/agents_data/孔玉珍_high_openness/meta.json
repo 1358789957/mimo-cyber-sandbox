@@ -1,0 +1,13 @@
+{
+  "id": "agent_985",
+  "name": "孔玉珍",
+  "realName": "孔玉珍",
+  "gender": "female",
+  "age": 32,
+  "location": "深圳市",
+  "occupation": "销售",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.04,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

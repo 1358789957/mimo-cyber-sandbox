@@ -1,0 +1,13 @@
+{
+  "id": "agent_444",
+  "name": "阳雪梅",
+  "realName": "阳雪梅",
+  "gender": "female",
+  "age": 52,
+  "location": "珠海市",
+  "occupation": "医生",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

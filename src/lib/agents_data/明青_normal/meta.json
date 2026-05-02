@@ -1,0 +1,13 @@
+{
+  "id": "agent_1845",
+  "name": "明青",
+  "realName": "明青",
+  "gender": "female",
+  "age": 33,
+  "location": "北京市",
+  "occupation": "策划",
+  "opennessIndex": 0.38,
+  "suppressionIndex": 0.13,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

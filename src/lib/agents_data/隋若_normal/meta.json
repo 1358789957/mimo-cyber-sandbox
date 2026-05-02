@@ -1,0 +1,13 @@
+{
+  "id": "agent_1933",
+  "name": "隋若",
+  "realName": "隋若",
+  "gender": "female",
+  "age": 24,
+  "location": "乌鲁木齐市",
+  "occupation": "销售",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.26,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

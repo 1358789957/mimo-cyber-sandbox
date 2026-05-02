@@ -1,0 +1,13 @@
+{
+  "id": "agent_922",
+  "name": "季琳",
+  "realName": "季琳",
+  "gender": "female",
+  "age": 22,
+  "location": "佛山市",
+  "occupation": "实习生",
+  "opennessIndex": 0.07,
+  "suppressionIndex": 0.23,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

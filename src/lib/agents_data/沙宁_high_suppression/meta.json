@@ -1,0 +1,13 @@
+{
+  "id": "agent_1987",
+  "name": "沙宁",
+  "realName": "沙宁",
+  "gender": "female",
+  "age": 29,
+  "location": "贵阳市",
+  "occupation": "会计",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

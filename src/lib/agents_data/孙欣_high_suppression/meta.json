@@ -1,0 +1,13 @@
+{
+  "id": "agent_1931",
+  "name": "孙欣",
+  "realName": "孙欣",
+  "gender": "female",
+  "age": 46,
+  "location": "乌鲁木齐市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

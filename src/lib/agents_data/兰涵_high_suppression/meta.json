@@ -1,0 +1,13 @@
+{
+  "id": "agent_286",
+  "name": "兰涵",
+  "realName": "兰涵",
+  "gender": "female",
+  "age": 32,
+  "location": "青岛市",
+  "occupation": "策划",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

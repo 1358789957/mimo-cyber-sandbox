@@ -1,0 +1,13 @@
+{
+  "id": "agent_159",
+  "name": "翁梦",
+  "realName": "翁梦",
+  "gender": "female",
+  "age": 50,
+  "location": "徐州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

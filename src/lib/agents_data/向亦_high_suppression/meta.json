@@ -1,0 +1,13 @@
+{
+  "id": "agent_962",
+  "name": "向亦",
+  "realName": "向亦",
+  "gender": "female",
+  "age": 53,
+  "location": "珠海市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_17",
+  "name": "阳艳",
+  "realName": "阳艳",
+  "gender": "female",
+  "age": 42,
+  "location": "宁波市",
+  "occupation": "医生",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

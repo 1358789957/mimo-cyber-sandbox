@@ -1,0 +1,13 @@
+{
+  "id": "agent_32",
+  "name": "高冰",
+  "realName": "高冰",
+  "gender": "female",
+  "age": 46,
+  "location": "青岛市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.24,
+  "avatarType": "high_openness"
+}

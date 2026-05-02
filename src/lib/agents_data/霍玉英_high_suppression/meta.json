@@ -1,0 +1,13 @@
+{
+  "id": "agent_19",
+  "name": "霍玉英",
+  "realName": "霍玉英",
+  "gender": "female",
+  "age": 44,
+  "location": "金华市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

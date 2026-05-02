@@ -1,0 +1,13 @@
+{
+  "id": "agent_325",
+  "name": "师凤",
+  "realName": "师凤",
+  "gender": "female",
+  "age": 41,
+  "location": "济南市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

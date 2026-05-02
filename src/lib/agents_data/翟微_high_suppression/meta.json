@@ -1,0 +1,13 @@
+{
+  "id": "agent_1308",
+  "name": "翟微",
+  "realName": "翟微",
+  "gender": "female",
+  "age": 47,
+  "location": "宁波市",
+  "occupation": "投资人",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

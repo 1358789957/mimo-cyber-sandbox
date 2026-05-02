@@ -1,0 +1,13 @@
+{
+  "id": "agent_1171",
+  "name": "黎桂兰",
+  "realName": "黎桂兰",
+  "gender": "female",
+  "age": 48,
+  "location": "武汉市",
+  "occupation": "投资人",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1300",
+  "name": "邵梅",
+  "realName": "邵梅",
+  "gender": "female",
+  "age": 42,
+  "location": "烟台市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

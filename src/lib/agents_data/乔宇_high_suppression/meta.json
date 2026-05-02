@@ -1,0 +1,13 @@
+{
+  "id": "agent_474",
+  "name": "乔宇",
+  "realName": "乔宇",
+  "gender": "female",
+  "age": 34,
+  "location": "哈尔滨市",
+  "occupation": "设计师",
+  "opennessIndex": 0.28,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

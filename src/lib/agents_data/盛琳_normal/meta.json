@@ -1,0 +1,13 @@
+{
+  "id": "agent_1957",
+  "name": "盛琳",
+  "realName": "盛琳",
+  "gender": "female",
+  "age": 40,
+  "location": "青岛市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.58,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

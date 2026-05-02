@@ -1,0 +1,13 @@
+{
+  "id": "agent_1550",
+  "name": "范灵",
+  "realName": "范灵",
+  "gender": "female",
+  "age": 47,
+  "location": "南京市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

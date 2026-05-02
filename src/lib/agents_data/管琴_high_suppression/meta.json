@@ -1,0 +1,13 @@
+{
+  "id": "agent_447",
+  "name": "管琴",
+  "realName": "管琴",
+  "gender": "female",
+  "age": 52,
+  "location": "重庆市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.55,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

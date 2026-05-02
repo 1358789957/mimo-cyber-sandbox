@@ -1,0 +1,13 @@
+{
+  "id": "agent_1711",
+  "name": "娄英",
+  "realName": "娄英",
+  "gender": "female",
+  "age": 32,
+  "location": "东莞市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.36,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1751",
+  "name": "卓梅",
+  "realName": "卓梅",
+  "gender": "female",
+  "age": 37,
+  "location": "武汉市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.28,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1545",
+  "name": "卞莉",
+  "realName": "卞莉",
+  "gender": "female",
+  "age": 50,
+  "location": "郑州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

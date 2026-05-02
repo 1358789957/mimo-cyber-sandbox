@@ -1,0 +1,13 @@
+{
+  "id": "agent_416",
+  "name": "盛清",
+  "realName": "盛清",
+  "gender": "female",
+  "age": 49,
+  "location": "西安市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

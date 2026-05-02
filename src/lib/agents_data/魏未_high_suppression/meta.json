@@ -1,0 +1,13 @@
+{
+  "id": "agent_94",
+  "name": "魏未",
+  "realName": "魏未",
+  "gender": "female",
+  "age": 30,
+  "location": "济南市",
+  "occupation": "设计师",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

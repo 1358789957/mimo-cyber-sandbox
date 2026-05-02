@@ -1,0 +1,13 @@
+{
+  "id": "agent_171",
+  "name": "刘芳",
+  "realName": "刘芳",
+  "gender": "female",
+  "age": 43,
+  "location": "南宁市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.3,
+  "avatarType": "high_openness"
+}

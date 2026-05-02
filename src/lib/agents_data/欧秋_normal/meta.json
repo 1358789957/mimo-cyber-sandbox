@@ -1,0 +1,13 @@
+{
+  "id": "agent_232",
+  "name": "欧秋",
+  "realName": "欧秋",
+  "gender": "female",
+  "age": 28,
+  "location": "哈尔滨市",
+  "occupation": "美工",
+  "opennessIndex": 0.13,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.22,
+  "avatarType": "normal"
+}

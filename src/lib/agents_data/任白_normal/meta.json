@@ -1,0 +1,13 @@
+{
+  "id": "agent_1164",
+  "name": "任白",
+  "realName": "任白",
+  "gender": "female",
+  "age": 29,
+  "location": "南通市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.09,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

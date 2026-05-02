@@ -1,0 +1,13 @@
+{
+  "id": "agent_182",
+  "name": "蓝莉",
+  "realName": "蓝莉",
+  "gender": "female",
+  "age": 49,
+  "location": "兰州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

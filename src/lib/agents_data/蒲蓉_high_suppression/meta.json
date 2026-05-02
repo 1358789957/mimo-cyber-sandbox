@@ -1,0 +1,13 @@
+{
+  "id": "agent_838",
+  "name": "蒲蓉",
+  "realName": "蒲蓉",
+  "gender": "female",
+  "age": 36,
+  "location": "天津市",
+  "occupation": "医生",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

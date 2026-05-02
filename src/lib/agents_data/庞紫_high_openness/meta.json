@@ -1,0 +1,13 @@
+{
+  "id": "agent_334",
+  "name": "庞紫",
+  "realName": "庞紫",
+  "gender": "female",
+  "age": 25,
+  "location": "贵阳市",
+  "occupation": "HR",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.14,
+  "arousalLevel": 0.23,
+  "avatarType": "high_openness"
+}

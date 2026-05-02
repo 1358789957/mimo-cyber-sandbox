@@ -1,0 +1,13 @@
+{
+  "id": "agent_342",
+  "name": "闵欢",
+  "realName": "闵欢",
+  "gender": "female",
+  "age": 21,
+  "location": "兰州市",
+  "occupation": "学生",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 0.38,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

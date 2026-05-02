@@ -1,0 +1,13 @@
+{
+  "id": "agent_1594",
+  "name": "甘艳",
+  "realName": "甘艳",
+  "gender": "female",
+  "age": 51,
+  "location": "绍兴市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

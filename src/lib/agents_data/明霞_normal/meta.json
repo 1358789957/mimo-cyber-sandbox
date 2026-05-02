@@ -1,0 +1,13 @@
+{
+  "id": "agent_125",
+  "name": "明霞",
+  "realName": "明霞",
+  "gender": "female",
+  "age": 34,
+  "location": "济南市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

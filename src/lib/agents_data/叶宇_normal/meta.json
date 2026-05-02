@@ -1,0 +1,13 @@
+{
+  "id": "agent_1635",
+  "name": "叶宇",
+  "realName": "叶宇",
+  "gender": "female",
+  "age": 25,
+  "location": "杭州市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.12,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

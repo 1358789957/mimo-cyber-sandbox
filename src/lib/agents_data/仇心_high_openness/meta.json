@@ -1,0 +1,13 @@
+{
+  "id": "agent_314",
+  "name": "仇心",
+  "realName": "仇心",
+  "gender": "female",
+  "age": 21,
+  "location": "北京市",
+  "occupation": "画师",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

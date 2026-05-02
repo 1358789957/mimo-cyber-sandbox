@@ -1,0 +1,13 @@
+{
+  "id": "agent_909",
+  "name": "郝语",
+  "realName": "郝语",
+  "gender": "female",
+  "age": 45,
+  "location": "武汉市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1606",
+  "name": "沈宇",
+  "realName": "沈宇",
+  "gender": "female",
+  "age": 35,
+  "location": "大连市",
+  "occupation": "销售",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

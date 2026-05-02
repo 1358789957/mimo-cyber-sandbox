@@ -1,0 +1,13 @@
+{
+  "id": "agent_1527",
+  "name": "周未",
+  "realName": "周未",
+  "gender": "female",
+  "age": 24,
+  "location": "烟台市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.2,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.32,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1330",
+  "name": "许依",
+  "realName": "许依",
+  "gender": "female",
+  "age": 35,
+  "location": "长沙市",
+  "occupation": "客服",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

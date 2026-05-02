@@ -1,0 +1,13 @@
+{
+  "id": "agent_1338",
+  "name": "包桂兰",
+  "realName": "包桂兰",
+  "gender": "female",
+  "age": 42,
+  "location": "宁波市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.58,
+  "arousalLevel": 0.26,
+  "avatarType": "high_openness"
+}

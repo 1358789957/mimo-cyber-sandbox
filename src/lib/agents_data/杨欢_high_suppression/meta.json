@@ -1,0 +1,13 @@
+{
+  "id": "agent_1006",
+  "name": "杨欢",
+  "realName": "杨欢",
+  "gender": "female",
+  "age": 45,
+  "location": "哈尔滨市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

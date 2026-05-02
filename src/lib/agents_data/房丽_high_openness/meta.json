@@ -1,0 +1,13 @@
+{
+  "id": "agent_1194",
+  "name": "房丽",
+  "realName": "房丽",
+  "gender": "female",
+  "age": 28,
+  "location": "海口市",
+  "occupation": "策划",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.36,
+  "avatarType": "high_openness"
+}

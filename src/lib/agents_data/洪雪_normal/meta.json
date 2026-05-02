@@ -1,0 +1,13 @@
+{
+  "id": "agent_946",
+  "name": "洪雪",
+  "realName": "洪雪",
+  "gender": "female",
+  "age": 32,
+  "location": "无锡市",
+  "occupation": "幼师",
+  "opennessIndex": 0.17,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

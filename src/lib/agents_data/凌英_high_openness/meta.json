@@ -1,0 +1,13 @@
+{
+  "id": "agent_684",
+  "name": "凌英",
+  "realName": "凌英",
+  "gender": "female",
+  "age": 54,
+  "location": "烟台市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.39,
+  "avatarType": "high_openness"
+}

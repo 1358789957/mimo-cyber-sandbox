@@ -1,0 +1,13 @@
+{
+  "id": "agent_344",
+  "name": "张雪",
+  "realName": "张雪",
+  "gender": "female",
+  "age": 37,
+  "location": "贵阳市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

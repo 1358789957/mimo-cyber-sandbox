@@ -1,0 +1,13 @@
+{
+  "id": "agent_443",
+  "name": "瞿竹",
+  "realName": "瞿竹",
+  "gender": "female",
+  "age": 35,
+  "location": "南昌市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

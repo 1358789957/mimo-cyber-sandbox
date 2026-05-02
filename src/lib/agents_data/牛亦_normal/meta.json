@@ -1,0 +1,13 @@
+{
+  "id": "agent_1730",
+  "name": "牛亦",
+  "realName": "牛亦",
+  "gender": "female",
+  "age": 26,
+  "location": "南京市",
+  "occupation": "销售",
+  "opennessIndex": 0.36,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

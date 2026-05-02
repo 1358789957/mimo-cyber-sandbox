@@ -1,0 +1,13 @@
+{
+  "id": "agent_1881",
+  "name": "梅未",
+  "realName": "梅未",
+  "gender": "female",
+  "age": 54,
+  "location": "东莞市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

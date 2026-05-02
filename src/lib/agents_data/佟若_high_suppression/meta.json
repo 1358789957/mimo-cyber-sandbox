@@ -1,0 +1,13 @@
+{
+  "id": "agent_689",
+  "name": "佟若",
+  "realName": "佟若",
+  "gender": "female",
+  "age": 43,
+  "location": "哈尔滨市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

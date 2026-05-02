@@ -1,0 +1,13 @@
+{
+  "id": "agent_54",
+  "name": "时晶",
+  "realName": "时晶",
+  "gender": "female",
+  "age": 27,
+  "location": "绍兴市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.32,
+  "suppressionIndex": 0.08,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

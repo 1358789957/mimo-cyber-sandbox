@@ -1,0 +1,13 @@
+{
+  "id": "agent_1562",
+  "name": "章洁",
+  "realName": "章洁",
+  "gender": "female",
+  "age": 38,
+  "location": "青岛市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

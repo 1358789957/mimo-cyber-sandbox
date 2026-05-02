@@ -1,0 +1,13 @@
+{
+  "id": "agent_1129",
+  "name": "臧妍",
+  "realName": "臧妍",
+  "gender": "female",
+  "age": 36,
+  "location": "中山市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

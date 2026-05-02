@@ -1,0 +1,13 @@
+{
+  "id": "agent_793",
+  "name": "师青",
+  "realName": "师青",
+  "gender": "female",
+  "age": 40,
+  "location": "长沙市",
+  "occupation": "投资人",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

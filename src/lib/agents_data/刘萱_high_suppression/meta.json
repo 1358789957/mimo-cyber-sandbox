@@ -1,0 +1,13 @@
+{
+  "id": "agent_811",
+  "name": "刘萱",
+  "realName": "刘萱",
+  "gender": "female",
+  "age": 46,
+  "location": "南宁市",
+  "occupation": "投资人",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

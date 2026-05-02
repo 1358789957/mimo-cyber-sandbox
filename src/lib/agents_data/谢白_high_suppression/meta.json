@@ -1,0 +1,13 @@
+{
+  "id": "agent_1597",
+  "name": "谢白",
+  "realName": "谢白",
+  "gender": "female",
+  "age": 55,
+  "location": "长沙市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

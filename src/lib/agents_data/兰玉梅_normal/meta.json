@@ -1,0 +1,13 @@
+{
+  "id": "agent_950",
+  "name": "兰玉梅",
+  "realName": "兰玉梅",
+  "gender": "female",
+  "age": 34,
+  "location": "青岛市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.32,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.28,
+  "avatarType": "normal"
+}

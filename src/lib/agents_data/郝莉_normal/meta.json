@@ -1,0 +1,13 @@
+{
+  "id": "agent_1723",
+  "name": "郝莉",
+  "realName": "郝莉",
+  "gender": "female",
+  "age": 24,
+  "location": "兰州市",
+  "occupation": "HR",
+  "opennessIndex": 0.44,
+  "suppressionIndex": 0.07,
+  "arousalLevel": 0.39,
+  "avatarType": "normal"
+}

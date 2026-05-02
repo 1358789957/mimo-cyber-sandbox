@@ -1,0 +1,13 @@
+{
+  "id": "agent_1810",
+  "name": "刁子",
+  "realName": "刁子",
+  "gender": "female",
+  "age": 44,
+  "location": "福州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.33,
+  "avatarType": "high_openness"
+}

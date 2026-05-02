@@ -1,0 +1,13 @@
+{
+  "id": "agent_497",
+  "name": "闫盼",
+  "realName": "闫盼",
+  "gender": "female",
+  "age": 44,
+  "location": "温州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

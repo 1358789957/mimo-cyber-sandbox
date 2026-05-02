@@ -1,0 +1,13 @@
+{
+  "id": "agent_42",
+  "name": "师梅",
+  "realName": "师梅",
+  "gender": "female",
+  "age": 30,
+  "location": "深圳市",
+  "occupation": "HR",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

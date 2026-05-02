@@ -1,0 +1,13 @@
+{
+  "id": "agent_1819",
+  "name": "章白",
+  "realName": "章白",
+  "gender": "female",
+  "age": 28,
+  "location": "南宁市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

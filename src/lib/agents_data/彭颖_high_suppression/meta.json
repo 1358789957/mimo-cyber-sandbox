@@ -1,0 +1,13 @@
+{
+  "id": "agent_1411",
+  "name": "彭颖",
+  "realName": "彭颖",
+  "gender": "female",
+  "age": 42,
+  "location": "绍兴市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

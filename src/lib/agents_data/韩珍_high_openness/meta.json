@@ -1,0 +1,13 @@
+{
+  "id": "agent_1375",
+  "name": "韩珍",
+  "realName": "韩珍",
+  "gender": "female",
+  "age": 51,
+  "location": "烟台市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

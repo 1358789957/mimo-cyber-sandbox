@@ -1,0 +1,13 @@
+{
+  "id": "agent_144",
+  "name": "柯央",
+  "realName": "柯央",
+  "gender": "female",
+  "age": 36,
+  "location": "石家庄市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

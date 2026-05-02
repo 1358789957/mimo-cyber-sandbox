@@ -1,0 +1,13 @@
+{
+  "id": "agent_1955",
+  "name": "靳梦",
+  "realName": "靳梦",
+  "gender": "female",
+  "age": 19,
+  "location": "绍兴市",
+  "occupation": "在校生",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

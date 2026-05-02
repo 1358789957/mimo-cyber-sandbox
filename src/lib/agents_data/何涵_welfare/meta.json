@@ -1,0 +1,13 @@
+{
+  "id": "agent_1763",
+  "name": "何涵",
+  "realName": "何涵",
+  "gender": "female",
+  "age": 23,
+  "location": "嘉兴市",
+  "occupation": "幼师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.13,
+  "arousalLevel": 0.13,
+  "avatarType": "welfare"
+}

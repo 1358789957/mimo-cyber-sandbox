@@ -1,0 +1,13 @@
+{
+  "id": "agent_1947",
+  "name": "霍琴",
+  "realName": "霍琴",
+  "gender": "female",
+  "age": 42,
+  "location": "青岛市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

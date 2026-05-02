@@ -1,0 +1,13 @@
+{
+  "id": "agent_1796",
+  "name": "纪婷",
+  "realName": "纪婷",
+  "gender": "female",
+  "age": 30,
+  "location": "郑州市",
+  "occupation": "护士",
+  "opennessIndex": 0.08,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.26,
+  "avatarType": "normal"
+}

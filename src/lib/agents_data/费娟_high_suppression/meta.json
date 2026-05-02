@@ -1,0 +1,13 @@
+{
+  "id": "agent_303",
+  "name": "费娟",
+  "realName": "费娟",
+  "gender": "female",
+  "age": 38,
+  "location": "南昌市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.67,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

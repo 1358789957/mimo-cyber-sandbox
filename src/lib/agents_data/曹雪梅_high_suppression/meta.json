@@ -1,0 +1,13 @@
+{
+  "id": "agent_1402",
+  "name": "曹雪梅",
+  "realName": "曹雪梅",
+  "gender": "female",
+  "age": 54,
+  "location": "常州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

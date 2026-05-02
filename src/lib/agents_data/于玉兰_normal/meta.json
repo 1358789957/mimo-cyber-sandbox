@@ -1,0 +1,13 @@
+{
+  "id": "agent_1424",
+  "name": "于玉兰",
+  "realName": "于玉兰",
+  "gender": "female",
+  "age": 26,
+  "location": "烟台市",
+  "occupation": "客服",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

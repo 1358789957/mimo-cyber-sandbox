@@ -1,0 +1,13 @@
+{
+  "id": "agent_1223",
+  "name": "席海燕",
+  "realName": "席海燕",
+  "gender": "female",
+  "age": 22,
+  "location": "成都市",
+  "occupation": "实习生",
+  "opennessIndex": 0.06,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

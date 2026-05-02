@@ -1,0 +1,13 @@
+{
+  "id": "agent_1529",
+  "name": "卢娜",
+  "realName": "卢娜",
+  "gender": "female",
+  "age": 51,
+  "location": "青岛市",
+  "occupation": "店长",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_813",
+  "name": "柴宇",
+  "realName": "柴宇",
+  "gender": "female",
+  "age": 32,
+  "location": "上海市",
+  "occupation": "销售",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

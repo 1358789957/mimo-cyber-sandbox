@@ -1,0 +1,13 @@
+{
+  "id": "agent_1263",
+  "name": "曲淑英",
+  "realName": "曲淑英",
+  "gender": "female",
+  "age": 19,
+  "location": "乌鲁木齐市",
+  "occupation": "待业",
+  "opennessIndex": 0.67,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1316",
+  "name": "韦玥",
+  "realName": "韦玥",
+  "gender": "female",
+  "age": 46,
+  "location": "绍兴市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

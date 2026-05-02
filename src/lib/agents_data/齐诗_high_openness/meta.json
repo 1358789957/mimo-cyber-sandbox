@@ -1,0 +1,13 @@
+{
+  "id": "agent_855",
+  "name": "齐诗",
+  "realName": "齐诗",
+  "gender": "female",
+  "age": 32,
+  "location": "杭州市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_890",
+  "name": "阮蓉",
+  "realName": "阮蓉",
+  "gender": "female",
+  "age": 19,
+  "location": "烟台市",
+  "occupation": "待业",
+  "opennessIndex": 0.2,
+  "suppressionIndex": 0.16,
+  "arousalLevel": 0.11,
+  "avatarType": "normal"
+}

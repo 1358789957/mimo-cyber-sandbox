@@ -1,0 +1,13 @@
+{
+  "id": "agent_1396",
+  "name": "巫初",
+  "realName": "巫初",
+  "gender": "female",
+  "age": 51,
+  "location": "昆明市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

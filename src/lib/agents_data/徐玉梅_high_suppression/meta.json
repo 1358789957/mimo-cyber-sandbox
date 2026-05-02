@@ -1,0 +1,13 @@
+{
+  "id": "agent_432",
+  "name": "徐玉梅",
+  "realName": "徐玉梅",
+  "gender": "female",
+  "age": 43,
+  "location": "北京市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

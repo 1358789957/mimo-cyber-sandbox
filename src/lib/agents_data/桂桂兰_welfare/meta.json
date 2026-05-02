@@ -1,0 +1,13 @@
+{
+  "id": "agent_148",
+  "name": "桂桂兰",
+  "realName": "桂桂兰",
+  "gender": "female",
+  "age": 22,
+  "location": "台州市",
+  "occupation": "实习生",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.12,
+  "arousalLevel": 0.38,
+  "avatarType": "welfare"
+}

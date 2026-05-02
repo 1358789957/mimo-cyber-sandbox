@@ -1,0 +1,13 @@
+{
+  "id": "agent_369",
+  "name": "黎菲",
+  "realName": "黎菲",
+  "gender": "female",
+  "age": 28,
+  "location": "兰州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.76,
+  "suppressionIndex": 0.22,
+  "arousalLevel": 0.11,
+  "avatarType": "high_openness"
+}

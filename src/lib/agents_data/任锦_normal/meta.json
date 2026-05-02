@@ -1,0 +1,13 @@
+{
+  "id": "agent_1011",
+  "name": "任锦",
+  "realName": "任锦",
+  "gender": "female",
+  "age": 38,
+  "location": "台州市",
+  "occupation": "医生",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

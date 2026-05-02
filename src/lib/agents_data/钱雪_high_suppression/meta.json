@@ -1,0 +1,13 @@
+{
+  "id": "agent_1487",
+  "name": "钱雪",
+  "realName": "钱雪",
+  "gender": "female",
+  "age": 43,
+  "location": "武汉市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

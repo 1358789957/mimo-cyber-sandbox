@@ -1,0 +1,13 @@
+{
+  "id": "agent_1275",
+  "name": "孙婷",
+  "realName": "孙婷",
+  "gender": "female",
+  "age": 47,
+  "location": "乌鲁木齐市",
+  "occupation": "医生",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.1,
+  "avatarType": "high_openness"
+}

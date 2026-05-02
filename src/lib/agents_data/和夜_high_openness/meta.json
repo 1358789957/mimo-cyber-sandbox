@@ -1,0 +1,13 @@
+{
+  "id": "agent_493",
+  "name": "和夜",
+  "realName": "和夜",
+  "gender": "female",
+  "age": 38,
+  "location": "哈尔滨市",
+  "occupation": "店长",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.29,
+  "avatarType": "high_openness"
+}

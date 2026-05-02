@@ -1,0 +1,13 @@
+{
+  "id": "agent_1513",
+  "name": "兰秀珍",
+  "realName": "兰秀珍",
+  "gender": "female",
+  "age": 44,
+  "location": "西安市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

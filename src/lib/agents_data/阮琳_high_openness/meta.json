@@ -1,0 +1,13 @@
+{
+  "id": "agent_1938",
+  "name": "阮琳",
+  "realName": "阮琳",
+  "gender": "female",
+  "age": 19,
+  "location": "烟台市",
+  "occupation": "实习生",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.28,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1462",
+  "name": "汤南",
+  "realName": "汤南",
+  "gender": "female",
+  "age": 18,
+  "location": "杭州市",
+  "occupation": "画师",
+  "opennessIndex": 0.08,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.1,
+  "avatarType": "normal"
+}

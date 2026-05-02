@@ -1,0 +1,13 @@
+{
+  "id": "agent_853",
+  "name": "辛欣",
+  "realName": "辛欣",
+  "gender": "female",
+  "age": 44,
+  "location": "成都市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.01,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1660",
+  "name": "边念",
+  "realName": "边念",
+  "gender": "female",
+  "age": 27,
+  "location": "南通市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.06,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.12,
+  "avatarType": "normal"
+}

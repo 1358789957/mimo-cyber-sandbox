@@ -1,0 +1,13 @@
+{
+  "id": "agent_404",
+  "name": "乔淑英",
+  "realName": "乔淑英",
+  "gender": "female",
+  "age": 53,
+  "location": "南宁市",
+  "occupation": "医生",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

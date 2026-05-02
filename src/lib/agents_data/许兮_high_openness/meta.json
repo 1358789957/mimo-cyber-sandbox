@@ -1,0 +1,13 @@
+{
+  "id": "agent_675",
+  "name": "许兮",
+  "realName": "许兮",
+  "gender": "female",
+  "age": 26,
+  "location": "深圳市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

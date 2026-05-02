@@ -1,0 +1,13 @@
+{
+  "id": "agent_704",
+  "name": "时秀珍",
+  "realName": "时秀珍",
+  "gender": "female",
+  "age": 46,
+  "location": "广州市",
+  "occupation": "医生",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.07,
+  "avatarType": "normal"
+}

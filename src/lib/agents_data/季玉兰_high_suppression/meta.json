@@ -1,0 +1,13 @@
+{
+  "id": "agent_395",
+  "name": "季玉兰",
+  "realName": "季玉兰",
+  "gender": "female",
+  "age": 54,
+  "location": "东莞市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

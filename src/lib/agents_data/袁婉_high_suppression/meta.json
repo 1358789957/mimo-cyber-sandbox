@@ -1,0 +1,13 @@
+{
+  "id": "agent_762",
+  "name": "袁婉",
+  "realName": "袁婉",
+  "gender": "female",
+  "age": 24,
+  "location": "合肥市",
+  "occupation": "文案",
+  "opennessIndex": 0.06,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

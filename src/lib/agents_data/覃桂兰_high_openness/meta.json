@@ -1,0 +1,13 @@
+{
+  "id": "agent_454",
+  "name": "覃桂兰",
+  "realName": "覃桂兰",
+  "gender": "female",
+  "age": 40,
+  "location": "西安市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

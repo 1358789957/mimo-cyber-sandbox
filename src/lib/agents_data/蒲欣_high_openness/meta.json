@@ -1,0 +1,13 @@
+{
+  "id": "agent_944",
+  "name": "蒲欣",
+  "realName": "蒲欣",
+  "gender": "female",
+  "age": 54,
+  "location": "郑州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.29,
+  "avatarType": "high_openness"
+}

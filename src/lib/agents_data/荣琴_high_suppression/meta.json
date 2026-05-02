@@ -1,0 +1,13 @@
+{
+  "id": "agent_1962",
+  "name": "荣琴",
+  "realName": "荣琴",
+  "gender": "female",
+  "age": 36,
+  "location": "宁波市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

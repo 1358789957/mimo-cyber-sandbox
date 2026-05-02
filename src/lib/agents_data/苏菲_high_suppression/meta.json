@@ -1,0 +1,13 @@
+{
+  "id": "agent_81",
+  "name": "苏菲",
+  "realName": "苏菲",
+  "gender": "female",
+  "age": 34,
+  "location": "绍兴市",
+  "occupation": "幼师",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

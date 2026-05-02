@@ -1,0 +1,13 @@
+{
+  "id": "agent_237",
+  "name": "余心",
+  "realName": "余心",
+  "gender": "female",
+  "age": 22,
+  "location": "大连市",
+  "occupation": "实习生",
+  "opennessIndex": 0.31,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

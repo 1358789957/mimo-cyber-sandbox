@@ -1,0 +1,13 @@
+{
+  "id": "agent_1328",
+  "name": "马敏",
+  "realName": "马敏",
+  "gender": "female",
+  "age": 33,
+  "location": "中山市",
+  "occupation": "设计师",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

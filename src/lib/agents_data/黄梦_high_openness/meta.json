@@ -1,0 +1,13 @@
+{
+  "id": "agent_397",
+  "name": "黄梦",
+  "realName": "黄梦",
+  "gender": "female",
+  "age": 52,
+  "location": "南昌市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_356",
+  "name": "卜亦",
+  "realName": "卜亦",
+  "gender": "female",
+  "age": 24,
+  "location": "太原市",
+  "occupation": "美工",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1049",
+  "name": "倪海燕",
+  "realName": "倪海燕",
+  "gender": "female",
+  "age": 23,
+  "location": "深圳市",
+  "occupation": "策划",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

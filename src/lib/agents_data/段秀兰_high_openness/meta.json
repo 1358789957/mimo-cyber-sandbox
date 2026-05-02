@@ -1,0 +1,13 @@
+{
+  "id": "agent_1650",
+  "name": "段秀兰",
+  "realName": "段秀兰",
+  "gender": "female",
+  "age": 33,
+  "location": "海口市",
+  "occupation": "程序员",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.21,
+  "arousalLevel": 0.13,
+  "avatarType": "high_openness"
+}

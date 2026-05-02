@@ -1,0 +1,13 @@
+{
+  "id": "agent_1461",
+  "name": "翟芳",
+  "realName": "翟芳",
+  "gender": "female",
+  "age": 38,
+  "location": "南京市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

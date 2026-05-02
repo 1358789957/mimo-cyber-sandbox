@@ -1,0 +1,13 @@
+{
+  "id": "agent_1218",
+  "name": "葛欣",
+  "realName": "葛欣",
+  "gender": "female",
+  "age": 55,
+  "location": "武汉市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.31,
+  "avatarType": "high_openness"
+}

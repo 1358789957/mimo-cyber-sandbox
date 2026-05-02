@@ -1,0 +1,13 @@
+{
+  "id": "agent_1573",
+  "name": "于丹",
+  "realName": "于丹",
+  "gender": "female",
+  "age": 18,
+  "location": "郑州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.21,
+  "arousalLevel": 0.26,
+  "avatarType": "welfare"
+}

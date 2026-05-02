@@ -1,0 +1,13 @@
+{
+  "id": "agent_1749",
+  "name": "司蓉",
+  "realName": "司蓉",
+  "gender": "female",
+  "age": 23,
+  "location": "上海市",
+  "occupation": "客服",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

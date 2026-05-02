@@ -1,0 +1,13 @@
+{
+  "id": "agent_2000",
+  "name": "解宇",
+  "realName": "解宇",
+  "gender": "female",
+  "age": 33,
+  "location": "南昌市",
+  "occupation": "护士",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.03,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1654",
+  "name": "苏盼",
+  "realName": "苏盼",
+  "gender": "female",
+  "age": 25,
+  "location": "兰州市",
+  "occupation": "销售",
+  "opennessIndex": 0.33,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

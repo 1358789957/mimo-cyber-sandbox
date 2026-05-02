@@ -1,0 +1,13 @@
+{
+  "id": "agent_1391",
+  "name": "潘颖",
+  "realName": "潘颖",
+  "gender": "female",
+  "age": 20,
+  "location": "长春市",
+  "occupation": "实习生",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

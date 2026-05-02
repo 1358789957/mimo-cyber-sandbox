@@ -1,0 +1,13 @@
+{
+  "id": "agent_1862",
+  "name": "戚子",
+  "realName": "戚子",
+  "gender": "female",
+  "age": 28,
+  "location": "台州市",
+  "occupation": "销售",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_767",
+  "name": "季央",
+  "realName": "季央",
+  "gender": "female",
+  "age": 50,
+  "location": "成都市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.24,
+  "avatarType": "high_openness"
+}

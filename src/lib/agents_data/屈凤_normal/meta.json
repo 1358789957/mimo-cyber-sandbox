@@ -1,0 +1,13 @@
+{
+  "id": "agent_1313",
+  "name": "屈凤",
+  "realName": "屈凤",
+  "gender": "female",
+  "age": 28,
+  "location": "上海市",
+  "occupation": "护士",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.34,
+  "avatarType": "normal"
+}

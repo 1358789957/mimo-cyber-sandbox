@@ -1,0 +1,13 @@
+{
+  "id": "agent_809",
+  "name": "苟寻",
+  "realName": "苟寻",
+  "gender": "female",
+  "age": 25,
+  "location": "厦门市",
+  "occupation": "幼师",
+  "opennessIndex": 0.18,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.23,
+  "avatarType": "normal"
+}

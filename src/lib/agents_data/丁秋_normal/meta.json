@@ -1,0 +1,13 @@
+{
+  "id": "agent_1073",
+  "name": "丁秋",
+  "realName": "丁秋",
+  "gender": "female",
+  "age": 25,
+  "location": "徐州市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_515",
+  "name": "肖芳",
+  "realName": "肖芳",
+  "gender": "female",
+  "age": 34,
+  "location": "海口市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.07,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

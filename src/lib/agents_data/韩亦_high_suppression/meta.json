@@ -1,0 +1,13 @@
+{
+  "id": "agent_15",
+  "name": "韩亦",
+  "realName": "韩亦",
+  "gender": "female",
+  "age": 48,
+  "location": "太原市",
+  "occupation": "店长",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

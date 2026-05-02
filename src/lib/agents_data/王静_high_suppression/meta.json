@@ -1,0 +1,13 @@
+{
+  "id": "agent_1952",
+  "name": "王静",
+  "realName": "王静",
+  "gender": "female",
+  "age": 47,
+  "location": "长沙市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_267",
+  "name": "项红",
+  "realName": "项红",
+  "gender": "female",
+  "age": 51,
+  "location": "西安市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

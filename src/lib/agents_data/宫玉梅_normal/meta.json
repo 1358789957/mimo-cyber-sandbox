@@ -1,0 +1,13 @@
+{
+  "id": "agent_1501",
+  "name": "宫玉梅",
+  "realName": "宫玉梅",
+  "gender": "female",
+  "age": 25,
+  "location": "温州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

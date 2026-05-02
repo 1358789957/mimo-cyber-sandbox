@@ -1,0 +1,13 @@
+{
+  "id": "agent_234",
+  "name": "何红",
+  "realName": "何红",
+  "gender": "female",
+  "age": 33,
+  "location": "台州市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.02,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

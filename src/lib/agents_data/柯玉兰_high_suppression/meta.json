@@ -1,0 +1,13 @@
+{
+  "id": "agent_1479",
+  "name": "柯玉兰",
+  "realName": "柯玉兰",
+  "gender": "female",
+  "age": 46,
+  "location": "青岛市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.67,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

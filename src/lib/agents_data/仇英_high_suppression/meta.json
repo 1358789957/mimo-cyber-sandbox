@@ -1,0 +1,13 @@
+{
+  "id": "agent_511",
+  "name": "仇英",
+  "realName": "仇英",
+  "gender": "female",
+  "age": 52,
+  "location": "成都市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

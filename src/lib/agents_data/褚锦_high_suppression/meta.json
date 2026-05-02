@@ -1,0 +1,13 @@
+{
+  "id": "agent_381",
+  "name": "褚锦",
+  "realName": "褚锦",
+  "gender": "female",
+  "age": 53,
+  "location": "长沙市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

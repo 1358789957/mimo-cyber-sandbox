@@ -1,0 +1,13 @@
+{
+  "id": "agent_309",
+  "name": "董夕",
+  "realName": "董夕",
+  "gender": "female",
+  "age": 44,
+  "location": "合肥市",
+  "occupation": "店长",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

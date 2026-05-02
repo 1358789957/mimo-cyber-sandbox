@@ -1,0 +1,13 @@
+{
+  "id": "agent_1820",
+  "name": "兰语",
+  "realName": "兰语",
+  "gender": "female",
+  "age": 54,
+  "location": "南昌市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

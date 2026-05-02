@@ -1,0 +1,13 @@
+{
+  "id": "agent_315",
+  "name": "牛春梅",
+  "realName": "牛春梅",
+  "gender": "female",
+  "age": 53,
+  "location": "兰州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

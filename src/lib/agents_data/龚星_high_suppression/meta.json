@@ -1,0 +1,13 @@
+{
+  "id": "agent_1337",
+  "name": "龚星",
+  "realName": "龚星",
+  "gender": "female",
+  "age": 36,
+  "location": "郑州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

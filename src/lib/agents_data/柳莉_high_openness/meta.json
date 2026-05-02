@@ -1,0 +1,13 @@
+{
+  "id": "agent_1586",
+  "name": "柳莉",
+  "realName": "柳莉",
+  "gender": "female",
+  "age": 53,
+  "location": "无锡市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.3,
+  "avatarType": "high_openness"
+}

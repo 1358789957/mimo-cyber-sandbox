@@ -1,0 +1,13 @@
+{
+  "id": "agent_828",
+  "name": "麻佳",
+  "realName": "麻佳",
+  "gender": "female",
+  "age": 26,
+  "location": "杭州市",
+  "occupation": "HR",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.11,
+  "avatarType": "high_openness"
+}

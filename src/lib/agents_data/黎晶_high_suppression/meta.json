@@ -1,0 +1,13 @@
+{
+  "id": "agent_1491",
+  "name": "黎晶",
+  "realName": "黎晶",
+  "gender": "female",
+  "age": 49,
+  "location": "常州市",
+  "occupation": "医生",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

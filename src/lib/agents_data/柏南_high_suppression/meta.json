@@ -1,0 +1,13 @@
+{
+  "id": "agent_12",
+  "name": "柏南",
+  "realName": "柏南",
+  "gender": "female",
+  "age": 35,
+  "location": "广州市",
+  "occupation": "HR",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

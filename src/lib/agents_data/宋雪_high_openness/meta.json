@@ -1,0 +1,13 @@
+{
+  "id": "agent_1371",
+  "name": "宋雪",
+  "realName": "宋雪",
+  "gender": "female",
+  "age": 33,
+  "location": "石家庄市",
+  "occupation": "护士",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.36,
+  "avatarType": "high_openness"
+}

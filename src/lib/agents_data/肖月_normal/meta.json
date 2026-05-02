@@ -1,0 +1,13 @@
+{
+  "id": "agent_104",
+  "name": "肖月",
+  "realName": "肖月",
+  "gender": "female",
+  "age": 25,
+  "location": "中山市",
+  "occupation": "设计师",
+  "opennessIndex": 0.23,
+  "suppressionIndex": 0.1,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

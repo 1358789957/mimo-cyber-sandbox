@@ -1,0 +1,13 @@
+{
+  "id": "agent_238",
+  "name": "辛翠",
+  "realName": "辛翠",
+  "gender": "female",
+  "age": 34,
+  "location": "厦门市",
+  "occupation": "文案",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.25,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1009",
+  "name": "秦菲",
+  "realName": "秦菲",
+  "gender": "female",
+  "age": 34,
+  "location": "烟台市",
+  "occupation": "美工",
+  "opennessIndex": 0.33,
+  "suppressionIndex": 0.02,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

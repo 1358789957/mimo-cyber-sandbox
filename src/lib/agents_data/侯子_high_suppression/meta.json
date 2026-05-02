@@ -1,0 +1,13 @@
+{
+  "id": "agent_320",
+  "name": "侯子",
+  "realName": "侯子",
+  "gender": "female",
+  "age": 35,
+  "location": "海口市",
+  "occupation": "自媒体",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

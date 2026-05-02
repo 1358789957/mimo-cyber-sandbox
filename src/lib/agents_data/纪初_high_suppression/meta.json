@@ -1,0 +1,13 @@
+{
+  "id": "agent_502",
+  "name": "纪初",
+  "realName": "纪初",
+  "gender": "female",
+  "age": 51,
+  "location": "合肥市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

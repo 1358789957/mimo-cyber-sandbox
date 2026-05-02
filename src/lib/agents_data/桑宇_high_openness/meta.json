@@ -1,0 +1,13 @@
+{
+  "id": "agent_1891",
+  "name": "桑宇",
+  "realName": "桑宇",
+  "gender": "female",
+  "age": 52,
+  "location": "杭州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

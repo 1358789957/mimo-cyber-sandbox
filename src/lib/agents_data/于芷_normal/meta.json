@@ -1,0 +1,13 @@
+{
+  "id": "agent_1109",
+  "name": "于芷",
+  "realName": "于芷",
+  "gender": "female",
+  "age": 18,
+  "location": "金华市",
+  "occupation": "在校生",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

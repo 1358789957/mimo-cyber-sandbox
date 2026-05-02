@@ -1,0 +1,13 @@
+{
+  "id": "agent_1747",
+  "name": "祁琴",
+  "realName": "祁琴",
+  "gender": "female",
+  "age": 30,
+  "location": "南通市",
+  "occupation": "客服",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.16,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

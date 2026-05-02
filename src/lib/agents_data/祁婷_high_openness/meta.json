@@ -1,0 +1,13 @@
+{
+  "id": "agent_1728",
+  "name": "祁婷",
+  "realName": "祁婷",
+  "gender": "female",
+  "age": 55,
+  "location": "郑州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.21,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_470",
+  "name": "罗秀英",
+  "realName": "罗秀英",
+  "gender": "female",
+  "age": 20,
+  "location": "武汉市",
+  "occupation": "画师",
+  "opennessIndex": 0.39,
+  "suppressionIndex": 0.25,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

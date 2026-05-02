@@ -1,0 +1,13 @@
+{
+  "id": "agent_1272",
+  "name": "柴秋",
+  "realName": "柴秋",
+  "gender": "female",
+  "age": 42,
+  "location": "昆明市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1270",
+  "name": "庞颖",
+  "realName": "庞颖",
+  "gender": "female",
+  "age": 23,
+  "location": "天津市",
+  "occupation": "护士",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 0.18,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

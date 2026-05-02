@@ -1,0 +1,13 @@
+{
+  "id": "agent_1193",
+  "name": "梅兮",
+  "realName": "梅兮",
+  "gender": "female",
+  "age": 55,
+  "location": "东莞市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.3,
+  "avatarType": "high_openness"
+}

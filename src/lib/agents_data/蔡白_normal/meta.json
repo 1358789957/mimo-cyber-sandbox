@@ -1,0 +1,13 @@
+{
+  "id": "agent_1537",
+  "name": "蔡白",
+  "realName": "蔡白",
+  "gender": "female",
+  "age": 28,
+  "location": "杭州市",
+  "occupation": "会计",
+  "opennessIndex": 0.48,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

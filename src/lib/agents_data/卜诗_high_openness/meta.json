@@ -1,0 +1,13 @@
+{
+  "id": "agent_1541",
+  "name": "卜诗",
+  "realName": "卜诗",
+  "gender": "female",
+  "age": 52,
+  "location": "上海市",
+  "occupation": "医生",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

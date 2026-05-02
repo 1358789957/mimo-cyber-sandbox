@@ -1,0 +1,13 @@
+{
+  "id": "agent_1090",
+  "name": "薛玉珍",
+  "realName": "薛玉珍",
+  "gender": "female",
+  "age": 41,
+  "location": "无锡市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

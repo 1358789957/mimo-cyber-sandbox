@@ -1,0 +1,13 @@
+{
+  "id": "agent_319",
+  "name": "鲍燕",
+  "realName": "鲍燕",
+  "gender": "female",
+  "age": 41,
+  "location": "成都市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

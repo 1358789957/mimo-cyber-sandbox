@@ -1,0 +1,13 @@
+{
+  "id": "agent_345",
+  "name": "曲琳",
+  "realName": "曲琳",
+  "gender": "female",
+  "age": 36,
+  "location": "上海市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

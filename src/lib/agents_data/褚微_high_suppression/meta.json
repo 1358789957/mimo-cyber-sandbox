@@ -1,0 +1,13 @@
+{
+  "id": "agent_7",
+  "name": "褚微",
+  "realName": "褚微",
+  "gender": "female",
+  "age": 33,
+  "location": "宁波市",
+  "occupation": "策划",
+  "opennessIndex": 0.15,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

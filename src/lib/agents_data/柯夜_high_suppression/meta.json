@@ -1,0 +1,13 @@
+{
+  "id": "agent_102",
+  "name": "柯夜",
+  "realName": "柯夜",
+  "gender": "female",
+  "age": 53,
+  "location": "台州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

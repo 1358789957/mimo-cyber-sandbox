@@ -1,0 +1,13 @@
+{
+  "id": "agent_62",
+  "name": "管诗",
+  "realName": "管诗",
+  "gender": "female",
+  "age": 26,
+  "location": "东莞市",
+  "occupation": "护士",
+  "opennessIndex": 0.44,
+  "suppressionIndex": 0.22,
+  "arousalLevel": 0.37,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_263",
+  "name": "史冰",
+  "realName": "史冰",
+  "gender": "female",
+  "age": 43,
+  "location": "东莞市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.35,
+  "avatarType": "high_openness"
+}

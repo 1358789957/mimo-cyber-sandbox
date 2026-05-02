@@ -1,0 +1,13 @@
+{
+  "id": "agent_1692",
+  "name": "文悦",
+  "realName": "文悦",
+  "gender": "female",
+  "age": 46,
+  "location": "郑州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.01,
+  "avatarType": "high_openness"
+}

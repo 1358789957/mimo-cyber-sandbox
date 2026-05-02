@@ -1,0 +1,13 @@
+{
+  "id": "agent_1317",
+  "name": "全安",
+  "realName": "全安",
+  "gender": "female",
+  "age": 45,
+  "location": "长沙市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

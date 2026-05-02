@@ -1,0 +1,13 @@
+{
+  "id": "agent_1548",
+  "name": "刘桂兰",
+  "realName": "刘桂兰",
+  "gender": "female",
+  "age": 36,
+  "location": "中山市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

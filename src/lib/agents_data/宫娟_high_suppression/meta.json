@@ -1,0 +1,13 @@
+{
+  "id": "agent_115",
+  "name": "宫娟",
+  "realName": "宫娟",
+  "gender": "female",
+  "age": 43,
+  "location": "中山市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

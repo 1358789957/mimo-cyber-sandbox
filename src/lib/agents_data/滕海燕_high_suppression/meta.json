@@ -1,0 +1,13 @@
+{
+  "id": "agent_512",
+  "name": "滕海燕",
+  "realName": "滕海燕",
+  "gender": "female",
+  "age": 46,
+  "location": "嘉兴市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

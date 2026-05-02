@@ -1,0 +1,13 @@
+{
+  "id": "agent_1553",
+  "name": "关清",
+  "realName": "关清",
+  "gender": "female",
+  "age": 47,
+  "location": "长沙市",
+  "occupation": "投资人",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0.23,
+  "avatarType": "normal"
+}

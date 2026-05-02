@@ -1,0 +1,13 @@
+{
+  "id": "agent_1287",
+  "name": "辛梦",
+  "realName": "辛梦",
+  "gender": "female",
+  "age": 23,
+  "location": "苏州市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1393",
+  "name": "褚凤英",
+  "realName": "褚凤英",
+  "gender": "female",
+  "age": 53,
+  "location": "北京市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

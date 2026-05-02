@@ -1,0 +1,13 @@
+{
+  "id": "agent_1368",
+  "name": "李初",
+  "realName": "李初",
+  "gender": "female",
+  "age": 43,
+  "location": "西安市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

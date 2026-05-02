@@ -1,0 +1,13 @@
+{
+  "id": "agent_984",
+  "name": "高凤英",
+  "realName": "高凤英",
+  "gender": "female",
+  "age": 44,
+  "location": "青岛市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

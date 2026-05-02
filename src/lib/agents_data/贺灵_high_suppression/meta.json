@@ -1,0 +1,13 @@
+{
+  "id": "agent_146",
+  "name": "贺灵",
+  "realName": "贺灵",
+  "gender": "female",
+  "age": 43,
+  "location": "太原市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 1,
+  "arousalLevel": 0,
+  "avatarType": "high_suppression"
+}

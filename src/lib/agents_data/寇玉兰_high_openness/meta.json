@@ -1,0 +1,13 @@
+{
+  "id": "agent_949",
+  "name": "寇玉兰",
+  "realName": "寇玉兰",
+  "gender": "female",
+  "age": 37,
+  "location": "嘉兴市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.05,
+  "avatarType": "high_openness"
+}

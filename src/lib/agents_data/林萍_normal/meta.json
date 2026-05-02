@@ -1,0 +1,13 @@
+{
+  "id": "agent_1939",
+  "name": "林萍",
+  "realName": "林萍",
+  "gender": "female",
+  "age": 30,
+  "location": "金华市",
+  "occupation": "策划",
+  "opennessIndex": 0.05,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.02,
+  "avatarType": "normal"
+}

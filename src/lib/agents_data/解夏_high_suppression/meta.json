@@ -1,0 +1,13 @@
+{
+  "id": "agent_1387",
+  "name": "解夏",
+  "realName": "解夏",
+  "gender": "female",
+  "age": 41,
+  "location": "南宁市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

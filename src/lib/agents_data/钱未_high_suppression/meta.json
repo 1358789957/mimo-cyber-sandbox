@@ -1,0 +1,13 @@
+{
+  "id": "agent_1449",
+  "name": "钱未",
+  "realName": "钱未",
+  "gender": "female",
+  "age": 25,
+  "location": "长沙市",
+  "occupation": "客服",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

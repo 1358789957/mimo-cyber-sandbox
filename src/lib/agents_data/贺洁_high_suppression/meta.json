@@ -1,0 +1,13 @@
+{
+  "id": "agent_1007",
+  "name": "贺洁",
+  "realName": "贺洁",
+  "gender": "female",
+  "age": 37,
+  "location": "金华市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

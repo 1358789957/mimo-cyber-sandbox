@@ -1,0 +1,13 @@
+{
+  "id": "agent_1261",
+  "name": "柯芳",
+  "realName": "柯芳",
+  "gender": "female",
+  "age": 26,
+  "location": "泉州市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.05,
+  "arousalLevel": 0.1,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_743",
+  "name": "辛悦",
+  "realName": "辛悦",
+  "gender": "female",
+  "age": 27,
+  "location": "太原市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.29,
+  "avatarType": "high_openness"
+}

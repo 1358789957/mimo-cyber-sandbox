@@ -1,0 +1,13 @@
+{
+  "id": "agent_1919",
+  "name": "陈芳",
+  "realName": "陈芳",
+  "gender": "female",
+  "age": 38,
+  "location": "大连市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

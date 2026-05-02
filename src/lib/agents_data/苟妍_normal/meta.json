@@ -1,0 +1,13 @@
+{
+  "id": "agent_92",
+  "name": "苟妍",
+  "realName": "苟妍",
+  "gender": "female",
+  "age": 34,
+  "location": "珠海市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.27,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_918",
+  "name": "余宁",
+  "realName": "余宁",
+  "gender": "female",
+  "age": 48,
+  "location": "武汉市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

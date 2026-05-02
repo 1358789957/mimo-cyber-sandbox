@@ -1,0 +1,13 @@
+{
+  "id": "agent_1577",
+  "name": "庞萍",
+  "realName": "庞萍",
+  "gender": "female",
+  "age": 33,
+  "location": "南宁市",
+  "occupation": "护士",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

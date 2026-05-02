@@ -1,0 +1,13 @@
+{
+  "id": "agent_308",
+  "name": "解芳",
+  "realName": "解芳",
+  "gender": "female",
+  "age": 32,
+  "location": "无锡市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.35,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

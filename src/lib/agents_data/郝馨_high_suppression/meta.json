@@ -1,0 +1,13 @@
+{
+  "id": "agent_221",
+  "name": "郝馨",
+  "realName": "郝馨",
+  "gender": "female",
+  "age": 46,
+  "location": "武汉市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

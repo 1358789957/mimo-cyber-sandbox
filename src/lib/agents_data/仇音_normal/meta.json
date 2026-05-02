@@ -1,0 +1,13 @@
+{
+  "id": "agent_1433",
+  "name": "仇音",
+  "realName": "仇音",
+  "gender": "female",
+  "age": 34,
+  "location": "苏州市",
+  "occupation": "设计师",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.06,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

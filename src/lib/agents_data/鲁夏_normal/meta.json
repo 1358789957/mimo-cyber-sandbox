@@ -1,0 +1,13 @@
+{
+  "id": "agent_124",
+  "name": "鲁夏",
+  "realName": "鲁夏",
+  "gender": "female",
+  "age": 18,
+  "location": "绍兴市",
+  "occupation": "待业",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.34,
+  "avatarType": "normal"
+}

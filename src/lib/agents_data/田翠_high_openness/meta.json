@@ -1,0 +1,13 @@
+{
+  "id": "agent_1465",
+  "name": "田翠",
+  "realName": "田翠",
+  "gender": "female",
+  "age": 47,
+  "location": "太原市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

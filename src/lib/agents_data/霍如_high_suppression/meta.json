@@ -1,0 +1,13 @@
+{
+  "id": "agent_1581",
+  "name": "霍如",
+  "realName": "霍如",
+  "gender": "female",
+  "age": 25,
+  "location": "无锡市",
+  "occupation": "护士",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

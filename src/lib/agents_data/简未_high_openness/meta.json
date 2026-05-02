@@ -1,0 +1,13 @@
+{
+  "id": "agent_1556",
+  "name": "简未",
+  "realName": "简未",
+  "gender": "female",
+  "age": 49,
+  "location": "成都市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.36,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_521",
+  "name": "崔梅",
+  "realName": "崔梅",
+  "gender": "female",
+  "age": 32,
+  "location": "南昌市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.22,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

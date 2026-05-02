@@ -1,0 +1,13 @@
+{
+  "id": "agent_1571",
+  "name": "冯雅",
+  "realName": "冯雅",
+  "gender": "female",
+  "age": 54,
+  "location": "北京市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

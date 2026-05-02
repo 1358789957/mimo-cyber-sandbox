@@ -1,0 +1,13 @@
+{
+  "id": "agent_499",
+  "name": "熊莉",
+  "realName": "熊莉",
+  "gender": "female",
+  "age": 27,
+  "location": "中山市",
+  "occupation": "文案",
+  "opennessIndex": 0.67,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

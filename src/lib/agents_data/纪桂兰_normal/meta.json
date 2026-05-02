@@ -1,0 +1,13 @@
+{
+  "id": "agent_1293",
+  "name": "纪桂兰",
+  "realName": "纪桂兰",
+  "gender": "female",
+  "age": 22,
+  "location": "武汉市",
+  "occupation": "实习生",
+  "opennessIndex": 0.55,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

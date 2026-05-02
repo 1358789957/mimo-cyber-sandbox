@@ -1,0 +1,13 @@
+{
+  "id": "agent_907",
+  "name": "柴娟",
+  "realName": "柴娟",
+  "gender": "female",
+  "age": 49,
+  "location": "海口市",
+  "occupation": "投资人",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

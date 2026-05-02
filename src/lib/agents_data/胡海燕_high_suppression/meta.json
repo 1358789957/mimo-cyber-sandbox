@@ -1,0 +1,13 @@
+{
+  "id": "agent_1766",
+  "name": "胡海燕",
+  "realName": "胡海燕",
+  "gender": "female",
+  "age": 45,
+  "location": "南通市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

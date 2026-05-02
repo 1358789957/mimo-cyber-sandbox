@@ -1,0 +1,13 @@
+{
+  "id": "agent_1002",
+  "name": "翟妍",
+  "realName": "翟妍",
+  "gender": "female",
+  "age": 27,
+  "location": "烟台市",
+  "occupation": "护士",
+  "opennessIndex": 0.24,
+  "suppressionIndex": 0.05,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

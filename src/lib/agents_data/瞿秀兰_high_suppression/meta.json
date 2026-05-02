@@ -1,0 +1,13 @@
+{
+  "id": "agent_924",
+  "name": "瞿秀兰",
+  "realName": "瞿秀兰",
+  "gender": "female",
+  "age": 25,
+  "location": "哈尔滨市",
+  "occupation": "幼师",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

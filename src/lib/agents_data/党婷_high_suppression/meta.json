@@ -1,0 +1,13 @@
+{
+  "id": "agent_888",
+  "name": "党婷",
+  "realName": "党婷",
+  "gender": "female",
+  "age": 37,
+  "location": "广州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

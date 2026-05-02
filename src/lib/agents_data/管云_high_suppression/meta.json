@@ -1,0 +1,13 @@
+{
+  "id": "agent_1731",
+  "name": "管云",
+  "realName": "管云",
+  "gender": "female",
+  "age": 53,
+  "location": "乌鲁木齐市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

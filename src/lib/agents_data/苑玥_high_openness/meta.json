@@ -1,0 +1,13 @@
+{
+  "id": "agent_1085",
+  "name": "苑玥",
+  "realName": "苑玥",
+  "gender": "female",
+  "age": 50,
+  "location": "海口市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.2,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_86",
+  "name": "应欢",
+  "realName": "应欢",
+  "gender": "female",
+  "age": 30,
+  "location": "佛山市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.14,
+  "arousalLevel": 0.29,
+  "avatarType": "high_openness"
+}

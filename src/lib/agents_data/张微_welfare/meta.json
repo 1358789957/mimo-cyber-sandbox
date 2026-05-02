@@ -1,0 +1,13 @@
+{
+  "id": "agent_29",
+  "name": "张微",
+  "realName": "张微",
+  "gender": "female",
+  "age": 30,
+  "location": "嘉兴市",
+  "occupation": "美工",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.28,
+  "arousalLevel": 0.32,
+  "avatarType": "welfare"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1896",
+  "name": "梁春梅",
+  "realName": "梁春梅",
+  "gender": "female",
+  "age": 34,
+  "location": "太原市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.25,
+  "avatarType": "normal"
+}

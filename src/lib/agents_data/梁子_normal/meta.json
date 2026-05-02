@@ -1,0 +1,13 @@
+{
+  "id": "agent_545",
+  "name": "梁子",
+  "realName": "梁子",
+  "gender": "female",
+  "age": 24,
+  "location": "佛山市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.23,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.11,
+  "avatarType": "normal"
+}

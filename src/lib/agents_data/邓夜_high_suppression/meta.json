@@ -1,0 +1,13 @@
+{
+  "id": "agent_1348",
+  "name": "邓夜",
+  "realName": "邓夜",
+  "gender": "female",
+  "age": 49,
+  "location": "惠州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

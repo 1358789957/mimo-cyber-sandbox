@@ -1,0 +1,13 @@
+{
+  "id": "agent_844",
+  "name": "查紫",
+  "realName": "查紫",
+  "gender": "female",
+  "age": 30,
+  "location": "武汉市",
+  "occupation": "策划",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

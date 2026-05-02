@@ -1,0 +1,13 @@
+{
+  "id": "agent_1486",
+  "name": "柏玉英",
+  "realName": "柏玉英",
+  "gender": "female",
+  "age": 54,
+  "location": "南昌市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.3,
+  "avatarType": "high_openness"
+}

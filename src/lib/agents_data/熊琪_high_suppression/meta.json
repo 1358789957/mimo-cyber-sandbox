@@ -1,0 +1,13 @@
+{
+  "id": "agent_1641",
+  "name": "熊琪",
+  "realName": "熊琪",
+  "gender": "female",
+  "age": 48,
+  "location": "大连市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1458",
+  "name": "魏慧",
+  "realName": "魏慧",
+  "gender": "female",
+  "age": 27,
+  "location": "长沙市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

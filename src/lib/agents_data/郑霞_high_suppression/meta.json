@@ -1,0 +1,13 @@
+{
+  "id": "agent_1148",
+  "name": "郑霞",
+  "realName": "郑霞",
+  "gender": "female",
+  "age": 37,
+  "location": "哈尔滨市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

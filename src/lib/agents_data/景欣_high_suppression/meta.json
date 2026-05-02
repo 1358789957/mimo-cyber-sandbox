@@ -1,0 +1,13 @@
+{
+  "id": "agent_156",
+  "name": "景欣",
+  "realName": "景欣",
+  "gender": "female",
+  "age": 41,
+  "location": "郑州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

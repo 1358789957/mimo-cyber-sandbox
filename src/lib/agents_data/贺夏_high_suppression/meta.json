@@ -1,0 +1,13 @@
+{
+  "id": "agent_289",
+  "name": "贺夏",
+  "realName": "贺夏",
+  "gender": "female",
+  "age": 55,
+  "location": "无锡市",
+  "occupation": "医生",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 1,
+  "arousalLevel": 0,
+  "avatarType": "high_suppression"
+}

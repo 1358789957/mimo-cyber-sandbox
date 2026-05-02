@@ -1,0 +1,13 @@
+{
+  "id": "agent_269",
+  "name": "骆亦",
+  "realName": "骆亦",
+  "gender": "female",
+  "age": 24,
+  "location": "贵阳市",
+  "occupation": "会计",
+  "opennessIndex": 0.38,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0,
+  "avatarType": "high_suppression"
+}

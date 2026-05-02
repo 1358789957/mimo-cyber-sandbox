@@ -1,0 +1,13 @@
+{
+  "id": "agent_1657",
+  "name": "齐芬",
+  "realName": "齐芬",
+  "gender": "female",
+  "age": 52,
+  "location": "西安市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

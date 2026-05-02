@@ -1,0 +1,13 @@
+{
+  "id": "agent_1284",
+  "name": "佘凤",
+  "realName": "佘凤",
+  "gender": "female",
+  "age": 41,
+  "location": "贵阳市",
+  "occupation": "店长",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

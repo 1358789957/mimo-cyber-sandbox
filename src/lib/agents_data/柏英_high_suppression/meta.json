@@ -1,0 +1,13 @@
+{
+  "id": "agent_503",
+  "name": "柏英",
+  "realName": "柏英",
+  "gender": "female",
+  "age": 46,
+  "location": "哈尔滨市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

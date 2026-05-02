@@ -1,0 +1,13 @@
+{
+  "id": "agent_1725",
+  "name": "曹悦",
+  "realName": "曹悦",
+  "gender": "female",
+  "age": 26,
+  "location": "温州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.1,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

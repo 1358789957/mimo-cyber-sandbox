@@ -1,0 +1,13 @@
+{
+  "id": "agent_720",
+  "name": "吕玉梅",
+  "realName": "吕玉梅",
+  "gender": "female",
+  "age": 37,
+  "location": "深圳市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

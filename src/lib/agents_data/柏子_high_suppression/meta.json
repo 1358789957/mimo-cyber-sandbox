@@ -1,0 +1,13 @@
+{
+  "id": "agent_930",
+  "name": "柏子",
+  "realName": "柏子",
+  "gender": "female",
+  "age": 18,
+  "location": "中山市",
+  "occupation": "待业",
+  "opennessIndex": 0.4,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

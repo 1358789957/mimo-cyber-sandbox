@@ -1,0 +1,13 @@
+{
+  "id": "agent_37",
+  "name": "马翠",
+  "realName": "马翠",
+  "gender": "female",
+  "age": 25,
+  "location": "济南市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.1,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1357",
+  "name": "邓燕",
+  "realName": "邓燕",
+  "gender": "female",
+  "age": 37,
+  "location": "重庆市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.11,
+  "avatarType": "normal"
+}

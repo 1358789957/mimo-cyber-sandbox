@@ -1,0 +1,13 @@
+{
+  "id": "agent_411",
+  "name": "丛馨",
+  "realName": "丛馨",
+  "gender": "female",
+  "age": 39,
+  "location": "广州市",
+  "occupation": "店长",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1764",
+  "name": "盛雨",
+  "realName": "盛雨",
+  "gender": "female",
+  "age": 51,
+  "location": "兰州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

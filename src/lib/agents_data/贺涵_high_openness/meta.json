@@ -1,0 +1,13 @@
+{
+  "id": "agent_1838",
+  "name": "贺涵",
+  "realName": "贺涵",
+  "gender": "female",
+  "age": 44,
+  "location": "兰州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.31,
+  "avatarType": "high_openness"
+}

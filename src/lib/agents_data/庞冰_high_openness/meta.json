@@ -1,0 +1,13 @@
+{
+  "id": "agent_707",
+  "name": "庞冰",
+  "realName": "庞冰",
+  "gender": "female",
+  "age": 50,
+  "location": "西安市",
+  "occupation": "医生",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.26,
+  "avatarType": "high_openness"
+}

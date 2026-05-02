@@ -1,0 +1,13 @@
+{
+  "id": "agent_1531",
+  "name": "尹佳",
+  "realName": "尹佳",
+  "gender": "female",
+  "age": 37,
+  "location": "沈阳市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.26,
+  "avatarType": "high_openness"
+}

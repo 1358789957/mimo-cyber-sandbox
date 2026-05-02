@@ -1,0 +1,13 @@
+{
+  "id": "agent_379",
+  "name": "金珍",
+  "realName": "金珍",
+  "gender": "female",
+  "age": 21,
+  "location": "常州市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.13,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

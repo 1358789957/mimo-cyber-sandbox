@@ -1,0 +1,13 @@
+{
+  "id": "agent_895",
+  "name": "夏寻",
+  "realName": "夏寻",
+  "gender": "female",
+  "age": 45,
+  "location": "青岛市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.05,
+  "avatarType": "high_openness"
+}

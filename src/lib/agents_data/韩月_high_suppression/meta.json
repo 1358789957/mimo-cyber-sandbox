@@ -1,0 +1,13 @@
+{
+  "id": "agent_1392",
+  "name": "韩月",
+  "realName": "韩月",
+  "gender": "female",
+  "age": 42,
+  "location": "广州市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

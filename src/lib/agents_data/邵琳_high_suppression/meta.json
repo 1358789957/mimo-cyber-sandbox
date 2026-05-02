@@ -1,0 +1,13 @@
+{
+  "id": "agent_734",
+  "name": "邵琳",
+  "realName": "邵琳",
+  "gender": "female",
+  "age": 23,
+  "location": "东莞市",
+  "occupation": "设计师",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

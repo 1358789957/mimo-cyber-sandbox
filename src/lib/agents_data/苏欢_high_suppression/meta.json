@@ -1,0 +1,13 @@
+{
+  "id": "agent_1045",
+  "name": "苏欢",
+  "realName": "苏欢",
+  "gender": "female",
+  "age": 33,
+  "location": "南京市",
+  "occupation": "策划",
+  "opennessIndex": 0.38,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

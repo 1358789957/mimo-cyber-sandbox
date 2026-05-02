@@ -1,0 +1,13 @@
+{
+  "id": "agent_1653",
+  "name": "黄安",
+  "realName": "黄安",
+  "gender": "female",
+  "age": 51,
+  "location": "泉州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

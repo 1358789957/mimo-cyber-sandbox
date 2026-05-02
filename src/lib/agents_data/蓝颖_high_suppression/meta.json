@@ -1,0 +1,13 @@
+{
+  "id": "agent_825",
+  "name": "蓝颖",
+  "realName": "蓝颖",
+  "gender": "female",
+  "age": 18,
+  "location": "乌鲁木齐市",
+  "occupation": "学生",
+  "opennessIndex": 0.26,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

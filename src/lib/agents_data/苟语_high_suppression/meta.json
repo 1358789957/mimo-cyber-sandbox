@@ -1,0 +1,13 @@
+{
+  "id": "agent_706",
+  "name": "苟语",
+  "realName": "苟语",
+  "gender": "female",
+  "age": 54,
+  "location": "贵阳市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

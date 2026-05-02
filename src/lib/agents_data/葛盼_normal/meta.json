@@ -1,0 +1,13 @@
+{
+  "id": "agent_284",
+  "name": "葛盼",
+  "realName": "葛盼",
+  "gender": "female",
+  "age": 33,
+  "location": "烟台市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.39,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0.07,
+  "avatarType": "normal"
+}

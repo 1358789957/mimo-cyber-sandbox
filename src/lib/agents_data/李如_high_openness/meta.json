@@ -1,0 +1,13 @@
+{
+  "id": "agent_316",
+  "name": "李如",
+  "realName": "李如",
+  "gender": "female",
+  "age": 45,
+  "location": "兰州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

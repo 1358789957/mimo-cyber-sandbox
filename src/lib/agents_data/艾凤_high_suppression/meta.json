@@ -1,0 +1,13 @@
+{
+  "id": "agent_505",
+  "name": "艾凤",
+  "realName": "艾凤",
+  "gender": "female",
+  "age": 49,
+  "location": "绍兴市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

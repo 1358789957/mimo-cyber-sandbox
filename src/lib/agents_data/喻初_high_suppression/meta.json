@@ -1,0 +1,13 @@
+{
+  "id": "agent_1446",
+  "name": "喻初",
+  "realName": "喻初",
+  "gender": "female",
+  "age": 43,
+  "location": "太原市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1107",
+  "name": "雷若",
+  "realName": "雷若",
+  "gender": "female",
+  "age": 18,
+  "location": "南京市",
+  "occupation": "学生",
+  "opennessIndex": 0.24,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

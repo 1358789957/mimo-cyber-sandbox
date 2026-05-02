@@ -1,0 +1,13 @@
+{
+  "id": "agent_1242",
+  "name": "纪凤英",
+  "realName": "纪凤英",
+  "gender": "female",
+  "age": 51,
+  "location": "天津市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

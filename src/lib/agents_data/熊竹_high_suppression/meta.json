@@ -1,0 +1,13 @@
+{
+  "id": "agent_650",
+  "name": "熊竹",
+  "realName": "熊竹",
+  "gender": "female",
+  "age": 37,
+  "location": "重庆市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

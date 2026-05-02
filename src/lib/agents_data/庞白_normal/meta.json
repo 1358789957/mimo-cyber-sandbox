@@ -1,0 +1,13 @@
+{
+  "id": "agent_1599",
+  "name": "庞白",
+  "realName": "庞白",
+  "gender": "female",
+  "age": 50,
+  "location": "兰州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1630",
+  "name": "项春梅",
+  "realName": "项春梅",
+  "gender": "female",
+  "age": 25,
+  "location": "南昌市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.12,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

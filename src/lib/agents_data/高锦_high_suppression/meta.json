@@ -1,0 +1,13 @@
+{
+  "id": "agent_1532",
+  "name": "高锦",
+  "realName": "高锦",
+  "gender": "female",
+  "age": 44,
+  "location": "佛山市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1602",
+  "name": "商云",
+  "realName": "商云",
+  "gender": "female",
+  "age": 50,
+  "location": "中山市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1488",
+  "name": "涂婉",
+  "realName": "涂婉",
+  "gender": "female",
+  "age": 32,
+  "location": "惠州市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.35,
+  "suppressionIndex": 0.17,
+  "arousalLevel": 0.25,
+  "avatarType": "normal"
+}

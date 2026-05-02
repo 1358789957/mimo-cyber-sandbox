@@ -1,0 +1,13 @@
+{
+  "id": "agent_814",
+  "name": "廖桂英",
+  "realName": "廖桂英",
+  "gender": "female",
+  "age": 38,
+  "location": "南宁市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.76,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

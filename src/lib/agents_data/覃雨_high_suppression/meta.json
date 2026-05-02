@@ -1,0 +1,13 @@
+{
+  "id": "agent_41",
+  "name": "覃雨",
+  "realName": "覃雨",
+  "gender": "female",
+  "age": 50,
+  "location": "南昌市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

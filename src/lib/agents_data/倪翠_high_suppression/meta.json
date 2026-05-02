@@ -1,0 +1,13 @@
+{
+  "id": "agent_1575",
+  "name": "倪翠",
+  "realName": "倪翠",
+  "gender": "female",
+  "age": 43,
+  "location": "中山市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

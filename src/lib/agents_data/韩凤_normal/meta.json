@@ -1,0 +1,13 @@
+{
+  "id": "agent_1384",
+  "name": "韩凤",
+  "realName": "韩凤",
+  "gender": "female",
+  "age": 40,
+  "location": "上海市",
+  "occupation": "医生",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

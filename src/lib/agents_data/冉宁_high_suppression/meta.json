@@ -1,0 +1,13 @@
+{
+  "id": "agent_1436",
+  "name": "冉宁",
+  "realName": "冉宁",
+  "gender": "female",
+  "age": 38,
+  "location": "福州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

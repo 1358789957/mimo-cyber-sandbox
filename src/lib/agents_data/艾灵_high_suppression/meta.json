@@ -1,0 +1,13 @@
+{
+  "id": "agent_153",
+  "name": "艾灵",
+  "realName": "艾灵",
+  "gender": "female",
+  "age": 51,
+  "location": "中山市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

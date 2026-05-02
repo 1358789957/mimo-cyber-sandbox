@@ -1,0 +1,13 @@
+{
+  "id": "agent_11",
+  "name": "任秀兰",
+  "realName": "任秀兰",
+  "gender": "female",
+  "age": 39,
+  "location": "昆明市",
+  "occupation": "投资人",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

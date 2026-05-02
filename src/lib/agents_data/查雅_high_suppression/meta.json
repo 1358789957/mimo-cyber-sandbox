@@ -1,0 +1,13 @@
+{
+  "id": "agent_835",
+  "name": "查雅",
+  "realName": "查雅",
+  "gender": "female",
+  "age": 42,
+  "location": "珠海市",
+  "occupation": "店长",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

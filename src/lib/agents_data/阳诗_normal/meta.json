@@ -1,0 +1,13 @@
+{
+  "id": "agent_1150",
+  "name": "阳诗",
+  "realName": "阳诗",
+  "gender": "female",
+  "age": 32,
+  "location": "中山市",
+  "occupation": "会计",
+  "opennessIndex": 0.13,
+  "suppressionIndex": 0.12,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

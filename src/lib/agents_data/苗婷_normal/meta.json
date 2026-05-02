@@ -1,0 +1,13 @@
+{
+  "id": "agent_1584",
+  "name": "苗婷",
+  "realName": "苗婷",
+  "gender": "female",
+  "age": 20,
+  "location": "沈阳市",
+  "occupation": "学生",
+  "opennessIndex": 0.06,
+  "suppressionIndex": 0.01,
+  "arousalLevel": 0.23,
+  "avatarType": "normal"
+}

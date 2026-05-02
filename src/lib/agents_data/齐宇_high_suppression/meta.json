@@ -1,0 +1,13 @@
+{
+  "id": "agent_1925",
+  "name": "齐宇",
+  "realName": "齐宇",
+  "gender": "female",
+  "age": 49,
+  "location": "昆明市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

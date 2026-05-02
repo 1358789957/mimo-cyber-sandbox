@@ -1,0 +1,13 @@
+{
+  "id": "agent_364",
+  "name": "梅玲",
+  "realName": "梅玲",
+  "gender": "female",
+  "age": 28,
+  "location": "金华市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.41,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.4,
+  "avatarType": "normal"
+}

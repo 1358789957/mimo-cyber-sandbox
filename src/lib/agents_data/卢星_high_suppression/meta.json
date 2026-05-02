@@ -1,0 +1,13 @@
+{
+  "id": "agent_1726",
+  "name": "卢星",
+  "realName": "卢星",
+  "gender": "female",
+  "age": 44,
+  "location": "宁波市",
+  "occupation": "医生",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

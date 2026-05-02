@@ -1,0 +1,13 @@
+{
+  "id": "agent_818",
+  "name": "向念",
+  "realName": "向念",
+  "gender": "female",
+  "age": 50,
+  "location": "郑州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

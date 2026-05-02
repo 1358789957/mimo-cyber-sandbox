@@ -1,0 +1,13 @@
+{
+  "id": "agent_1591",
+  "name": "杜琳",
+  "realName": "杜琳",
+  "gender": "female",
+  "age": 32,
+  "location": "乌鲁木齐市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.03,
+  "arousalLevel": 0.17,
+  "avatarType": "high_openness"
+}

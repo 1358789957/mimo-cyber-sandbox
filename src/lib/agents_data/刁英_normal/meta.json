@@ -1,0 +1,13 @@
+{
+  "id": "agent_183",
+  "name": "刁英",
+  "realName": "刁英",
+  "gender": "female",
+  "age": 35,
+  "location": "兰州市",
+  "occupation": "策划",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.16,
+  "avatarType": "normal"
+}

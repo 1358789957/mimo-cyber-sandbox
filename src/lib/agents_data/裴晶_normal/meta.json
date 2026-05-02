@@ -1,0 +1,13 @@
+{
+  "id": "agent_330",
+  "name": "裴晶",
+  "realName": "裴晶",
+  "gender": "female",
+  "age": 20,
+  "location": "上海市",
+  "occupation": "画师",
+  "opennessIndex": 0.4,
+  "suppressionIndex": 0.15,
+  "arousalLevel": 0.19,
+  "avatarType": "normal"
+}

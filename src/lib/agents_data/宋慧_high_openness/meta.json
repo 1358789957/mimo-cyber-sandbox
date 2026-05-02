@@ -1,0 +1,13 @@
+{
+  "id": "agent_1830",
+  "name": "宋慧",
+  "realName": "宋慧",
+  "gender": "female",
+  "age": 43,
+  "location": "广州市",
+  "occupation": "店长",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

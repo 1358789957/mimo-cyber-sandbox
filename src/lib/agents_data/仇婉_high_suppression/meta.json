@@ -1,0 +1,13 @@
+{
+  "id": "agent_375",
+  "name": "仇婉",
+  "realName": "仇婉",
+  "gender": "female",
+  "age": 52,
+  "location": "温州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

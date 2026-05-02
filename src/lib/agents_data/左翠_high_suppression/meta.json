@@ -1,0 +1,13 @@
+{
+  "id": "agent_1463",
+  "name": "左翠",
+  "realName": "左翠",
+  "gender": "female",
+  "age": 49,
+  "location": "佛山市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

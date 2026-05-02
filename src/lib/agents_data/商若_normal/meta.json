@@ -1,0 +1,13 @@
+{
+  "id": "agent_1041",
+  "name": "商若",
+  "realName": "商若",
+  "gender": "female",
+  "age": 20,
+  "location": "常州市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.09,
+  "suppressionIndex": 0.38,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

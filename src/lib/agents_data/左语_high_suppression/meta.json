@@ -1,0 +1,13 @@
+{
+  "id": "agent_584",
+  "name": "左语",
+  "realName": "左语",
+  "gender": "female",
+  "age": 41,
+  "location": "惠州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

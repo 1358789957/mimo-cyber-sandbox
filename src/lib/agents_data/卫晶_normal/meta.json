@@ -1,0 +1,13 @@
+{
+  "id": "agent_1609",
+  "name": "卫晶",
+  "realName": "卫晶",
+  "gender": "female",
+  "age": 34,
+  "location": "南京市",
+  "occupation": "客服",
+  "opennessIndex": 0.13,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_66",
+  "name": "罗海燕",
+  "realName": "罗海燕",
+  "gender": "female",
+  "age": 23,
+  "location": "厦门市",
+  "occupation": "设计师",
+  "opennessIndex": 0.42,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

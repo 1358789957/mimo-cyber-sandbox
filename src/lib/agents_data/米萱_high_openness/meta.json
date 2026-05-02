@@ -1,0 +1,13 @@
+{
+  "id": "agent_819",
+  "name": "米萱",
+  "realName": "米萱",
+  "gender": "female",
+  "age": 49,
+  "location": "嘉兴市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.23,
+  "avatarType": "high_openness"
+}

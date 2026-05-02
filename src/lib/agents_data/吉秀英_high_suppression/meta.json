@@ -1,0 +1,13 @@
+{
+  "id": "agent_1988",
+  "name": "吉秀英",
+  "realName": "吉秀英",
+  "gender": "female",
+  "age": 20,
+  "location": "常州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.02,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

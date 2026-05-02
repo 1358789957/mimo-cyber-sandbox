@@ -1,0 +1,13 @@
+{
+  "id": "agent_968",
+  "name": "麦兮",
+  "realName": "麦兮",
+  "gender": "female",
+  "age": 28,
+  "location": "贵阳市",
+  "occupation": "护士",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

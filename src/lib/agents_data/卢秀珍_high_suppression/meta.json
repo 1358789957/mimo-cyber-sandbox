@@ -1,0 +1,13 @@
+{
+  "id": "agent_246",
+  "name": "卢秀珍",
+  "realName": "卢秀珍",
+  "gender": "female",
+  "age": 46,
+  "location": "海口市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

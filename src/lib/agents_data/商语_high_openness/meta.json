@@ -1,0 +1,13 @@
+{
+  "id": "agent_874",
+  "name": "商语",
+  "realName": "商语",
+  "gender": "female",
+  "age": 47,
+  "location": "中山市",
+  "occupation": "医生",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

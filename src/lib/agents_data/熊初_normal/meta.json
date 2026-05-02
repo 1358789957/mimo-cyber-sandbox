@@ -1,0 +1,13 @@
+{
+  "id": "agent_723",
+  "name": "熊初",
+  "realName": "熊初",
+  "gender": "female",
+  "age": 27,
+  "location": "合肥市",
+  "occupation": "策划",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

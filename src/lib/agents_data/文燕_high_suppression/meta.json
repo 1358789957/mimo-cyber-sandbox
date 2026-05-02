@@ -1,0 +1,13 @@
+{
+  "id": "agent_1100",
+  "name": "文燕",
+  "realName": "文燕",
+  "gender": "female",
+  "age": 49,
+  "location": "郑州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

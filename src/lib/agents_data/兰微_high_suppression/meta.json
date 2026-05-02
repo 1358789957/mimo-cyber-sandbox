@@ -1,0 +1,13 @@
+{
+  "id": "agent_1304",
+  "name": "兰微",
+  "realName": "兰微",
+  "gender": "female",
+  "age": 54,
+  "location": "无锡市",
+  "occupation": "店长",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

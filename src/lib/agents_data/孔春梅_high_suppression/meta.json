@@ -1,0 +1,13 @@
+{
+  "id": "agent_1451",
+  "name": "孔春梅",
+  "realName": "孔春梅",
+  "gender": "female",
+  "age": 50,
+  "location": "天津市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

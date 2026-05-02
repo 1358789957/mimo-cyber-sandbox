@@ -1,0 +1,13 @@
+{
+  "id": "agent_1927",
+  "name": "叶亦",
+  "realName": "叶亦",
+  "gender": "female",
+  "age": 25,
+  "location": "徐州市",
+  "occupation": "设计师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

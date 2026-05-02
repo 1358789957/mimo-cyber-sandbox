@@ -1,0 +1,13 @@
+{
+  "id": "agent_1611",
+  "name": "郭玉珍",
+  "realName": "郭玉珍",
+  "gender": "female",
+  "age": 26,
+  "location": "青岛市",
+  "occupation": "会计",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

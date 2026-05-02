@@ -1,0 +1,13 @@
+{
+  "id": "agent_1097",
+  "name": "沈淑英",
+  "realName": "沈淑英",
+  "gender": "female",
+  "age": 43,
+  "location": "嘉兴市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_547",
+  "name": "隋雪梅",
+  "realName": "隋雪梅",
+  "gender": "female",
+  "age": 43,
+  "location": "沈阳市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.82,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

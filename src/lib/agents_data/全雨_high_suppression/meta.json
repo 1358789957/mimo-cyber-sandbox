@@ -1,0 +1,13 @@
+{
+  "id": "agent_163",
+  "name": "全雨",
+  "realName": "全雨",
+  "gender": "female",
+  "age": 27,
+  "location": "武汉市",
+  "occupation": "文案",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

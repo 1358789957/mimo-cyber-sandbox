@@ -1,0 +1,13 @@
+{
+  "id": "agent_607",
+  "name": "翁子",
+  "realName": "翁子",
+  "gender": "female",
+  "age": 49,
+  "location": "徐州市",
+  "occupation": "医生",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

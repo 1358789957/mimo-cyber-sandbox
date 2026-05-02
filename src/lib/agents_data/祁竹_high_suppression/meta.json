@@ -1,0 +1,13 @@
+{
+  "id": "agent_988",
+  "name": "祁竹",
+  "realName": "祁竹",
+  "gender": "female",
+  "age": 18,
+  "location": "温州市",
+  "occupation": "实习生",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

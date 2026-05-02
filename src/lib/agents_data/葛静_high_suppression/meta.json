@@ -1,0 +1,13 @@
+{
+  "id": "agent_694",
+  "name": "葛静",
+  "realName": "葛静",
+  "gender": "female",
+  "age": 53,
+  "location": "徐州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

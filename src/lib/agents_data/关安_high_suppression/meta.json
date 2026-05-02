@@ -1,0 +1,13 @@
+{
+  "id": "agent_215",
+  "name": "关安",
+  "realName": "关安",
+  "gender": "female",
+  "age": 28,
+  "location": "武汉市",
+  "occupation": "文案",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

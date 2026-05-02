@@ -1,0 +1,13 @@
+{
+  "id": "agent_1177",
+  "name": "穆锦",
+  "realName": "穆锦",
+  "gender": "female",
+  "age": 34,
+  "location": "惠州市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

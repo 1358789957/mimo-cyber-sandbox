@@ -1,0 +1,13 @@
+{
+  "id": "agent_830",
+  "name": "肖海燕",
+  "realName": "肖海燕",
+  "gender": "female",
+  "age": 42,
+  "location": "珠海市",
+  "occupation": "医生",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

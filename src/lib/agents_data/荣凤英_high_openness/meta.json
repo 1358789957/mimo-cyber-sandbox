@@ -1,0 +1,13 @@
+{
+  "id": "agent_789",
+  "name": "荣凤英",
+  "realName": "荣凤英",
+  "gender": "female",
+  "age": 43,
+  "location": "金华市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

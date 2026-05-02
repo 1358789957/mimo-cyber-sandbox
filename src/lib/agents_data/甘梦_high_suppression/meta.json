@@ -1,0 +1,13 @@
+{
+  "id": "agent_8",
+  "name": "甘梦",
+  "realName": "甘梦",
+  "gender": "female",
+  "age": 30,
+  "location": "南通市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.76,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

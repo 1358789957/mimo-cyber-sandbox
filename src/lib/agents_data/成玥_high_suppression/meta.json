@@ -1,0 +1,13 @@
+{
+  "id": "agent_410",
+  "name": "成玥",
+  "realName": "成玥",
+  "gender": "female",
+  "age": 46,
+  "location": "中山市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

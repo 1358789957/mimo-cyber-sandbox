@@ -1,0 +1,13 @@
+{
+  "id": "agent_1438",
+  "name": "曾未",
+  "realName": "曾未",
+  "gender": "female",
+  "age": 44,
+  "location": "珠海市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

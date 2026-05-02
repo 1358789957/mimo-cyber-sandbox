@@ -1,0 +1,13 @@
+{
+  "id": "agent_1430",
+  "name": "景梦",
+  "realName": "景梦",
+  "gender": "female",
+  "age": 20,
+  "location": "无锡市",
+  "occupation": "实习生",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

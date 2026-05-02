@@ -1,0 +1,13 @@
+{
+  "id": "agent_1920",
+  "name": "岳欢",
+  "realName": "岳欢",
+  "gender": "female",
+  "age": 48,
+  "location": "南宁市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.07,
+  "avatarType": "high_openness"
+}

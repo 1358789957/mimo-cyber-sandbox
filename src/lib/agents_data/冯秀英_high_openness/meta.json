@@ -1,0 +1,13 @@
+{
+  "id": "agent_1494",
+  "name": "冯秀英",
+  "realName": "冯秀英",
+  "gender": "female",
+  "age": 23,
+  "location": "绍兴市",
+  "occupation": "美工",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 0.21,
+  "arousalLevel": 0.2,
+  "avatarType": "high_openness"
+}

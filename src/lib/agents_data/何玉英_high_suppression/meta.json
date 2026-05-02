@@ -1,0 +1,13 @@
+{
+  "id": "agent_589",
+  "name": "何玉英",
+  "realName": "何玉英",
+  "gender": "female",
+  "age": 39,
+  "location": "宁波市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

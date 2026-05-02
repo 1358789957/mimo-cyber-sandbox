@@ -1,0 +1,13 @@
+{
+  "id": "agent_107",
+  "name": "方初",
+  "realName": "方初",
+  "gender": "female",
+  "age": 36,
+  "location": "北京市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

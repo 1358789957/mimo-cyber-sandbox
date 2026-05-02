@@ -1,0 +1,13 @@
+{
+  "id": "agent_637",
+  "name": "霍桂兰",
+  "realName": "霍桂兰",
+  "gender": "female",
+  "age": 25,
+  "location": "绍兴市",
+  "occupation": "会计",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.28,
+  "arousalLevel": 0.26,
+  "avatarType": "welfare"
+}

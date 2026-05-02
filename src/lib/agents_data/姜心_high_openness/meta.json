@@ -1,0 +1,13 @@
+{
+  "id": "agent_1789",
+  "name": "姜心",
+  "realName": "姜心",
+  "gender": "female",
+  "age": 37,
+  "location": "昆明市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

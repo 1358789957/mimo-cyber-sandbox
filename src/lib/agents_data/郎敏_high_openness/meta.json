@@ -1,0 +1,13 @@
+{
+  "id": "agent_1453",
+  "name": "郎敏",
+  "realName": "郎敏",
+  "gender": "female",
+  "age": 26,
+  "location": "贵阳市",
+  "occupation": "会计",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

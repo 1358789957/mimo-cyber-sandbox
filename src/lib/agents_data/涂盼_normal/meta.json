@@ -1,0 +1,13 @@
+{
+  "id": "agent_876",
+  "name": "涂盼",
+  "realName": "涂盼",
+  "gender": "female",
+  "age": 30,
+  "location": "石家庄市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.28,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.34,
+  "avatarType": "normal"
+}

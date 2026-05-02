@@ -1,0 +1,13 @@
+{
+  "id": "agent_911",
+  "name": "费竹",
+  "realName": "费竹",
+  "gender": "female",
+  "age": 36,
+  "location": "南京市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

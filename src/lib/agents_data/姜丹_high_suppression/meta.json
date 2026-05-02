@@ -1,0 +1,13 @@
+{
+  "id": "agent_1857",
+  "name": "姜丹",
+  "realName": "姜丹",
+  "gender": "female",
+  "age": 37,
+  "location": "太原市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

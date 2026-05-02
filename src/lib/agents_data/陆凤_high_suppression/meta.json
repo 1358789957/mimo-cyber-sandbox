@@ -1,0 +1,13 @@
+{
+  "id": "agent_1687",
+  "name": "陆凤",
+  "realName": "陆凤",
+  "gender": "female",
+  "age": 42,
+  "location": "北京市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

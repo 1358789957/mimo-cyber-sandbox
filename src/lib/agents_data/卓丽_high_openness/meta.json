@@ -1,0 +1,13 @@
+{
+  "id": "agent_1290",
+  "name": "卓丽",
+  "realName": "卓丽",
+  "gender": "female",
+  "age": 51,
+  "location": "温州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.22,
+  "avatarType": "high_openness"
+}

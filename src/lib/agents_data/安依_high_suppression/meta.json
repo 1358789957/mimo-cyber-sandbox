@@ -1,0 +1,13 @@
+{
+  "id": "agent_1189",
+  "name": "安依",
+  "realName": "安依",
+  "gender": "female",
+  "age": 54,
+  "location": "哈尔滨市",
+  "occupation": "投资人",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 1,
+  "arousalLevel": 0,
+  "avatarType": "high_suppression"
+}

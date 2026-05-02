@@ -1,0 +1,13 @@
+{
+  "id": "agent_859",
+  "name": "庄娜",
+  "realName": "庄娜",
+  "gender": "female",
+  "age": 37,
+  "location": "泉州市",
+  "occupation": "店长",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

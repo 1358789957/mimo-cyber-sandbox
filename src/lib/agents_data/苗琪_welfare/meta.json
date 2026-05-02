@@ -1,0 +1,13 @@
+{
+  "id": "agent_76",
+  "name": "苗琪",
+  "realName": "苗琪",
+  "gender": "female",
+  "age": 20,
+  "location": "上海市",
+  "occupation": "待业",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.29,
+  "arousalLevel": 0.24,
+  "avatarType": "welfare"
+}

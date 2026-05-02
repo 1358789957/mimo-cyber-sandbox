@@ -1,0 +1,13 @@
+{
+  "id": "agent_821",
+  "name": "朱云",
+  "realName": "朱云",
+  "gender": "female",
+  "age": 21,
+  "location": "兰州市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.48,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

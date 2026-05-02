@@ -1,0 +1,13 @@
+{
+  "id": "agent_1568",
+  "name": "孙初",
+  "realName": "孙初",
+  "gender": "female",
+  "age": 37,
+  "location": "昆明市",
+  "occupation": "医生",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1847",
+  "name": "卓微",
+  "realName": "卓微",
+  "gender": "female",
+  "age": 39,
+  "location": "武汉市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

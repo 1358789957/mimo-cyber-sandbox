@@ -1,0 +1,13 @@
+{
+  "id": "agent_377",
+  "name": "边若",
+  "realName": "边若",
+  "gender": "female",
+  "age": 55,
+  "location": "惠州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_880",
+  "name": "管婉",
+  "realName": "管婉",
+  "gender": "female",
+  "age": 46,
+  "location": "兰州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

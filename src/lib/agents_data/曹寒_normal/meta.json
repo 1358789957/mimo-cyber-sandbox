@@ -1,0 +1,13 @@
+{
+  "id": "agent_365",
+  "name": "曹寒",
+  "realName": "曹寒",
+  "gender": "female",
+  "age": 28,
+  "location": "成都市",
+  "occupation": "销售",
+  "opennessIndex": 0.41,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.34,
+  "avatarType": "normal"
+}

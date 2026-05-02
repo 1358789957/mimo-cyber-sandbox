@@ -1,0 +1,13 @@
+{
+  "id": "agent_1061",
+  "name": "庞玉珍",
+  "realName": "庞玉珍",
+  "gender": "female",
+  "age": 33,
+  "location": "宁波市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.02,
+  "suppressionIndex": 0.07,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

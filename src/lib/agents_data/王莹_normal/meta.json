@@ -1,0 +1,13 @@
+{
+  "id": "agent_1598",
+  "name": "王莹",
+  "realName": "王莹",
+  "gender": "female",
+  "age": 27,
+  "location": "武汉市",
+  "occupation": "护士",
+  "opennessIndex": 0.48,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

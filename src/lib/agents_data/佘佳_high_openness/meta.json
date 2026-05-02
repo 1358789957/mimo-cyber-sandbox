@@ -1,0 +1,13 @@
+{
+  "id": "agent_1344",
+  "name": "佘佳",
+  "realName": "佘佳",
+  "gender": "female",
+  "age": 39,
+  "location": "绍兴市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.05,
+  "avatarType": "high_openness"
+}

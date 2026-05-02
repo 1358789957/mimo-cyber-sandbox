@@ -1,0 +1,13 @@
+{
+  "id": "agent_1180",
+  "name": "宁红",
+  "realName": "宁红",
+  "gender": "female",
+  "age": 19,
+  "location": "台州市",
+  "occupation": "学生",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

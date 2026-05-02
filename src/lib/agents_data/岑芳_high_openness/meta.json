@@ -1,0 +1,13 @@
+{
+  "id": "agent_1992",
+  "name": "岑芳",
+  "realName": "岑芳",
+  "gender": "female",
+  "age": 45,
+  "location": "成都市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

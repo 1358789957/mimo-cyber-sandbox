@@ -1,0 +1,13 @@
+{
+  "id": "agent_539",
+  "name": "夏锦",
+  "realName": "夏锦",
+  "gender": "female",
+  "age": 44,
+  "location": "佛山市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

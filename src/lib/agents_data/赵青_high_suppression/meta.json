@@ -1,0 +1,13 @@
+{
+  "id": "agent_877",
+  "name": "赵青",
+  "realName": "赵青",
+  "gender": "female",
+  "age": 47,
+  "location": "重庆市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

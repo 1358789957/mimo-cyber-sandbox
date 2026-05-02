@@ -1,0 +1,13 @@
+{
+  "id": "agent_1899",
+  "name": "苟星",
+  "realName": "苟星",
+  "gender": "female",
+  "age": 46,
+  "location": "上海市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.67,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

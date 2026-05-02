@@ -1,0 +1,13 @@
+{
+  "id": "agent_1977",
+  "name": "安宇",
+  "realName": "安宇",
+  "gender": "female",
+  "age": 54,
+  "location": "烟台市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

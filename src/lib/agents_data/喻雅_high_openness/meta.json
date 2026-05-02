@@ -1,0 +1,13 @@
+{
+  "id": "agent_961",
+  "name": "喻雅",
+  "realName": "喻雅",
+  "gender": "female",
+  "age": 53,
+  "location": "南昌市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.29,
+  "avatarType": "high_openness"
+}

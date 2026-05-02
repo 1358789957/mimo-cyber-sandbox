@@ -1,0 +1,13 @@
+{
+  "id": "agent_117",
+  "name": "韩微",
+  "realName": "韩微",
+  "gender": "female",
+  "age": 30,
+  "location": "石家庄市",
+  "occupation": "护士",
+  "opennessIndex": 0.07,
+  "suppressionIndex": 0.38,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

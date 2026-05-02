@@ -1,0 +1,13 @@
+{
+  "id": "agent_211",
+  "name": "雷妍",
+  "realName": "雷妍",
+  "gender": "female",
+  "age": 19,
+  "location": "南京市",
+  "occupation": "实习生",
+  "opennessIndex": 0.19,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.25,
+  "avatarType": "normal"
+}

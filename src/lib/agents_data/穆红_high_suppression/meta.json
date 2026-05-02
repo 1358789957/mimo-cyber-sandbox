@@ -1,0 +1,13 @@
+{
+  "id": "agent_1815",
+  "name": "穆红",
+  "realName": "穆红",
+  "gender": "female",
+  "age": 52,
+  "location": "贵阳市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_75",
+  "name": "乔玉梅",
+  "realName": "乔玉梅",
+  "gender": "female",
+  "age": 21,
+  "location": "青岛市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.1,
+  "avatarType": "high_openness"
+}

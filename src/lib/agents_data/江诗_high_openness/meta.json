@@ -1,0 +1,13 @@
+{
+  "id": "agent_567",
+  "name": "江诗",
+  "realName": "江诗",
+  "gender": "female",
+  "age": 38,
+  "location": "广州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

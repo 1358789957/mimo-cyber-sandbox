@@ -1,0 +1,13 @@
+{
+  "id": "agent_667",
+  "name": "缪燕",
+  "realName": "缪燕",
+  "gender": "female",
+  "age": 25,
+  "location": "青岛市",
+  "occupation": "会计",
+  "opennessIndex": 0.4,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

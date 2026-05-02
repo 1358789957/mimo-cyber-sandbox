@@ -1,0 +1,13 @@
+{
+  "id": "agent_347",
+  "name": "吕宇",
+  "realName": "吕宇",
+  "gender": "female",
+  "age": 46,
+  "location": "北京市",
+  "occupation": "店长",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

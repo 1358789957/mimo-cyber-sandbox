@@ -1,0 +1,13 @@
+{
+  "id": "agent_740",
+  "name": "严夏",
+  "realName": "严夏",
+  "gender": "female",
+  "age": 27,
+  "location": "常州市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.46,
+  "suppressionIndex": 0.1,
+  "arousalLevel": 0.28,
+  "avatarType": "normal"
+}

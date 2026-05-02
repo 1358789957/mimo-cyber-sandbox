@@ -1,0 +1,13 @@
+{
+  "id": "agent_1699",
+  "name": "丁紫",
+  "realName": "丁紫",
+  "gender": "female",
+  "age": 42,
+  "location": "昆明市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

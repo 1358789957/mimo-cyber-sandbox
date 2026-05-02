@@ -1,0 +1,13 @@
+{
+  "id": "agent_1203",
+  "name": "盛梅",
+  "realName": "盛梅",
+  "gender": "female",
+  "age": 21,
+  "location": "南昌市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.46,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.16,
+  "avatarType": "normal"
+}

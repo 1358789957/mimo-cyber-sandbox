@@ -1,0 +1,13 @@
+{
+  "id": "agent_776",
+  "name": "鲍芳",
+  "realName": "鲍芳",
+  "gender": "female",
+  "age": 33,
+  "location": "乌鲁木齐市",
+  "occupation": "程序员",
+  "opennessIndex": 0.47,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

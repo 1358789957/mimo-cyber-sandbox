@@ -1,0 +1,13 @@
+{
+  "id": "agent_201",
+  "name": "柴夜",
+  "realName": "柴夜",
+  "gender": "female",
+  "age": 30,
+  "location": "嘉兴市",
+  "occupation": "美工",
+  "opennessIndex": 0.23,
+  "suppressionIndex": 0.03,
+  "arousalLevel": 0.1,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1069",
+  "name": "饶如",
+  "realName": "饶如",
+  "gender": "female",
+  "age": 25,
+  "location": "长沙市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

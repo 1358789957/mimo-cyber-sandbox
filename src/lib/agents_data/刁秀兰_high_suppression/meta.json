@@ -1,0 +1,13 @@
+{
+  "id": "agent_1960",
+  "name": "刁秀兰",
+  "realName": "刁秀兰",
+  "gender": "female",
+  "age": 27,
+  "location": "金华市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

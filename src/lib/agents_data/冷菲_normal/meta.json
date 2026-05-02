@@ -1,0 +1,13 @@
+{
+  "id": "agent_1655",
+  "name": "冷菲",
+  "realName": "冷菲",
+  "gender": "female",
+  "age": 30,
+  "location": "南宁市",
+  "occupation": "销售",
+  "opennessIndex": 0.49,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

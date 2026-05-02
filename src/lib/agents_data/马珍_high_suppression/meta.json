@@ -1,0 +1,13 @@
+{
+  "id": "agent_1435",
+  "name": "马珍",
+  "realName": "马珍",
+  "gender": "female",
+  "age": 41,
+  "location": "海口市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

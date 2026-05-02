@@ -1,0 +1,13 @@
+{
+  "id": "agent_401",
+  "name": "佘莉",
+  "realName": "佘莉",
+  "gender": "female",
+  "age": 29,
+  "location": "西安市",
+  "occupation": "设计师",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

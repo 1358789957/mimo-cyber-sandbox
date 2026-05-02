@@ -1,0 +1,13 @@
+{
+  "id": "agent_632",
+  "name": "伍燕",
+  "realName": "伍燕",
+  "gender": "female",
+  "age": 47,
+  "location": "惠州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

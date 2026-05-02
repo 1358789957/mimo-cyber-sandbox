@@ -1,0 +1,13 @@
+{
+  "id": "agent_1534",
+  "name": "敖微",
+  "realName": "敖微",
+  "gender": "female",
+  "age": 33,
+  "location": "宁波市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

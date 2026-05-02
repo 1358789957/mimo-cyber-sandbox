@@ -1,0 +1,13 @@
+{
+  "id": "agent_1285",
+  "name": "缪夜",
+  "realName": "缪夜",
+  "gender": "female",
+  "age": 44,
+  "location": "福州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_807",
+  "name": "伍丽",
+  "realName": "伍丽",
+  "gender": "female",
+  "age": 18,
+  "location": "上海市",
+  "occupation": "实习生",
+  "opennessIndex": 0.44,
+  "suppressionIndex": 0.21,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

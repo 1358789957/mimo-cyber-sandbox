@@ -1,0 +1,13 @@
+{
+  "id": "agent_1459",
+  "name": "叶洁",
+  "realName": "叶洁",
+  "gender": "female",
+  "age": 26,
+  "location": "杭州市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.07,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

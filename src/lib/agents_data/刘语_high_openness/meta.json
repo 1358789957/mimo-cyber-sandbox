@@ -1,0 +1,13 @@
+{
+  "id": "agent_894",
+  "name": "刘语",
+  "realName": "刘语",
+  "gender": "female",
+  "age": 52,
+  "location": "广州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

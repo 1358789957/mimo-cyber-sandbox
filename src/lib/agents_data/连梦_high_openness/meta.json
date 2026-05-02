@@ -1,0 +1,13 @@
+{
+  "id": "agent_1339",
+  "name": "连梦",
+  "realName": "连梦",
+  "gender": "female",
+  "age": 48,
+  "location": "苏州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1191",
+  "name": "段冰",
+  "realName": "段冰",
+  "gender": "female",
+  "age": 23,
+  "location": "合肥市",
+  "occupation": "设计师",
+  "opennessIndex": 0.17,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0,
+  "avatarType": "normal"
+}

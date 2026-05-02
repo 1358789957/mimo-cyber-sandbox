@@ -1,0 +1,13 @@
+{
+  "id": "agent_1092",
+  "name": "宁秀英",
+  "realName": "宁秀英",
+  "gender": "female",
+  "age": 20,
+  "location": "兰州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

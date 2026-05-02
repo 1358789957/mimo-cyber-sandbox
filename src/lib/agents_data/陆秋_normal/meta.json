@@ -1,0 +1,13 @@
+{
+  "id": "agent_605",
+  "name": "陆秋",
+  "realName": "陆秋",
+  "gender": "female",
+  "age": 24,
+  "location": "厦门市",
+  "occupation": "HR",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

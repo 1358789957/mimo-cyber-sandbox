@@ -1,0 +1,13 @@
+{
+  "id": "agent_1035",
+  "name": "易白",
+  "realName": "易白",
+  "gender": "female",
+  "age": 25,
+  "location": "珠海市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

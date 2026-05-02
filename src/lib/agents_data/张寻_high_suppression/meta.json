@@ -1,0 +1,13 @@
+{
+  "id": "agent_1520",
+  "name": "张寻",
+  "realName": "张寻",
+  "gender": "female",
+  "age": 39,
+  "location": "贵阳市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

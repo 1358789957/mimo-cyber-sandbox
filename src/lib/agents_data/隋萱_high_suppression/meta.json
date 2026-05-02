@@ -1,0 +1,13 @@
+{
+  "id": "agent_1631",
+  "name": "隋萱",
+  "realName": "隋萱",
+  "gender": "female",
+  "age": 41,
+  "location": "济南市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

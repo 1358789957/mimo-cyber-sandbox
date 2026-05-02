@@ -1,0 +1,13 @@
+{
+  "id": "agent_158",
+  "name": "商心",
+  "realName": "商心",
+  "gender": "female",
+  "age": 46,
+  "location": "天津市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.22,
+  "avatarType": "high_openness"
+}

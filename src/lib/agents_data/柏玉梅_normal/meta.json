@@ -1,0 +1,13 @@
+{
+  "id": "agent_245",
+  "name": "柏玉梅",
+  "realName": "柏玉梅",
+  "gender": "female",
+  "age": 27,
+  "location": "宁波市",
+  "occupation": "幼师",
+  "opennessIndex": 0.01,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_979",
+  "name": "刘玲",
+  "realName": "刘玲",
+  "gender": "female",
+  "age": 42,
+  "location": "石家庄市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

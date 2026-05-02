@@ -1,0 +1,13 @@
+{
+  "id": "agent_256",
+  "name": "姜思",
+  "realName": "姜思",
+  "gender": "female",
+  "age": 44,
+  "location": "海口市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.39,
+  "avatarType": "high_openness"
+}

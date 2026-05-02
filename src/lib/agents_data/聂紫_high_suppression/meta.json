@@ -1,0 +1,13 @@
+{
+  "id": "agent_1806",
+  "name": "聂紫",
+  "realName": "聂紫",
+  "gender": "female",
+  "age": 46,
+  "location": "石家庄市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

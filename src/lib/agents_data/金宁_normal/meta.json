@@ -1,0 +1,13 @@
+{
+  "id": "agent_1626",
+  "name": "金宁",
+  "realName": "金宁",
+  "gender": "female",
+  "age": 32,
+  "location": "大连市",
+  "occupation": "护士",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

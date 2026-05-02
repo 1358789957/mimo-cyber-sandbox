@@ -1,0 +1,13 @@
+{
+  "id": "agent_1727",
+  "name": "麻萍",
+  "realName": "麻萍",
+  "gender": "female",
+  "age": 38,
+  "location": "广州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

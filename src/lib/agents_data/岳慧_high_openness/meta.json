@@ -1,0 +1,13 @@
+{
+  "id": "agent_1733",
+  "name": "岳慧",
+  "realName": "岳慧",
+  "gender": "female",
+  "age": 43,
+  "location": "贵阳市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_957",
+  "name": "仲晶",
+  "realName": "仲晶",
+  "gender": "female",
+  "age": 50,
+  "location": "南宁市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.51,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

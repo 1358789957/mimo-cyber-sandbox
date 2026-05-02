@@ -1,0 +1,13 @@
+{
+  "id": "agent_1740",
+  "name": "赖晨",
+  "realName": "赖晨",
+  "gender": "female",
+  "age": 26,
+  "location": "武汉市",
+  "occupation": "设计师",
+  "opennessIndex": 0.27,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

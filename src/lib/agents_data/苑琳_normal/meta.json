@@ -1,0 +1,13 @@
+{
+  "id": "agent_1640",
+  "name": "苑琳",
+  "realName": "苑琳",
+  "gender": "female",
+  "age": 24,
+  "location": "大连市",
+  "occupation": "程序员",
+  "opennessIndex": 0.67,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.22,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_725",
+  "name": "尤珍",
+  "realName": "尤珍",
+  "gender": "female",
+  "age": 45,
+  "location": "泉州市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1580",
+  "name": "康琪",
+  "realName": "康琪",
+  "gender": "female",
+  "age": 20,
+  "location": "宁波市",
+  "occupation": "待业",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.09,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_38",
+  "name": "牛珍",
+  "realName": "牛珍",
+  "gender": "female",
+  "age": 25,
+  "location": "绍兴市",
+  "occupation": "美工",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

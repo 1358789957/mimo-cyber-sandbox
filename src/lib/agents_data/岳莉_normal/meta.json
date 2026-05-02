@@ -1,0 +1,13 @@
+{
+  "id": "agent_1943",
+  "name": "岳莉",
+  "realName": "岳莉",
+  "gender": "female",
+  "age": 23,
+  "location": "大连市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.24,
+  "arousalLevel": 0.07,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_71",
+  "name": "瞿燕",
+  "realName": "瞿燕",
+  "gender": "female",
+  "age": 38,
+  "location": "中山市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.13,
+  "avatarType": "high_openness"
+}

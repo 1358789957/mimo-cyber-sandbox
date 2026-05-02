@@ -1,0 +1,13 @@
+{
+  "id": "agent_492",
+  "name": "薛安",
+  "realName": "薛安",
+  "gender": "female",
+  "age": 21,
+  "location": "广州市",
+  "occupation": "实习生",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.07,
+  "avatarType": "high_openness"
+}

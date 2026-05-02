@@ -1,0 +1,13 @@
+{
+  "id": "agent_1872",
+  "name": "樊秋",
+  "realName": "樊秋",
+  "gender": "female",
+  "age": 39,
+  "location": "上海市",
+  "occupation": "投资人",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

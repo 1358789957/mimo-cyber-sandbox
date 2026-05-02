@@ -1,0 +1,13 @@
+{
+  "id": "agent_1950",
+  "name": "辛凤英",
+  "realName": "辛凤英",
+  "gender": "female",
+  "age": 34,
+  "location": "福州市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.12,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.21,
+  "avatarType": "normal"
+}

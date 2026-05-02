@@ -1,0 +1,13 @@
+{
+  "id": "agent_603",
+  "name": "汪夜",
+  "realName": "汪夜",
+  "gender": "female",
+  "age": 34,
+  "location": "太原市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.19,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.25,
+  "avatarType": "normal"
+}

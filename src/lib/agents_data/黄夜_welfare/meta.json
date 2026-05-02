@@ -1,0 +1,13 @@
+{
+  "id": "agent_1908",
+  "name": "黄夜",
+  "realName": "黄夜",
+  "gender": "female",
+  "age": 23,
+  "location": "东莞市",
+  "occupation": "策划",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.08,
+  "arousalLevel": 0.39,
+  "avatarType": "welfare"
+}

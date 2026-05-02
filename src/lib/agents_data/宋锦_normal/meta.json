@@ -1,0 +1,13 @@
+{
+  "id": "agent_912",
+  "name": "宋锦",
+  "realName": "宋锦",
+  "gender": "female",
+  "age": 22,
+  "location": "重庆市",
+  "occupation": "在校生",
+  "opennessIndex": 0.36,
+  "suppressionIndex": 0.03,
+  "arousalLevel": 0.23,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_960",
+  "name": "阮心",
+  "realName": "阮心",
+  "gender": "female",
+  "age": 38,
+  "location": "南宁市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

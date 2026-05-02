@@ -1,0 +1,13 @@
+{
+  "id": "agent_619",
+  "name": "荣玉珍",
+  "realName": "荣玉珍",
+  "gender": "female",
+  "age": 23,
+  "location": "泉州市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.49,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

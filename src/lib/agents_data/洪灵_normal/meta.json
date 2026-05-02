@@ -1,0 +1,13 @@
+{
+  "id": "agent_1734",
+  "name": "洪灵",
+  "realName": "洪灵",
+  "gender": "female",
+  "age": 32,
+  "location": "南昌市",
+  "occupation": "美工",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.15,
+  "arousalLevel": 0.37,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1162",
+  "name": "车青",
+  "realName": "车青",
+  "gender": "female",
+  "age": 26,
+  "location": "绍兴市",
+  "occupation": "护士",
+  "opennessIndex": 0.44,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

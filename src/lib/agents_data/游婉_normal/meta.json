@@ -1,0 +1,13 @@
+{
+  "id": "agent_676",
+  "name": "游婉",
+  "realName": "游婉",
+  "gender": "female",
+  "age": 21,
+  "location": "珠海市",
+  "occupation": "在校生",
+  "opennessIndex": 0.33,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.22,
+  "avatarType": "normal"
+}

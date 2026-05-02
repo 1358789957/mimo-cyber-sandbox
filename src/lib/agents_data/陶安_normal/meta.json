@@ -1,0 +1,13 @@
+{
+  "id": "agent_1208",
+  "name": "陶安",
+  "realName": "陶安",
+  "gender": "female",
+  "age": 28,
+  "location": "武汉市",
+  "occupation": "程序员",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.02,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

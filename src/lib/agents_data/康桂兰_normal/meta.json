@@ -1,0 +1,13 @@
+{
+  "id": "agent_1066",
+  "name": "康桂兰",
+  "realName": "康桂兰",
+  "gender": "female",
+  "age": 39,
+  "location": "烟台市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

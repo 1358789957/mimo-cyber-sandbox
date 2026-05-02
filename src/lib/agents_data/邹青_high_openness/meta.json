@@ -1,0 +1,13 @@
+{
+  "id": "agent_1196",
+  "name": "邹青",
+  "realName": "邹青",
+  "gender": "female",
+  "age": 24,
+  "location": "青岛市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.16,
+  "arousalLevel": 0.21,
+  "avatarType": "high_openness"
+}

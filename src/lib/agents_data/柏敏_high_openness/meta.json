@@ -1,0 +1,13 @@
+{
+  "id": "agent_165",
+  "name": "柏敏",
+  "realName": "柏敏",
+  "gender": "female",
+  "age": 26,
+  "location": "徐州市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

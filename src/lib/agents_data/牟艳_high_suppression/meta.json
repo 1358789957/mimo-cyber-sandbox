@@ -1,0 +1,13 @@
+{
+  "id": "agent_1253",
+  "name": "牟艳",
+  "realName": "牟艳",
+  "gender": "female",
+  "age": 55,
+  "location": "苏州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

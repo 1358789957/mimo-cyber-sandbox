@@ -1,0 +1,13 @@
+{
+  "id": "agent_154",
+  "name": "巩娟",
+  "realName": "巩娟",
+  "gender": "female",
+  "age": 31,
+  "location": "南宁市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

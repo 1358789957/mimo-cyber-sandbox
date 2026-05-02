@@ -1,0 +1,13 @@
+{
+  "id": "agent_1353",
+  "name": "刘霞",
+  "realName": "刘霞",
+  "gender": "female",
+  "age": 24,
+  "location": "昆明市",
+  "occupation": "销售",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.28,
+  "avatarType": "normal"
+}

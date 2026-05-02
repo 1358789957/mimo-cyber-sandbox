@@ -1,0 +1,13 @@
+{
+  "id": "agent_1759",
+  "name": "肖清",
+  "realName": "肖清",
+  "gender": "female",
+  "age": 32,
+  "location": "南宁市",
+  "occupation": "销售",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.15,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

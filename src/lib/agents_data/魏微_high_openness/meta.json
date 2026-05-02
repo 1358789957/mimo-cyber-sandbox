@@ -1,0 +1,13 @@
+{
+  "id": "agent_5",
+  "name": "魏微",
+  "realName": "魏微",
+  "gender": "female",
+  "age": 36,
+  "location": "天津市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.58,
+  "arousalLevel": 0.01,
+  "avatarType": "high_openness"
+}

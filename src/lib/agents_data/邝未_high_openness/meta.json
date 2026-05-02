@@ -1,0 +1,13 @@
+{
+  "id": "agent_863",
+  "name": "邝未",
+  "realName": "邝未",
+  "gender": "female",
+  "age": 21,
+  "location": "台州市",
+  "occupation": "学生",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

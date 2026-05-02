@@ -1,0 +1,13 @@
+{
+  "id": "agent_620",
+  "name": "郎凤",
+  "realName": "郎凤",
+  "gender": "female",
+  "age": 38,
+  "location": "乌鲁木齐市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

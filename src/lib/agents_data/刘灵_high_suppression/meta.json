@@ -1,0 +1,13 @@
+{
+  "id": "agent_1279",
+  "name": "刘灵",
+  "realName": "刘灵",
+  "gender": "female",
+  "age": 45,
+  "location": "宁波市",
+  "occupation": "投资人",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

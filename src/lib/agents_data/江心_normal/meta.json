@@ -1,0 +1,13 @@
+{
+  "id": "agent_1057",
+  "name": "江心",
+  "realName": "江心",
+  "gender": "female",
+  "age": 21,
+  "location": "南昌市",
+  "occupation": "在校生",
+  "opennessIndex": 0.32,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1010",
+  "name": "辛佳",
+  "realName": "辛佳",
+  "gender": "female",
+  "age": 34,
+  "location": "重庆市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

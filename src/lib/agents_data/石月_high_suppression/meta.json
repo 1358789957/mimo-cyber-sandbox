@@ -1,0 +1,13 @@
+{
+  "id": "agent_1288",
+  "name": "石月",
+  "realName": "石月",
+  "gender": "female",
+  "age": 54,
+  "location": "西安市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.94,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

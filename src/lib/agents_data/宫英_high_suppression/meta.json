@@ -1,0 +1,13 @@
+{
+  "id": "agent_1680",
+  "name": "宫英",
+  "realName": "宫英",
+  "gender": "female",
+  "age": 32,
+  "location": "北京市",
+  "occupation": "文案",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

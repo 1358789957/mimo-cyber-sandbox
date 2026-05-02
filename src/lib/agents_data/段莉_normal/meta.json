@@ -1,0 +1,13 @@
+{
+  "id": "agent_579",
+  "name": "段莉",
+  "realName": "段莉",
+  "gender": "female",
+  "age": 21,
+  "location": "天津市",
+  "occupation": "学生",
+  "opennessIndex": 0.1,
+  "suppressionIndex": 0.12,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

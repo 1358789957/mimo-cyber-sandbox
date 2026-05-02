@@ -1,0 +1,13 @@
+{
+  "id": "agent_1119",
+  "name": "柴夏",
+  "realName": "柴夏",
+  "gender": "female",
+  "age": 52,
+  "location": "泉州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.36,
+  "avatarType": "high_openness"
+}

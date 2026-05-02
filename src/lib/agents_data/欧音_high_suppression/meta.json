@@ -1,0 +1,13 @@
+{
+  "id": "agent_647",
+  "name": "欧音",
+  "realName": "欧音",
+  "gender": "female",
+  "age": 36,
+  "location": "南昌市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

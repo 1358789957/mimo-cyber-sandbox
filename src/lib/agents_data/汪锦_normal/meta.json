@@ -1,0 +1,13 @@
+{
+  "id": "agent_851",
+  "name": "汪锦",
+  "realName": "汪锦",
+  "gender": "female",
+  "age": 32,
+  "location": "苏州市",
+  "occupation": "美工",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.39,
+  "avatarType": "normal"
+}

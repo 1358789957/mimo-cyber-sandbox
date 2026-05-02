@@ -1,0 +1,13 @@
+{
+  "id": "agent_304",
+  "name": "桂芳",
+  "realName": "桂芳",
+  "gender": "female",
+  "age": 21,
+  "location": "西安市",
+  "occupation": "画师",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

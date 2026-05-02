@@ -1,0 +1,13 @@
+{
+  "id": "agent_152",
+  "name": "甘馨",
+  "realName": "甘馨",
+  "gender": "female",
+  "age": 32,
+  "location": "郑州市",
+  "occupation": "护士",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

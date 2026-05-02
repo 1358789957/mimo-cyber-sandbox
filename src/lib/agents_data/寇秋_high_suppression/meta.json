@@ -1,0 +1,13 @@
+{
+  "id": "agent_842",
+  "name": "寇秋",
+  "realName": "寇秋",
+  "gender": "female",
+  "age": 28,
+  "location": "珠海市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

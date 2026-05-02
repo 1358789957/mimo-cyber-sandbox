@@ -1,0 +1,13 @@
+{
+  "id": "agent_406",
+  "name": "商盼",
+  "realName": "商盼",
+  "gender": "female",
+  "age": 49,
+  "location": "天津市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

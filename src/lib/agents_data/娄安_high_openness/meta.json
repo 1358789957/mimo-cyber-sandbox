@@ -1,0 +1,13 @@
+{
+  "id": "agent_1266",
+  "name": "娄安",
+  "realName": "娄安",
+  "gender": "female",
+  "age": 41,
+  "location": "金华市",
+  "occupation": "投资人",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.18,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_594",
+  "name": "古思",
+  "realName": "古思",
+  "gender": "female",
+  "age": 45,
+  "location": "广州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_783",
+  "name": "仇桂英",
+  "realName": "仇桂英",
+  "gender": "female",
+  "age": 53,
+  "location": "成都市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

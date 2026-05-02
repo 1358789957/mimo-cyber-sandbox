@@ -1,0 +1,13 @@
+{
+  "id": "agent_1822",
+  "name": "沙菲",
+  "realName": "沙菲",
+  "gender": "female",
+  "age": 41,
+  "location": "重庆市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

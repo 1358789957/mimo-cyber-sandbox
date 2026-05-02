@@ -1,0 +1,13 @@
+{
+  "id": "agent_21",
+  "name": "崔芷",
+  "realName": "崔芷",
+  "gender": "female",
+  "age": 33,
+  "location": "中山市",
+  "occupation": "美工",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

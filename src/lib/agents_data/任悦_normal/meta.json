@@ -1,0 +1,13 @@
+{
+  "id": "agent_1817",
+  "name": "任悦",
+  "realName": "任悦",
+  "gender": "female",
+  "age": 19,
+  "location": "大连市",
+  "occupation": "学生",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

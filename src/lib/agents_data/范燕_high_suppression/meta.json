@@ -1,0 +1,13 @@
+{
+  "id": "agent_1237",
+  "name": "范燕",
+  "realName": "范燕",
+  "gender": "female",
+  "age": 20,
+  "location": "徐州市",
+  "occupation": "学生",
+  "opennessIndex": 0.33,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

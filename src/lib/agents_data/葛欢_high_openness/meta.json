@@ -1,0 +1,13 @@
+{
+  "id": "agent_1928",
+  "name": "葛欢",
+  "realName": "葛欢",
+  "gender": "female",
+  "age": 34,
+  "location": "昆明市",
+  "occupation": "程序员",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

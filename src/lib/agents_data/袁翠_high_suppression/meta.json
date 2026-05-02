@@ -1,0 +1,13 @@
+{
+  "id": "agent_788",
+  "name": "袁翠",
+  "realName": "袁翠",
+  "gender": "female",
+  "age": 45,
+  "location": "石家庄市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

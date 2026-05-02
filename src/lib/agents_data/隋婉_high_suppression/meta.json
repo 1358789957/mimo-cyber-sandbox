@@ -1,0 +1,13 @@
+{
+  "id": "agent_391",
+  "name": "隋婉",
+  "realName": "隋婉",
+  "gender": "female",
+  "age": 43,
+  "location": "上海市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

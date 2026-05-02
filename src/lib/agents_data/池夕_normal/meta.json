@@ -1,0 +1,13 @@
+{
+  "id": "agent_1617",
+  "name": "池夕",
+  "realName": "池夕",
+  "gender": "female",
+  "age": 25,
+  "location": "苏州市",
+  "occupation": "美工",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.12,
+  "avatarType": "normal"
+}

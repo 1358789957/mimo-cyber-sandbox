@@ -1,0 +1,13 @@
+{
+  "id": "agent_1331",
+  "name": "罗宁",
+  "realName": "罗宁",
+  "gender": "female",
+  "age": 52,
+  "location": "苏州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

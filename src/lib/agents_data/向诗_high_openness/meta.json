@@ -1,0 +1,13 @@
+{
+  "id": "agent_1067",
+  "name": "向诗",
+  "realName": "向诗",
+  "gender": "female",
+  "age": 42,
+  "location": "重庆市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.32,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

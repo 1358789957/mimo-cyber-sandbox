@@ -1,0 +1,13 @@
+{
+  "id": "agent_1638",
+  "name": "兰凤",
+  "realName": "兰凤",
+  "gender": "female",
+  "age": 33,
+  "location": "青岛市",
+  "occupation": "客服",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

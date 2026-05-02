@@ -1,0 +1,13 @@
+{
+  "id": "agent_1832",
+  "name": "邢语",
+  "realName": "邢语",
+  "gender": "female",
+  "age": 32,
+  "location": "昆明市",
+  "occupation": "客服",
+  "opennessIndex": 0.31,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1937",
+  "name": "耿欣",
+  "realName": "耿欣",
+  "gender": "female",
+  "age": 54,
+  "location": "青岛市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

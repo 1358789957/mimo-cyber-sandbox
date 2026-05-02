@@ -1,0 +1,13 @@
+{
+  "id": "agent_50",
+  "name": "毛珍",
+  "realName": "毛珍",
+  "gender": "female",
+  "age": 41,
+  "location": "太原市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1797",
+  "name": "苟音",
+  "realName": "苟音",
+  "gender": "female",
+  "age": 27,
+  "location": "重庆市",
+  "occupation": "幼师",
+  "opennessIndex": 0.49,
+  "suppressionIndex": 0.22,
+  "arousalLevel": 0.12,
+  "avatarType": "normal"
+}

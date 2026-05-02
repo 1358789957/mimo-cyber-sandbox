@@ -1,0 +1,13 @@
+{
+  "id": "agent_236",
+  "name": "唐琳",
+  "realName": "唐琳",
+  "gender": "female",
+  "age": 20,
+  "location": "海口市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.34,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

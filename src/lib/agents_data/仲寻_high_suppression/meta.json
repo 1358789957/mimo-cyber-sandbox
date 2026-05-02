@@ -1,0 +1,13 @@
+{
+  "id": "agent_568",
+  "name": "仲寻",
+  "realName": "仲寻",
+  "gender": "female",
+  "age": 25,
+  "location": "温州市",
+  "occupation": "程序员",
+  "opennessIndex": 0.19,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

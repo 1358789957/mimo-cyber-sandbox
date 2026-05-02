@@ -1,0 +1,13 @@
+{
+  "id": "agent_1658",
+  "name": "潘雨",
+  "realName": "潘雨",
+  "gender": "female",
+  "age": 27,
+  "location": "台州市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

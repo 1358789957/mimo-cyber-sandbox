@@ -1,0 +1,13 @@
+{
+  "id": "agent_1224",
+  "name": "霍莹",
+  "realName": "霍莹",
+  "gender": "female",
+  "age": 33,
+  "location": "徐州市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

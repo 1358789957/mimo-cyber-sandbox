@@ -1,0 +1,13 @@
+{
+  "id": "agent_1197",
+  "name": "蒋丹",
+  "realName": "蒋丹",
+  "gender": "female",
+  "age": 27,
+  "location": "徐州市",
+  "occupation": "销售",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

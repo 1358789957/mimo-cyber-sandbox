@@ -1,0 +1,13 @@
+{
+  "id": "agent_1909",
+  "name": "尤若",
+  "realName": "尤若",
+  "gender": "female",
+  "age": 45,
+  "location": "重庆市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

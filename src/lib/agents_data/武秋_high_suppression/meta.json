@@ -1,0 +1,13 @@
+{
+  "id": "agent_1885",
+  "name": "武秋",
+  "realName": "武秋",
+  "gender": "female",
+  "age": 38,
+  "location": "东莞市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

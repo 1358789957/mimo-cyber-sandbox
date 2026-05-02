@@ -1,0 +1,13 @@
+{
+  "id": "agent_1088",
+  "name": "陈若",
+  "realName": "陈若",
+  "gender": "female",
+  "age": 31,
+  "location": "重庆市",
+  "occupation": "会计",
+  "opennessIndex": 0.36,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

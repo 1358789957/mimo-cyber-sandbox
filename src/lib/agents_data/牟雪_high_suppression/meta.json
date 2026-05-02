@@ -1,0 +1,13 @@
+{
+  "id": "agent_737",
+  "name": "牟雪",
+  "realName": "牟雪",
+  "gender": "female",
+  "age": 55,
+  "location": "台州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

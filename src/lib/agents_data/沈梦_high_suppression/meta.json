@@ -1,0 +1,13 @@
+{
+  "id": "agent_217",
+  "name": "沈梦",
+  "realName": "沈梦",
+  "gender": "female",
+  "age": 45,
+  "location": "沈阳市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

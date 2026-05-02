@@ -1,0 +1,13 @@
+{
+  "id": "agent_1781",
+  "name": "冯玉兰",
+  "realName": "冯玉兰",
+  "gender": "female",
+  "age": 34,
+  "location": "南宁市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.41,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

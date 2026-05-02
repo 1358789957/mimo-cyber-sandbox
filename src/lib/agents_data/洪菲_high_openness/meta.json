@@ -1,0 +1,13 @@
+{
+  "id": "agent_1760",
+  "name": "洪菲",
+  "realName": "洪菲",
+  "gender": "female",
+  "age": 54,
+  "location": "珠海市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.23,
+  "avatarType": "high_openness"
+}

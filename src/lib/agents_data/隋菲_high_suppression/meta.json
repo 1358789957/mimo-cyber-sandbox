@@ -1,0 +1,13 @@
+{
+  "id": "agent_538",
+  "name": "隋菲",
+  "realName": "隋菲",
+  "gender": "female",
+  "age": 54,
+  "location": "兰州市",
+  "occupation": "医生",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

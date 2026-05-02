@@ -1,0 +1,13 @@
+{
+  "id": "agent_456",
+  "name": "付夕",
+  "realName": "付夕",
+  "gender": "female",
+  "age": 33,
+  "location": "石家庄市",
+  "occupation": "幼师",
+  "opennessIndex": 0.46,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

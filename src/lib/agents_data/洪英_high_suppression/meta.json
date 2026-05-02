@@ -1,0 +1,13 @@
+{
+  "id": "agent_1989",
+  "name": "洪英",
+  "realName": "洪英",
+  "gender": "female",
+  "age": 43,
+  "location": "宁波市",
+  "occupation": "医生",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

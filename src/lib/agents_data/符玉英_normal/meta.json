@@ -1,0 +1,13 @@
+{
+  "id": "agent_283",
+  "name": "符玉英",
+  "realName": "符玉英",
+  "gender": "female",
+  "age": 21,
+  "location": "杭州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.06,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.39,
+  "avatarType": "normal"
+}

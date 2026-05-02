@@ -1,0 +1,13 @@
+{
+  "id": "agent_674",
+  "name": "郭欢",
+  "realName": "郭欢",
+  "gender": "female",
+  "age": 34,
+  "location": "昆明市",
+  "occupation": "护士",
+  "opennessIndex": 0.48,
+  "suppressionIndex": 0.22,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

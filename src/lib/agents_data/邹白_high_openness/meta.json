@@ -1,0 +1,13 @@
+{
+  "id": "agent_1616",
+  "name": "邹白",
+  "realName": "邹白",
+  "gender": "female",
+  "age": 21,
+  "location": "佛山市",
+  "occupation": "画师",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.36,
+  "avatarType": "high_openness"
+}

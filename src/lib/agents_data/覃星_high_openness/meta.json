@@ -1,0 +1,13 @@
+{
+  "id": "agent_1025",
+  "name": "覃星",
+  "realName": "覃星",
+  "gender": "female",
+  "age": 48,
+  "location": "泉州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

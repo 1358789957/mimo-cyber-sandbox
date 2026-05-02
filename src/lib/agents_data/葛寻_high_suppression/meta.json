@@ -1,0 +1,13 @@
+{
+  "id": "agent_606",
+  "name": "葛寻",
+  "realName": "葛寻",
+  "gender": "female",
+  "age": 53,
+  "location": "徐州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0,
+  "avatarType": "high_suppression"
+}

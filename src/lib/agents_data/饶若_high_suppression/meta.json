@@ -1,0 +1,13 @@
+{
+  "id": "agent_1370",
+  "name": "饶若",
+  "realName": "饶若",
+  "gender": "female",
+  "age": 55,
+  "location": "珠海市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_64",
+  "name": "阳英",
+  "realName": "阳英",
+  "gender": "female",
+  "age": 52,
+  "location": "深圳市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.07,
+  "avatarType": "high_openness"
+}

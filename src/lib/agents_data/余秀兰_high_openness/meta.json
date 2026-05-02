@@ -1,0 +1,13 @@
+{
+  "id": "agent_479",
+  "name": "余秀兰",
+  "realName": "余秀兰",
+  "gender": "female",
+  "age": 41,
+  "location": "中山市",
+  "occupation": "店长",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

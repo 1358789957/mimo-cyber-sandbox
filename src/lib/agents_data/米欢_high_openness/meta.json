@@ -1,0 +1,13 @@
+{
+  "id": "agent_1211",
+  "name": "米欢",
+  "realName": "米欢",
+  "gender": "female",
+  "age": 49,
+  "location": "嘉兴市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

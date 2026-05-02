@@ -1,0 +1,13 @@
+{
+  "id": "agent_1205",
+  "name": "伍海燕",
+  "realName": "伍海燕",
+  "gender": "female",
+  "age": 36,
+  "location": "海口市",
+  "occupation": "投资人",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.37,
+  "avatarType": "normal"
+}

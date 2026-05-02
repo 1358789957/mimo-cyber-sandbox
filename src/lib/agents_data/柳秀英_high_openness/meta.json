@@ -1,0 +1,13 @@
+{
+  "id": "agent_340",
+  "name": "柳秀英",
+  "realName": "柳秀英",
+  "gender": "female",
+  "age": 37,
+  "location": "成都市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.1,
+  "avatarType": "high_openness"
+}

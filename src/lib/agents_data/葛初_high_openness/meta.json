@@ -1,0 +1,13 @@
+{
+  "id": "agent_495",
+  "name": "葛初",
+  "realName": "葛初",
+  "gender": "female",
+  "age": 46,
+  "location": "南昌市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

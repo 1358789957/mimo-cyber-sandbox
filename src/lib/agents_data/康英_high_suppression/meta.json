@@ -1,0 +1,13 @@
+{
+  "id": "agent_613",
+  "name": "康英",
+  "realName": "康英",
+  "gender": "female",
+  "age": 45,
+  "location": "南京市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

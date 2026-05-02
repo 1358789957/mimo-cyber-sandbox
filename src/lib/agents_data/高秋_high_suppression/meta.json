@@ -1,0 +1,13 @@
+{
+  "id": "agent_1902",
+  "name": "高秋",
+  "realName": "高秋",
+  "gender": "female",
+  "age": 27,
+  "location": "南京市",
+  "occupation": "销售",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

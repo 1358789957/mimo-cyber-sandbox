@@ -1,0 +1,13 @@
+{
+  "id": "agent_769",
+  "name": "蒙凤",
+  "realName": "蒙凤",
+  "gender": "female",
+  "age": 25,
+  "location": "西安市",
+  "occupation": "护士",
+  "opennessIndex": 0.18,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

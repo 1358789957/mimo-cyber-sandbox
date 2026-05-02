@@ -1,0 +1,13 @@
+{
+  "id": "agent_810",
+  "name": "邵萍",
+  "realName": "邵萍",
+  "gender": "female",
+  "age": 21,
+  "location": "成都市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.39,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.21,
+  "avatarType": "normal"
+}

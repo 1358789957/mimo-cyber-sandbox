@@ -1,0 +1,13 @@
+{
+  "id": "agent_1596",
+  "name": "高思",
+  "realName": "高思",
+  "gender": "female",
+  "age": 45,
+  "location": "佛山市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.31,
+  "avatarType": "high_openness"
+}

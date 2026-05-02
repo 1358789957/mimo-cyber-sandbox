@@ -1,0 +1,13 @@
+{
+  "id": "agent_1232",
+  "name": "刘锦",
+  "realName": "刘锦",
+  "gender": "female",
+  "age": 34,
+  "location": "南昌市",
+  "occupation": "程序员",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.07,
+  "avatarType": "normal"
+}

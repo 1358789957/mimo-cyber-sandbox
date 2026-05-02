@@ -1,0 +1,13 @@
+{
+  "id": "agent_1448",
+  "name": "关秋",
+  "realName": "关秋",
+  "gender": "female",
+  "age": 19,
+  "location": "中山市",
+  "occupation": "实习生",
+  "opennessIndex": 0.22,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.4,
+  "avatarType": "normal"
+}

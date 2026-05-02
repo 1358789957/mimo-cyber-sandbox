@@ -1,0 +1,13 @@
+{
+  "id": "agent_690",
+  "name": "尤子",
+  "realName": "尤子",
+  "gender": "female",
+  "age": 36,
+  "location": "苏州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

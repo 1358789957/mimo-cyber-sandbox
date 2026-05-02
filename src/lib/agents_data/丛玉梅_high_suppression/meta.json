@@ -1,0 +1,13 @@
+{
+  "id": "agent_709",
+  "name": "丛玉梅",
+  "realName": "丛玉梅",
+  "gender": "female",
+  "age": 19,
+  "location": "泉州市",
+  "occupation": "实习生",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1365",
+  "name": "史雪梅",
+  "realName": "史雪梅",
+  "gender": "female",
+  "age": 23,
+  "location": "太原市",
+  "occupation": "会计",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 0.45,
+  "arousalLevel": 0.04,
+  "avatarType": "high_openness"
+}

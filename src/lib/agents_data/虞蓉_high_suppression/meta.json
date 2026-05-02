@@ -1,0 +1,13 @@
+{
+  "id": "agent_1676",
+  "name": "虞蓉",
+  "realName": "虞蓉",
+  "gender": "female",
+  "age": 55,
+  "location": "沈阳市",
+  "occupation": "店长",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

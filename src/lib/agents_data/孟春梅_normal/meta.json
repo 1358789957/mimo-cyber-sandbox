@@ -1,0 +1,13 @@
+{
+  "id": "agent_27",
+  "name": "孟春梅",
+  "realName": "孟春梅",
+  "gender": "female",
+  "age": 20,
+  "location": "乌鲁木齐市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.42,
+  "suppressionIndex": 0.24,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

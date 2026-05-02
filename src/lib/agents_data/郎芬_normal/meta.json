@@ -1,0 +1,13 @@
+{
+  "id": "agent_1958",
+  "name": "郎芬",
+  "realName": "郎芬",
+  "gender": "female",
+  "age": 19,
+  "location": "上海市",
+  "occupation": "画师",
+  "opennessIndex": 0.12,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

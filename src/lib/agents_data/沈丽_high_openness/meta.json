@@ -1,0 +1,13 @@
+{
+  "id": "agent_685",
+  "name": "沈丽",
+  "realName": "沈丽",
+  "gender": "female",
+  "age": 43,
+  "location": "北京市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.58,
+  "arousalLevel": 0.4,
+  "avatarType": "high_openness"
+}

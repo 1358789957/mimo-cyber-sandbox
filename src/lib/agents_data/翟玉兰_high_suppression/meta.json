@@ -1,0 +1,13 @@
+{
+  "id": "agent_1867",
+  "name": "翟玉兰",
+  "realName": "翟玉兰",
+  "gender": "female",
+  "age": 54,
+  "location": "佛山市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

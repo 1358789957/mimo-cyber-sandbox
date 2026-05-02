@@ -1,0 +1,13 @@
+{
+  "id": "agent_1549",
+  "name": "古涵",
+  "realName": "古涵",
+  "gender": "female",
+  "age": 55,
+  "location": "兰州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

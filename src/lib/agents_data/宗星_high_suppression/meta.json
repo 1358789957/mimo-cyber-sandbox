@@ -1,0 +1,13 @@
+{
+  "id": "agent_1663",
+  "name": "宗星",
+  "realName": "宗星",
+  "gender": "female",
+  "age": 39,
+  "location": "中山市",
+  "occupation": "医生",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_719",
+  "name": "毛雪",
+  "realName": "毛雪",
+  "gender": "female",
+  "age": 31,
+  "location": "南通市",
+  "occupation": "客服",
+  "opennessIndex": 0.05,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

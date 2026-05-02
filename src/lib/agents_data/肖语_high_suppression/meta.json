@@ -1,0 +1,13 @@
+{
+  "id": "agent_1297",
+  "name": "肖语",
+  "realName": "肖语",
+  "gender": "female",
+  "age": 50,
+  "location": "烟台市",
+  "occupation": "投资人",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

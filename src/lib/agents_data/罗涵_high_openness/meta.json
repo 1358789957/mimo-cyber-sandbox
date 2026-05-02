@@ -1,0 +1,13 @@
+{
+  "id": "agent_219",
+  "name": "罗涵",
+  "realName": "罗涵",
+  "gender": "female",
+  "age": 52,
+  "location": "苏州市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.31,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_195",
+  "name": "华娜",
+  "realName": "华娜",
+  "gender": "female",
+  "age": 37,
+  "location": "郑州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.58,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

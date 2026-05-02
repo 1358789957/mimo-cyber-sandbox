@@ -1,0 +1,13 @@
+{
+  "id": "agent_1178",
+  "name": "姬羽",
+  "realName": "姬羽",
+  "gender": "female",
+  "age": 38,
+  "location": "杭州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

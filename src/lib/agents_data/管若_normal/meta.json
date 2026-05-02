@@ -1,0 +1,13 @@
+{
+  "id": "agent_262",
+  "name": "管若",
+  "realName": "管若",
+  "gender": "female",
+  "age": 28,
+  "location": "徐州市",
+  "occupation": "美工",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

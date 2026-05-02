@@ -1,0 +1,13 @@
+{
+  "id": "agent_1036",
+  "name": "仲倩",
+  "realName": "仲倩",
+  "gender": "female",
+  "age": 23,
+  "location": "郑州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.12,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

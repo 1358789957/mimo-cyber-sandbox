@@ -1,0 +1,13 @@
+{
+  "id": "agent_226",
+  "name": "车微",
+  "realName": "车微",
+  "gender": "female",
+  "age": 29,
+  "location": "合肥市",
+  "occupation": "HR",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

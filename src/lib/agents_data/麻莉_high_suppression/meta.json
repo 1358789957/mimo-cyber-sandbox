@@ -1,0 +1,13 @@
+{
+  "id": "agent_1325",
+  "name": "麻莉",
+  "realName": "麻莉",
+  "gender": "female",
+  "age": 54,
+  "location": "福州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

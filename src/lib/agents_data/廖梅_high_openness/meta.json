@@ -1,0 +1,13 @@
+{
+  "id": "agent_1701",
+  "name": "廖梅",
+  "realName": "廖梅",
+  "gender": "female",
+  "age": 48,
+  "location": "郑州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_573",
+  "name": "靳灵",
+  "realName": "靳灵",
+  "gender": "female",
+  "age": 41,
+  "location": "深圳市",
+  "occupation": "医生",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_887",
+  "name": "宋玉珍",
+  "realName": "宋玉珍",
+  "gender": "female",
+  "age": 34,
+  "location": "东莞市",
+  "occupation": "HR",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.29,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_550",
+  "name": "米云",
+  "realName": "米云",
+  "gender": "female",
+  "age": 19,
+  "location": "天津市",
+  "occupation": "在校生",
+  "opennessIndex": 0,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.12,
+  "avatarType": "normal"
+}

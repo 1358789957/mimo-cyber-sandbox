@@ -1,0 +1,13 @@
+{
+  "id": "agent_1023",
+  "name": "时盼",
+  "realName": "时盼",
+  "gender": "female",
+  "age": 20,
+  "location": "烟台市",
+  "occupation": "在校生",
+  "opennessIndex": 0.27,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.15,
+  "avatarType": "normal"
+}

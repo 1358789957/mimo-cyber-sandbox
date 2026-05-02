@@ -1,0 +1,13 @@
+{
+  "id": "agent_1432",
+  "name": "詹海燕",
+  "realName": "詹海燕",
+  "gender": "female",
+  "age": 37,
+  "location": "长春市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

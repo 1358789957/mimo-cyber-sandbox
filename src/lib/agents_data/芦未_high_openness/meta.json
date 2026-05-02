@@ -1,0 +1,13 @@
+{
+  "id": "agent_748",
+  "name": "芦未",
+  "realName": "芦未",
+  "gender": "female",
+  "age": 32,
+  "location": "兰州市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.32,
+  "avatarType": "high_openness"
+}

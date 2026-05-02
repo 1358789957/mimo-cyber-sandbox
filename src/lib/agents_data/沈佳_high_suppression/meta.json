@@ -1,0 +1,13 @@
+{
+  "id": "agent_1260",
+  "name": "沈佳",
+  "realName": "沈佳",
+  "gender": "female",
+  "age": 55,
+  "location": "苏州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

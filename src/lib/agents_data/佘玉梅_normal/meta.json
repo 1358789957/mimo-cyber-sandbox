@@ -1,0 +1,13 @@
+{
+  "id": "agent_1117",
+  "name": "佘玉梅",
+  "realName": "佘玉梅",
+  "gender": "female",
+  "age": 30,
+  "location": "北京市",
+  "occupation": "美工",
+  "opennessIndex": 0.47,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

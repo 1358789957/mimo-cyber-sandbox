@@ -1,0 +1,13 @@
+{
+  "id": "agent_1037",
+  "name": "邬紫",
+  "realName": "邬紫",
+  "gender": "female",
+  "age": 19,
+  "location": "石家庄市",
+  "occupation": "学生",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 0.22,
+  "arousalLevel": 0.22,
+  "avatarType": "normal"
+}

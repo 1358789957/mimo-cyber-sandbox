@@ -1,0 +1,13 @@
+{
+  "id": "agent_964",
+  "name": "于晨",
+  "realName": "于晨",
+  "gender": "female",
+  "age": 25,
+  "location": "昆明市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.03,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

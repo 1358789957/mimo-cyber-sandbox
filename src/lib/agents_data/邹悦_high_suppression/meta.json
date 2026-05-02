@@ -1,0 +1,13 @@
+{
+  "id": "agent_68",
+  "name": "邹悦",
+  "realName": "邹悦",
+  "gender": "female",
+  "age": 23,
+  "location": "南通市",
+  "occupation": "销售",
+  "opennessIndex": 0,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

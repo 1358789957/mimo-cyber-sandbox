@@ -1,0 +1,13 @@
+{
+  "id": "agent_1190",
+  "name": "宗淑英",
+  "realName": "宗淑英",
+  "gender": "female",
+  "age": 51,
+  "location": "重庆市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

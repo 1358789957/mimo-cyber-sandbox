@@ -1,0 +1,13 @@
+{
+  "id": "agent_1712",
+  "name": "霍芳",
+  "realName": "霍芳",
+  "gender": "female",
+  "age": 36,
+  "location": "海口市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

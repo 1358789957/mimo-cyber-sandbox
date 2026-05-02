@@ -1,0 +1,13 @@
+{
+  "id": "agent_10",
+  "name": "洪珍",
+  "realName": "洪珍",
+  "gender": "female",
+  "age": 35,
+  "location": "中山市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.2,
+  "avatarType": "high_openness"
+}

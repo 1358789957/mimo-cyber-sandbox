@@ -1,0 +1,13 @@
+{
+  "id": "agent_882",
+  "name": "卞心",
+  "realName": "卞心",
+  "gender": "female",
+  "age": 39,
+  "location": "杭州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.2,
+  "avatarType": "high_openness"
+}

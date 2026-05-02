@@ -1,0 +1,13 @@
+{
+  "id": "agent_1621",
+  "name": "钟娟",
+  "realName": "钟娟",
+  "gender": "female",
+  "age": 41,
+  "location": "哈尔滨市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.18,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_941",
+  "name": "边夜",
+  "realName": "边夜",
+  "gender": "female",
+  "age": 55,
+  "location": "石家庄市",
+  "occupation": "店长",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

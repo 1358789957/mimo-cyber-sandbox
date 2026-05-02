@@ -1,0 +1,13 @@
+{
+  "id": "agent_145",
+  "name": "卓静",
+  "realName": "卓静",
+  "gender": "female",
+  "age": 22,
+  "location": "嘉兴市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.24,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

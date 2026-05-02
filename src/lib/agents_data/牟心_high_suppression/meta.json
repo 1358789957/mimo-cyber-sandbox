@@ -1,0 +1,13 @@
+{
+  "id": "agent_383",
+  "name": "牟心",
+  "realName": "牟心",
+  "gender": "female",
+  "age": 35,
+  "location": "珠海市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

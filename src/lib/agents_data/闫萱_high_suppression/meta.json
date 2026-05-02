@@ -1,0 +1,13 @@
+{
+  "id": "agent_1561",
+  "name": "闫萱",
+  "realName": "闫萱",
+  "gender": "female",
+  "age": 48,
+  "location": "南宁市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

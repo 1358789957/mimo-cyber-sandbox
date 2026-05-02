@@ -1,0 +1,13 @@
+{
+  "id": "agent_1390",
+  "name": "翟雅",
+  "realName": "翟雅",
+  "gender": "female",
+  "age": 29,
+  "location": "哈尔滨市",
+  "occupation": "护士",
+  "opennessIndex": 0.55,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

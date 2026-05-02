@@ -1,0 +1,13 @@
+{
+  "id": "agent_360",
+  "name": "程蓉",
+  "realName": "程蓉",
+  "gender": "female",
+  "age": 51,
+  "location": "泉州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

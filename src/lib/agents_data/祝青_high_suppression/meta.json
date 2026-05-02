@@ -1,0 +1,13 @@
+{
+  "id": "agent_87",
+  "name": "祝青",
+  "realName": "祝青",
+  "gender": "female",
+  "age": 36,
+  "location": "台州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_687",
+  "name": "褚玲",
+  "realName": "褚玲",
+  "gender": "female",
+  "age": 35,
+  "location": "海口市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

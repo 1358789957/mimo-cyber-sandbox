@@ -1,0 +1,13 @@
+{
+  "id": "agent_127",
+  "name": "江艳",
+  "realName": "江艳",
+  "gender": "female",
+  "age": 41,
+  "location": "广州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

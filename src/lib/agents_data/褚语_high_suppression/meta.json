@@ -1,0 +1,13 @@
+{
+  "id": "agent_1243",
+  "name": "褚语",
+  "realName": "褚语",
+  "gender": "female",
+  "age": 33,
+  "location": "南宁市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

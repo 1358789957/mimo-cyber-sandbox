@@ -1,0 +1,13 @@
+{
+  "id": "agent_698",
+  "name": "晏娜",
+  "realName": "晏娜",
+  "gender": "female",
+  "age": 34,
+  "location": "佛山市",
+  "occupation": "设计师",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.02,
+  "arousalLevel": 0.32,
+  "avatarType": "normal"
+}

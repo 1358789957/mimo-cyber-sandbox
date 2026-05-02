@@ -1,0 +1,13 @@
+{
+  "id": "agent_380",
+  "name": "查凤英",
+  "realName": "查凤英",
+  "gender": "female",
+  "age": 31,
+  "location": "常州市",
+  "occupation": "文案",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

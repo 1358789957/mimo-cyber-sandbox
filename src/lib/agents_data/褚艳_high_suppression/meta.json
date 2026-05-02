@@ -1,0 +1,13 @@
+{
+  "id": "agent_317",
+  "name": "褚艳",
+  "realName": "褚艳",
+  "gender": "female",
+  "age": 52,
+  "location": "长沙市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

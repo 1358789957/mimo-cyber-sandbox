@@ -1,0 +1,13 @@
+{
+  "id": "agent_551",
+  "name": "项梦",
+  "realName": "项梦",
+  "gender": "female",
+  "age": 53,
+  "location": "哈尔滨市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.17,
+  "avatarType": "high_openness"
+}

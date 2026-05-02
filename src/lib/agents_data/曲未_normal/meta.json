@@ -1,0 +1,13 @@
+{
+  "id": "agent_804",
+  "name": "曲未",
+  "realName": "曲未",
+  "gender": "female",
+  "age": 47,
+  "location": "合肥市",
+  "occupation": "医生",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

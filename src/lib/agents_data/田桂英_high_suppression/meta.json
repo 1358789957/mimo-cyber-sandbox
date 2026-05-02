@@ -1,0 +1,13 @@
+{
+  "id": "agent_1686",
+  "name": "田桂英",
+  "realName": "田桂英",
+  "gender": "female",
+  "age": 38,
+  "location": "南通市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1312",
+  "name": "车珍",
+  "realName": "车珍",
+  "gender": "female",
+  "age": 46,
+  "location": "郑州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

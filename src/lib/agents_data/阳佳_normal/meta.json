@@ -1,0 +1,13 @@
+{
+  "id": "agent_74",
+  "name": "阳佳",
+  "realName": "阳佳",
+  "gender": "female",
+  "age": 31,
+  "location": "天津市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.08,
+  "arousalLevel": 0.25,
+  "avatarType": "normal"
+}

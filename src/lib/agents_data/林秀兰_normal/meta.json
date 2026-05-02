@@ -1,0 +1,13 @@
+{
+  "id": "agent_1168",
+  "name": "林秀兰",
+  "realName": "林秀兰",
+  "gender": "female",
+  "age": 21,
+  "location": "徐州市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.28,
+  "arousalLevel": 0.22,
+  "avatarType": "normal"
+}

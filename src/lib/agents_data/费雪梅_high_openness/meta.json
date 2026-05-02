@@ -1,0 +1,13 @@
+{
+  "id": "agent_1528",
+  "name": "费雪梅",
+  "realName": "费雪梅",
+  "gender": "female",
+  "age": 27,
+  "location": "昆明市",
+  "occupation": "HR",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.35,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1559",
+  "name": "薛敏",
+  "realName": "薛敏",
+  "gender": "female",
+  "age": 30,
+  "location": "兰州市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

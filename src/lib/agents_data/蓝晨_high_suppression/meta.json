@@ -1,0 +1,13 @@
+{
+  "id": "agent_230",
+  "name": "蓝晨",
+  "realName": "蓝晨",
+  "gender": "female",
+  "age": 50,
+  "location": "哈尔滨市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

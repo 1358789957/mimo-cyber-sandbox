@@ -1,0 +1,13 @@
+{
+  "id": "agent_903",
+  "name": "阳央",
+  "realName": "阳央",
+  "gender": "female",
+  "age": 24,
+  "location": "沈阳市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.2,
+  "arousalLevel": 0.25,
+  "avatarType": "welfare"
+}

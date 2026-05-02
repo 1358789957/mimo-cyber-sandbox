@@ -1,0 +1,13 @@
+{
+  "id": "agent_1362",
+  "name": "阳春梅",
+  "realName": "阳春梅",
+  "gender": "female",
+  "age": 35,
+  "location": "贵阳市",
+  "occupation": "销售",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1303",
+  "name": "宋宇",
+  "realName": "宋宇",
+  "gender": "female",
+  "age": 33,
+  "location": "东莞市",
+  "occupation": "美工",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1770",
+  "name": "谢萱",
+  "realName": "谢萱",
+  "gender": "female",
+  "age": 45,
+  "location": "金华市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.76,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

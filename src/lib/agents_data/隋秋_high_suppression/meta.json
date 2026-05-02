@@ -1,0 +1,13 @@
+{
+  "id": "agent_1315",
+  "name": "隋秋",
+  "realName": "隋秋",
+  "gender": "female",
+  "age": 43,
+  "location": "南通市",
+  "occupation": "店长",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

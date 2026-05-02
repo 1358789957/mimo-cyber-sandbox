@@ -1,0 +1,13 @@
+{
+  "id": "agent_167",
+  "name": "尚夕",
+  "realName": "尚夕",
+  "gender": "female",
+  "age": 24,
+  "location": "海口市",
+  "occupation": "销售",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

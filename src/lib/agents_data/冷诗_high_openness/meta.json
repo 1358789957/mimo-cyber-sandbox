@@ -1,0 +1,13 @@
+{
+  "id": "agent_169",
+  "name": "冷诗",
+  "realName": "冷诗",
+  "gender": "female",
+  "age": 48,
+  "location": "烟台市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.26,
+  "avatarType": "high_openness"
+}

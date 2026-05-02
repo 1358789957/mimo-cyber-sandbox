@@ -1,0 +1,13 @@
+{
+  "id": "agent_18",
+  "name": "颜颖",
+  "realName": "颜颖",
+  "gender": "female",
+  "age": 18,
+  "location": "乌鲁木齐市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.12,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

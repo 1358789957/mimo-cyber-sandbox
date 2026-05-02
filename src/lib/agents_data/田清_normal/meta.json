@@ -1,0 +1,13 @@
+{
+  "id": "agent_1227",
+  "name": "田清",
+  "realName": "田清",
+  "gender": "female",
+  "age": 27,
+  "location": "东莞市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.27,
+  "arousalLevel": 0.02,
+  "avatarType": "normal"
+}

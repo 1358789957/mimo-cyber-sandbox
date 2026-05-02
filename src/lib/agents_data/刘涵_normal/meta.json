@@ -1,0 +1,13 @@
+{
+  "id": "agent_1812",
+  "name": "刘涵",
+  "realName": "刘涵",
+  "gender": "female",
+  "age": 35,
+  "location": "绍兴市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.02,
+  "avatarType": "normal"
+}

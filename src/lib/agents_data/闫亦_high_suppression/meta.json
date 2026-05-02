@@ -1,0 +1,13 @@
+{
+  "id": "agent_1386",
+  "name": "闫亦",
+  "realName": "闫亦",
+  "gender": "female",
+  "age": 35,
+  "location": "乌鲁木齐市",
+  "occupation": "销售",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

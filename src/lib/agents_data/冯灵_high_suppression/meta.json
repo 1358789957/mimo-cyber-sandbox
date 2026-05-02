@@ -1,0 +1,13 @@
+{
+  "id": "agent_751",
+  "name": "冯灵",
+  "realName": "冯灵",
+  "gender": "female",
+  "age": 53,
+  "location": "烟台市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

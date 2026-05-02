@@ -1,0 +1,13 @@
+{
+  "id": "agent_136",
+  "name": "吕冰",
+  "realName": "吕冰",
+  "gender": "female",
+  "age": 38,
+  "location": "温州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.87,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

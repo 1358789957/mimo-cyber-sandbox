@@ -1,0 +1,13 @@
+{
+  "id": "agent_1485",
+  "name": "翁清",
+  "realName": "翁清",
+  "gender": "female",
+  "age": 34,
+  "location": "长沙市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

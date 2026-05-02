@@ -1,0 +1,13 @@
+{
+  "id": "agent_1111",
+  "name": "佘竹",
+  "realName": "佘竹",
+  "gender": "female",
+  "age": 51,
+  "location": "武汉市",
+  "occupation": "店长",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

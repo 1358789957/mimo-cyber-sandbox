@@ -1,0 +1,13 @@
+{
+  "id": "agent_1768",
+  "name": "金翠",
+  "realName": "金翠",
+  "gender": "female",
+  "age": 49,
+  "location": "贵阳市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

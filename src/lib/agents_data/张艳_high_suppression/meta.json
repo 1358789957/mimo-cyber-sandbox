@@ -1,0 +1,13 @@
+{
+  "id": "agent_1940",
+  "name": "张艳",
+  "realName": "张艳",
+  "gender": "female",
+  "age": 37,
+  "location": "中山市",
+  "occupation": "店长",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

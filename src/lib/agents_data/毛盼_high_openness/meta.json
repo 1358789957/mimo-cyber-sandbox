@@ -1,0 +1,13 @@
+{
+  "id": "agent_1693",
+  "name": "毛盼",
+  "realName": "毛盼",
+  "gender": "female",
+  "age": 51,
+  "location": "泉州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

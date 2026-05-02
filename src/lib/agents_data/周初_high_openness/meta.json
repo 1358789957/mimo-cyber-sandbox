@@ -1,0 +1,13 @@
+{
+  "id": "agent_644",
+  "name": "周初",
+  "realName": "周初",
+  "gender": "female",
+  "age": 51,
+  "location": "青岛市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

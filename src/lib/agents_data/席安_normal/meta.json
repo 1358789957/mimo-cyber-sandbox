@@ -1,0 +1,13 @@
+{
+  "id": "agent_1894",
+  "name": "席安",
+  "realName": "席安",
+  "gender": "female",
+  "age": 31,
+  "location": "嘉兴市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

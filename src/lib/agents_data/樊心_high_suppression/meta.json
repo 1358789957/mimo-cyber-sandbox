@@ -1,0 +1,13 @@
+{
+  "id": "agent_1700",
+  "name": "樊心",
+  "realName": "樊心",
+  "gender": "female",
+  "age": 40,
+  "location": "沈阳市",
+  "occupation": "医生",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

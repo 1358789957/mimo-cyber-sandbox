@@ -1,0 +1,13 @@
+{
+  "id": "agent_965",
+  "name": "熊盼",
+  "realName": "熊盼",
+  "gender": "female",
+  "age": 45,
+  "location": "深圳市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1398",
+  "name": "姜星",
+  "realName": "姜星",
+  "gender": "female",
+  "age": 27,
+  "location": "沈阳市",
+  "occupation": "幼师",
+  "opennessIndex": 0.48,
+  "suppressionIndex": 0.15,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

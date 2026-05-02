@@ -1,0 +1,13 @@
+{
+  "id": "agent_1642",
+  "name": "黎彩霞",
+  "realName": "黎彩霞",
+  "gender": "female",
+  "age": 55,
+  "location": "青岛市",
+  "occupation": "店长",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

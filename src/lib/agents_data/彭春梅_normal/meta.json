@@ -1,0 +1,13 @@
+{
+  "id": "agent_348",
+  "name": "彭春梅",
+  "realName": "彭春梅",
+  "gender": "female",
+  "age": 33,
+  "location": "长沙市",
+  "occupation": "美工",
+  "opennessIndex": 0.55,
+  "suppressionIndex": 0.27,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

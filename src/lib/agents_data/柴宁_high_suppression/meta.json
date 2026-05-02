@@ -1,0 +1,13 @@
+{
+  "id": "agent_660",
+  "name": "柴宁",
+  "realName": "柴宁",
+  "gender": "female",
+  "age": 41,
+  "location": "苏州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

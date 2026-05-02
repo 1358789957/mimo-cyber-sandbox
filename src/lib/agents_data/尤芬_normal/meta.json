@@ -1,0 +1,13 @@
+{
+  "id": "agent_1123",
+  "name": "尤芬",
+  "realName": "尤芬",
+  "gender": "female",
+  "age": 29,
+  "location": "广州市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.02,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

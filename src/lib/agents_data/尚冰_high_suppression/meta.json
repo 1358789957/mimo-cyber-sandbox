@@ -1,0 +1,13 @@
+{
+  "id": "agent_1671",
+  "name": "尚冰",
+  "realName": "尚冰",
+  "gender": "female",
+  "age": 26,
+  "location": "乌鲁木齐市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.76,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

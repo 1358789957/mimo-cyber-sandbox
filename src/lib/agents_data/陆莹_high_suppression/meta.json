@@ -1,0 +1,13 @@
+{
+  "id": "agent_298",
+  "name": "陆莹",
+  "realName": "陆莹",
+  "gender": "female",
+  "age": 52,
+  "location": "中山市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

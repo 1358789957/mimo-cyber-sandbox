@@ -1,0 +1,13 @@
+{
+  "id": "agent_1799",
+  "name": "卜萱",
+  "realName": "卜萱",
+  "gender": "female",
+  "age": 33,
+  "location": "重庆市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.39,
+  "avatarType": "normal"
+}

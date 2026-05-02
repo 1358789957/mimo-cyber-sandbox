@@ -1,0 +1,13 @@
+{
+  "id": "agent_186",
+  "name": "文灵",
+  "realName": "文灵",
+  "gender": "female",
+  "age": 31,
+  "location": "苏州市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.18,
+  "suppressionIndex": 0.23,
+  "arousalLevel": 0.16,
+  "avatarType": "normal"
+}

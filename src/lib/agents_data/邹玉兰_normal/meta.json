@@ -1,0 +1,13 @@
+{
+  "id": "agent_20",
+  "name": "邹玉兰",
+  "realName": "邹玉兰",
+  "gender": "female",
+  "age": 22,
+  "location": "青岛市",
+  "occupation": "待业",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

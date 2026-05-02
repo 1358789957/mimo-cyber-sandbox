@@ -1,0 +1,13 @@
+{
+  "id": "agent_476",
+  "name": "孟子",
+  "realName": "孟子",
+  "gender": "female",
+  "age": 48,
+  "location": "太原市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.3,
+  "avatarType": "high_openness"
+}

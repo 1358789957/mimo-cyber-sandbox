@@ -1,0 +1,13 @@
+{
+  "id": "agent_130",
+  "name": "江念",
+  "realName": "江念",
+  "gender": "female",
+  "age": 50,
+  "location": "哈尔滨市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

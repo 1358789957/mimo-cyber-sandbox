@@ -1,0 +1,13 @@
+{
+  "id": "agent_359",
+  "name": "柏红",
+  "realName": "柏红",
+  "gender": "female",
+  "age": 43,
+  "location": "兰州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

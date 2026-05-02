@@ -1,0 +1,13 @@
+{
+  "id": "agent_160",
+  "name": "卜涵",
+  "realName": "卜涵",
+  "gender": "female",
+  "age": 21,
+  "location": "合肥市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.49,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

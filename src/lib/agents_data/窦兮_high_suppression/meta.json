@@ -1,0 +1,13 @@
+{
+  "id": "agent_1892",
+  "name": "窦兮",
+  "realName": "窦兮",
+  "gender": "female",
+  "age": 53,
+  "location": "海口市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

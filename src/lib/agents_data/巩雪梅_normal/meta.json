@@ -1,0 +1,13 @@
+{
+  "id": "agent_59",
+  "name": "巩雪梅",
+  "realName": "巩雪梅",
+  "gender": "female",
+  "age": 19,
+  "location": "福州市",
+  "occupation": "画师",
+  "opennessIndex": 0.11,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

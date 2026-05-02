@@ -1,0 +1,13 @@
+{
+  "id": "agent_155",
+  "name": "施敏",
+  "realName": "施敏",
+  "gender": "female",
+  "age": 25,
+  "location": "佛山市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.32,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

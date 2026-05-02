@@ -1,0 +1,13 @@
+{
+  "id": "agent_374",
+  "name": "郑海燕",
+  "realName": "郑海燕",
+  "gender": "female",
+  "age": 19,
+  "location": "武汉市",
+  "occupation": "实习生",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_292",
+  "name": "贺玥",
+  "realName": "贺玥",
+  "gender": "female",
+  "age": 26,
+  "location": "徐州市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

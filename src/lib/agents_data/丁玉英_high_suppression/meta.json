@@ -1,0 +1,13 @@
+{
+  "id": "agent_1121",
+  "name": "丁玉英",
+  "realName": "丁玉英",
+  "gender": "female",
+  "age": 26,
+  "location": "宁波市",
+  "occupation": "HR",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

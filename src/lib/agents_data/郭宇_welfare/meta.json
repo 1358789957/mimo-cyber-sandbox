@@ -1,0 +1,13 @@
+{
+  "id": "agent_1907",
+  "name": "郭宇",
+  "realName": "郭宇",
+  "gender": "female",
+  "age": 25,
+  "location": "沈阳市",
+  "occupation": "设计师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.09,
+  "arousalLevel": 0.35,
+  "avatarType": "welfare"
+}

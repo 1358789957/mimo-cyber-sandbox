@@ -1,0 +1,13 @@
+{
+  "id": "agent_1038",
+  "name": "段雅",
+  "realName": "段雅",
+  "gender": "female",
+  "age": 32,
+  "location": "常州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

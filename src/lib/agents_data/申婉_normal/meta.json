@@ -1,0 +1,13 @@
+{
+  "id": "agent_1040",
+  "name": "申婉",
+  "realName": "申婉",
+  "gender": "female",
+  "age": 32,
+  "location": "上海市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.23,
+  "suppressionIndex": 0.07,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

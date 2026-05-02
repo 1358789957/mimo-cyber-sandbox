@@ -1,0 +1,13 @@
+{
+  "id": "agent_1748",
+  "name": "仇雪",
+  "realName": "仇雪",
+  "gender": "female",
+  "age": 42,
+  "location": "重庆市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

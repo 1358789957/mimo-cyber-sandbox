@@ -1,0 +1,13 @@
+{
+  "id": "agent_198",
+  "name": "庄艳",
+  "realName": "庄艳",
+  "gender": "female",
+  "age": 49,
+  "location": "南宁市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

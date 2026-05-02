@@ -1,0 +1,13 @@
+{
+  "id": "agent_1557",
+  "name": "杜梅",
+  "realName": "杜梅",
+  "gender": "female",
+  "age": 51,
+  "location": "沈阳市",
+  "occupation": "投资人",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

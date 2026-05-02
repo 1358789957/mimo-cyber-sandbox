@@ -1,0 +1,13 @@
+{
+  "id": "agent_1034",
+  "name": "姬芷",
+  "realName": "姬芷",
+  "gender": "female",
+  "age": 35,
+  "location": "石家庄市",
+  "occupation": "文案",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

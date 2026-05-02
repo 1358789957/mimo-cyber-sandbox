@@ -1,0 +1,13 @@
+{
+  "id": "agent_722",
+  "name": "崔雨",
+  "realName": "崔雨",
+  "gender": "female",
+  "age": 24,
+  "location": "北京市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

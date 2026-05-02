@@ -1,0 +1,13 @@
+{
+  "id": "agent_265",
+  "name": "苑青",
+  "realName": "苑青",
+  "gender": "female",
+  "age": 49,
+  "location": "常州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

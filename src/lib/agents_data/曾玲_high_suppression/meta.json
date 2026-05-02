@@ -1,0 +1,13 @@
+{
+  "id": "agent_1282",
+  "name": "曾玲",
+  "realName": "曾玲",
+  "gender": "female",
+  "age": 45,
+  "location": "温州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

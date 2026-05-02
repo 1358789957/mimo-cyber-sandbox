@@ -1,0 +1,13 @@
+{
+  "id": "agent_518",
+  "name": "丁兮",
+  "realName": "丁兮",
+  "gender": "female",
+  "age": 51,
+  "location": "福州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.28,
+  "avatarType": "high_openness"
+}

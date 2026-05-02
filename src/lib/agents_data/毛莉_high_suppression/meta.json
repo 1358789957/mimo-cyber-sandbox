@@ -1,0 +1,13 @@
+{
+  "id": "agent_575",
+  "name": "毛莉",
+  "realName": "毛莉",
+  "gender": "female",
+  "age": 29,
+  "location": "长沙市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

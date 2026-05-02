@@ -1,0 +1,13 @@
+{
+  "id": "agent_718",
+  "name": "盛敏",
+  "realName": "盛敏",
+  "gender": "female",
+  "age": 32,
+  "location": "南宁市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

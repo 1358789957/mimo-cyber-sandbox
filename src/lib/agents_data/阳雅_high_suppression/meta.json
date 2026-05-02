@@ -1,0 +1,13 @@
+{
+  "id": "agent_896",
+  "name": "阳雅",
+  "realName": "阳雅",
+  "gender": "female",
+  "age": 50,
+  "location": "深圳市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

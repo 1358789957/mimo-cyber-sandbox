@@ -1,0 +1,13 @@
+{
+  "id": "agent_1135",
+  "name": "谢南",
+  "realName": "谢南",
+  "gender": "female",
+  "age": 36,
+  "location": "宁波市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.13,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1070",
+  "name": "路若",
+  "realName": "路若",
+  "gender": "female",
+  "age": 45,
+  "location": "台州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_915",
+  "name": "单心",
+  "realName": "单心",
+  "gender": "female",
+  "age": 19,
+  "location": "宁波市",
+  "occupation": "画师",
+  "opennessIndex": 0.35,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

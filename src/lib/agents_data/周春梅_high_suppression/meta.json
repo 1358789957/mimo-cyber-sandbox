@@ -1,0 +1,13 @@
+{
+  "id": "agent_892",
+  "name": "周春梅",
+  "realName": "周春梅",
+  "gender": "female",
+  "age": 53,
+  "location": "郑州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

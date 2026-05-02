@@ -1,0 +1,13 @@
+{
+  "id": "agent_969",
+  "name": "余娜",
+  "realName": "余娜",
+  "gender": "female",
+  "age": 19,
+  "location": "深圳市",
+  "occupation": "学生",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.25,
+  "arousalLevel": 0.19,
+  "avatarType": "welfare"
+}

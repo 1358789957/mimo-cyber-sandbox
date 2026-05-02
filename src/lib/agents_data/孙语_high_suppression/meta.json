@@ -1,0 +1,13 @@
+{
+  "id": "agent_1970",
+  "name": "孙语",
+  "realName": "孙语",
+  "gender": "female",
+  "age": 21,
+  "location": "杭州市",
+  "occupation": "实习生",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1175",
+  "name": "佘未",
+  "realName": "佘未",
+  "gender": "female",
+  "age": 48,
+  "location": "南宁市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

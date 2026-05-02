@@ -1,0 +1,13 @@
+{
+  "id": "agent_1340",
+  "name": "方微",
+  "realName": "方微",
+  "gender": "female",
+  "age": 26,
+  "location": "金华市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 0.12,
+  "arousalLevel": 0.03,
+  "avatarType": "welfare"
+}

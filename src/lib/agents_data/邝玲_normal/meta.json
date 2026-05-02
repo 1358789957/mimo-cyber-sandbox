@@ -1,0 +1,13 @@
+{
+  "id": "agent_1427",
+  "name": "邝玲",
+  "realName": "邝玲",
+  "gender": "female",
+  "age": 22,
+  "location": "贵阳市",
+  "occupation": "画师",
+  "opennessIndex": 0.22,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.39,
+  "avatarType": "normal"
+}

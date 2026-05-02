@@ -1,0 +1,13 @@
+{
+  "id": "agent_758",
+  "name": "吕雪梅",
+  "realName": "吕雪梅",
+  "gender": "female",
+  "age": 55,
+  "location": "中山市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1372",
+  "name": "沙桂兰",
+  "realName": "沙桂兰",
+  "gender": "female",
+  "age": 19,
+  "location": "北京市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 0.26,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1679",
+  "name": "房央",
+  "realName": "房央",
+  "gender": "female",
+  "age": 21,
+  "location": "昆明市",
+  "occupation": "待业",
+  "opennessIndex": 0.5,
+  "suppressionIndex": 0.24,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1744",
+  "name": "应兮",
+  "realName": "应兮",
+  "gender": "female",
+  "age": 46,
+  "location": "常州市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.1,
+  "avatarType": "high_openness"
+}

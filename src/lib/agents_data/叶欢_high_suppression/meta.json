@@ -1,0 +1,13 @@
+{
+  "id": "agent_1921",
+  "name": "叶欢",
+  "realName": "叶欢",
+  "gender": "female",
+  "age": 46,
+  "location": "兰州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

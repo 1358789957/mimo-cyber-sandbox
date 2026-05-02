@@ -1,0 +1,13 @@
+{
+  "id": "agent_490",
+  "name": "余雨",
+  "realName": "余雨",
+  "gender": "female",
+  "age": 47,
+  "location": "徐州市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.01,
+  "avatarType": "high_openness"
+}

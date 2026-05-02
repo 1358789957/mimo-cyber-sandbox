@@ -1,0 +1,13 @@
+{
+  "id": "agent_548",
+  "name": "麦清",
+  "realName": "麦清",
+  "gender": "female",
+  "age": 30,
+  "location": "昆明市",
+  "occupation": "策划",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

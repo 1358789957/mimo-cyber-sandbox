@@ -1,0 +1,13 @@
+{
+  "id": "agent_60",
+  "name": "缪欣",
+  "realName": "缪欣",
+  "gender": "female",
+  "age": 55,
+  "location": "南宁市",
+  "occupation": "店长",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

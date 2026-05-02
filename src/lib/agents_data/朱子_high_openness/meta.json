@@ -1,0 +1,13 @@
+{
+  "id": "agent_1441",
+  "name": "朱子",
+  "realName": "朱子",
+  "gender": "female",
+  "age": 21,
+  "location": "烟台市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.2,
+  "avatarType": "high_openness"
+}

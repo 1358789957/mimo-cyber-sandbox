@@ -1,0 +1,13 @@
+{
+  "id": "agent_1833",
+  "name": "夏燕",
+  "realName": "夏燕",
+  "gender": "female",
+  "age": 27,
+  "location": "绍兴市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.13,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

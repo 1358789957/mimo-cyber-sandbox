@@ -1,0 +1,13 @@
+{
+  "id": "agent_1184",
+  "name": "郎琳",
+  "realName": "郎琳",
+  "gender": "female",
+  "age": 39,
+  "location": "泉州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

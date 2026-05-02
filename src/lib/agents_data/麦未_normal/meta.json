@@ -1,0 +1,13 @@
+{
+  "id": "agent_576",
+  "name": "麦未",
+  "realName": "麦未",
+  "gender": "female",
+  "age": 28,
+  "location": "贵阳市",
+  "occupation": "程序员",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1803",
+  "name": "佘南",
+  "realName": "佘南",
+  "gender": "female",
+  "age": 49,
+  "location": "宁波市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

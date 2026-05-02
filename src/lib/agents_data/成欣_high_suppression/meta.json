@@ -1,0 +1,13 @@
+{
+  "id": "agent_945",
+  "name": "成欣",
+  "realName": "成欣",
+  "gender": "female",
+  "age": 54,
+  "location": "武汉市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

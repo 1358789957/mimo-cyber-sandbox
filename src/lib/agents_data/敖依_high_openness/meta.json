@@ -1,0 +1,13 @@
+{
+  "id": "agent_1991",
+  "name": "敖依",
+  "realName": "敖依",
+  "gender": "female",
+  "age": 25,
+  "location": "苏州市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.76,
+  "suppressionIndex": 0.27,
+  "arousalLevel": 0.07,
+  "avatarType": "high_openness"
+}

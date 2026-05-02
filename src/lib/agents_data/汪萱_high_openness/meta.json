@@ -1,0 +1,13 @@
+{
+  "id": "agent_1870",
+  "name": "汪萱",
+  "realName": "汪萱",
+  "gender": "female",
+  "age": 44,
+  "location": "重庆市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

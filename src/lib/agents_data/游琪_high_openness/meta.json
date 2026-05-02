@@ -1,0 +1,13 @@
+{
+  "id": "agent_688",
+  "name": "游琪",
+  "realName": "游琪",
+  "gender": "female",
+  "age": 18,
+  "location": "长春市",
+  "occupation": "画师",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.03,
+  "avatarType": "high_openness"
+}

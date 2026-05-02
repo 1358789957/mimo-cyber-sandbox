@@ -1,0 +1,13 @@
+{
+  "id": "agent_1215",
+  "name": "曹桂英",
+  "realName": "曹桂英",
+  "gender": "female",
+  "age": 44,
+  "location": "天津市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

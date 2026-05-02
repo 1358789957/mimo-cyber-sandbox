@@ -1,0 +1,13 @@
+{
+  "id": "agent_1893",
+  "name": "赖雨",
+  "realName": "赖雨",
+  "gender": "female",
+  "age": 54,
+  "location": "中山市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

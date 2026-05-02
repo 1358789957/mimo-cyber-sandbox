@@ -1,0 +1,13 @@
+{
+  "id": "agent_1505",
+  "name": "宗紫",
+  "realName": "宗紫",
+  "gender": "female",
+  "age": 21,
+  "location": "成都市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.15,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

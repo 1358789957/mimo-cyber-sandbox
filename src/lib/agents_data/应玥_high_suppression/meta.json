@@ -1,0 +1,13 @@
+{
+  "id": "agent_349",
+  "name": "应玥",
+  "realName": "应玥",
+  "gender": "female",
+  "age": 38,
+  "location": "太原市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_326",
+  "name": "左亦",
+  "realName": "左亦",
+  "gender": "female",
+  "age": 22,
+  "location": "太原市",
+  "occupation": "待业",
+  "opennessIndex": 0.03,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.26,
+  "avatarType": "normal"
+}

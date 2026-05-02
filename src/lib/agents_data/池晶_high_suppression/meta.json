@@ -1,0 +1,13 @@
+{
+  "id": "agent_817",
+  "name": "池晶",
+  "realName": "池晶",
+  "gender": "female",
+  "age": 28,
+  "location": "西安市",
+  "occupation": "客服",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

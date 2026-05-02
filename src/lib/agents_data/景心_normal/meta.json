@@ -1,0 +1,13 @@
+{
+  "id": "agent_79",
+  "name": "景心",
+  "realName": "景心",
+  "gender": "female",
+  "age": 52,
+  "location": "嘉兴市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

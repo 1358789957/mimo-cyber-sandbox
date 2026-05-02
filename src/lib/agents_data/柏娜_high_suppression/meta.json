@@ -1,0 +1,13 @@
+{
+  "id": "agent_250",
+  "name": "柏娜",
+  "realName": "柏娜",
+  "gender": "female",
+  "age": 55,
+  "location": "无锡市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

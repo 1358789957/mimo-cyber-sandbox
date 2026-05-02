@@ -1,0 +1,13 @@
+{
+  "id": "agent_111",
+  "name": "涂梦",
+  "realName": "涂梦",
+  "gender": "female",
+  "age": 38,
+  "location": "济南市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

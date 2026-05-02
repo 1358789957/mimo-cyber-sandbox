@@ -1,0 +1,13 @@
+{
+  "id": "agent_1579",
+  "name": "应秋",
+  "realName": "应秋",
+  "gender": "female",
+  "age": 20,
+  "location": "成都市",
+  "occupation": "待业",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.11,
+  "avatarType": "high_openness"
+}

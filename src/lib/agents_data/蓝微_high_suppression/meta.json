@@ -1,0 +1,13 @@
+{
+  "id": "agent_799",
+  "name": "蓝微",
+  "realName": "蓝微",
+  "gender": "female",
+  "age": 39,
+  "location": "郑州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

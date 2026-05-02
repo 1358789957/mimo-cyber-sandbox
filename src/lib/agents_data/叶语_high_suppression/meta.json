@@ -1,0 +1,13 @@
+{
+  "id": "agent_1737",
+  "name": "叶语",
+  "realName": "叶语",
+  "gender": "female",
+  "age": 44,
+  "location": "兰州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

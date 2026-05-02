@@ -1,0 +1,13 @@
+{
+  "id": "agent_724",
+  "name": "连彩霞",
+  "realName": "连彩霞",
+  "gender": "female",
+  "age": 38,
+  "location": "济南市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

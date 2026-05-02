@@ -1,0 +1,13 @@
+{
+  "id": "agent_1868",
+  "name": "虞若",
+  "realName": "虞若",
+  "gender": "female",
+  "age": 21,
+  "location": "青岛市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

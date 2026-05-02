@@ -1,0 +1,13 @@
+{
+  "id": "agent_1332",
+  "name": "温子",
+  "realName": "温子",
+  "gender": "female",
+  "age": 22,
+  "location": "海口市",
+  "occupation": "学生",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.17,
+  "arousalLevel": 0.32,
+  "avatarType": "normal"
+}

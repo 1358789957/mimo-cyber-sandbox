@@ -1,0 +1,13 @@
+{
+  "id": "agent_900",
+  "name": "任子",
+  "realName": "任子",
+  "gender": "female",
+  "age": 31,
+  "location": "南通市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

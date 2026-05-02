@@ -1,0 +1,13 @@
+{
+  "id": "agent_1289",
+  "name": "刘云",
+  "realName": "刘云",
+  "gender": "female",
+  "age": 23,
+  "location": "昆明市",
+  "occupation": "护士",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

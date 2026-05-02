@@ -1,0 +1,13 @@
+{
+  "id": "agent_65",
+  "name": "游欣",
+  "realName": "游欣",
+  "gender": "female",
+  "age": 48,
+  "location": "宁波市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

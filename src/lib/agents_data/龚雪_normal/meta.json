@@ -1,0 +1,13 @@
+{
+  "id": "agent_563",
+  "name": "龚雪",
+  "realName": "龚雪",
+  "gender": "female",
+  "age": 18,
+  "location": "中山市",
+  "occupation": "实习生",
+  "opennessIndex": 0.67,
+  "suppressionIndex": 0.27,
+  "arousalLevel": 0.39,
+  "avatarType": "normal"
+}

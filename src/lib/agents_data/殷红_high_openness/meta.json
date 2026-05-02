@@ -1,0 +1,13 @@
+{
+  "id": "agent_1428",
+  "name": "殷红",
+  "realName": "殷红",
+  "gender": "female",
+  "age": 42,
+  "location": "惠州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

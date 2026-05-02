@@ -1,0 +1,13 @@
+{
+  "id": "agent_1982",
+  "name": "边寒",
+  "realName": "边寒",
+  "gender": "female",
+  "age": 43,
+  "location": "厦门市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.35,
+  "avatarType": "high_openness"
+}

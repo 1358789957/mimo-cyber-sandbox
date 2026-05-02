@@ -1,0 +1,13 @@
+{
+  "id": "agent_1259",
+  "name": "童丹",
+  "realName": "童丹",
+  "gender": "female",
+  "age": 32,
+  "location": "合肥市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.26,
+  "arousalLevel": 0.16,
+  "avatarType": "welfare"
+}

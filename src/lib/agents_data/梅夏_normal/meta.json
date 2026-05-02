@@ -1,0 +1,13 @@
+{
+  "id": "agent_1756",
+  "name": "梅夏",
+  "realName": "梅夏",
+  "gender": "female",
+  "age": 27,
+  "location": "青岛市",
+  "occupation": "策划",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

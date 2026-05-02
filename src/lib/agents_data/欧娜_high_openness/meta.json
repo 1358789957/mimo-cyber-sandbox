@@ -1,0 +1,13 @@
+{
+  "id": "agent_1471",
+  "name": "欧娜",
+  "realName": "欧娜",
+  "gender": "female",
+  "age": 36,
+  "location": "天津市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.1,
+  "avatarType": "high_openness"
+}

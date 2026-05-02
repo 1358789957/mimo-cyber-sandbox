@@ -1,0 +1,13 @@
+{
+  "id": "agent_794",
+  "name": "冷琴",
+  "realName": "冷琴",
+  "gender": "female",
+  "age": 36,
+  "location": "佛山市",
+  "occupation": "店长",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

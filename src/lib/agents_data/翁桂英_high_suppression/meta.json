@@ -1,0 +1,13 @@
+{
+  "id": "agent_1265",
+  "name": "翁桂英",
+  "realName": "翁桂英",
+  "gender": "female",
+  "age": 33,
+  "location": "北京市",
+  "occupation": "护士",
+  "opennessIndex": 0.18,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

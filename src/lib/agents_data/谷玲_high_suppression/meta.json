@@ -1,0 +1,13 @@
+{
+  "id": "agent_752",
+  "name": "谷玲",
+  "realName": "谷玲",
+  "gender": "female",
+  "age": 18,
+  "location": "嘉兴市",
+  "occupation": "待业",
+  "opennessIndex": 0.39,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

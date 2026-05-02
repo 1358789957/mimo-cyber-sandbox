@@ -1,0 +1,13 @@
+{
+  "id": "agent_1346",
+  "name": "雷雅",
+  "realName": "雷雅",
+  "gender": "female",
+  "age": 27,
+  "location": "东莞市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.2,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1651",
+  "name": "连盼",
+  "realName": "连盼",
+  "gender": "female",
+  "age": 47,
+  "location": "贵阳市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

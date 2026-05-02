@@ -1,0 +1,13 @@
+{
+  "id": "agent_1804",
+  "name": "钱丽",
+  "realName": "钱丽",
+  "gender": "female",
+  "age": 31,
+  "location": "泉州市",
+  "occupation": "客服",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.26,
+  "arousalLevel": 0,
+  "avatarType": "high_openness"
+}

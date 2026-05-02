@@ -1,0 +1,13 @@
+{
+  "id": "agent_1397",
+  "name": "巫白",
+  "realName": "巫白",
+  "gender": "female",
+  "age": 41,
+  "location": "青岛市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.2,
+  "avatarType": "high_openness"
+}

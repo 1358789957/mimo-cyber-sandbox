@@ -1,0 +1,13 @@
+{
+  "id": "agent_290",
+  "name": "符音",
+  "realName": "符音",
+  "gender": "female",
+  "age": 29,
+  "location": "金华市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.35,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1182",
+  "name": "熊萍",
+  "realName": "熊萍",
+  "gender": "female",
+  "age": 37,
+  "location": "海口市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1824",
+  "name": "管芬",
+  "realName": "管芬",
+  "gender": "female",
+  "age": 46,
+  "location": "哈尔滨市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.7,
+  "arousalLevel": 0.3,
+  "avatarType": "high_openness"
+}

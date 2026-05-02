@@ -1,0 +1,13 @@
+{
+  "id": "agent_972",
+  "name": "胡佳",
+  "realName": "胡佳",
+  "gender": "female",
+  "age": 23,
+  "location": "武汉市",
+  "occupation": "客服",
+  "opennessIndex": 0.76,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

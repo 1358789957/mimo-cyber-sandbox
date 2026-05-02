@@ -1,0 +1,13 @@
+{
+  "id": "agent_272",
+  "name": "何蓉",
+  "realName": "何蓉",
+  "gender": "female",
+  "age": 51,
+  "location": "珠海市",
+  "occupation": "医生",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

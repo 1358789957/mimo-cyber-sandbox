@@ -1,0 +1,13 @@
+{
+  "id": "agent_1089",
+  "name": "顾玲",
+  "realName": "顾玲",
+  "gender": "female",
+  "age": 39,
+  "location": "珠海市",
+  "occupation": "店长",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

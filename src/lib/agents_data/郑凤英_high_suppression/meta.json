@@ -1,0 +1,13 @@
+{
+  "id": "agent_640",
+  "name": "郑凤英",
+  "realName": "郑凤英",
+  "gender": "female",
+  "age": 35,
+  "location": "烟台市",
+  "occupation": "自媒体",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.17,
+  "avatarType": "high_suppression"
+}

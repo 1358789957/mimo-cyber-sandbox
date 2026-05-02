@@ -1,0 +1,13 @@
+{
+  "id": "agent_1136",
+  "name": "孔白",
+  "realName": "孔白",
+  "gender": "female",
+  "age": 42,
+  "location": "长沙市",
+  "occupation": "医生",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

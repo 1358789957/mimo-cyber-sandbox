@@ -1,0 +1,13 @@
+{
+  "id": "agent_123",
+  "name": "贾凤",
+  "realName": "贾凤",
+  "gender": "female",
+  "age": 49,
+  "location": "成都市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

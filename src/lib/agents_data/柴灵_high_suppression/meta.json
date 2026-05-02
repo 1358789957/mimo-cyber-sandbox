@@ -1,0 +1,13 @@
+{
+  "id": "agent_1669",
+  "name": "柴灵",
+  "realName": "柴灵",
+  "gender": "female",
+  "age": 32,
+  "location": "济南市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

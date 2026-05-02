@@ -1,0 +1,13 @@
+{
+  "id": "agent_1627",
+  "name": "程寻",
+  "realName": "程寻",
+  "gender": "female",
+  "age": 23,
+  "location": "成都市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.4,
+  "avatarType": "normal"
+}

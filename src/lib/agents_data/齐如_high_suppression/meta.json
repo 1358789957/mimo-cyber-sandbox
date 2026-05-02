@@ -1,0 +1,13 @@
+{
+  "id": "agent_274",
+  "name": "齐如",
+  "realName": "齐如",
+  "gender": "female",
+  "age": 41,
+  "location": "广州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

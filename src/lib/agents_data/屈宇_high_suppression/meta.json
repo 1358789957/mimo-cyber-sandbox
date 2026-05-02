@@ -1,0 +1,13 @@
+{
+  "id": "agent_424",
+  "name": "屈宇",
+  "realName": "屈宇",
+  "gender": "female",
+  "age": 42,
+  "location": "西安市",
+  "occupation": "投资人",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1206",
+  "name": "薛宁",
+  "realName": "薛宁",
+  "gender": "female",
+  "age": 42,
+  "location": "天津市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.37,
+  "avatarType": "high_openness"
+}

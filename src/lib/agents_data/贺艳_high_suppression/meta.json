@@ -1,0 +1,13 @@
+{
+  "id": "agent_1647",
+  "name": "贺艳",
+  "realName": "贺艳",
+  "gender": "female",
+  "age": 35,
+  "location": "青岛市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

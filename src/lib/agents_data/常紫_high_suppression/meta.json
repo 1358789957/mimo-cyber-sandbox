@@ -1,0 +1,13 @@
+{
+  "id": "agent_530",
+  "name": "常紫",
+  "realName": "常紫",
+  "gender": "female",
+  "age": 44,
+  "location": "青岛市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.89,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

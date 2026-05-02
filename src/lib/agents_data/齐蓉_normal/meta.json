@@ -1,0 +1,13 @@
+{
+  "id": "agent_23",
+  "name": "齐蓉",
+  "realName": "齐蓉",
+  "gender": "female",
+  "age": 30,
+  "location": "石家庄市",
+  "occupation": "美工",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.25,
+  "arousalLevel": 0.3,
+  "avatarType": "normal"
+}

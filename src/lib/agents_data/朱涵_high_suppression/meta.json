@@ -1,0 +1,13 @@
+{
+  "id": "agent_1251",
+  "name": "朱涵",
+  "realName": "朱涵",
+  "gender": "female",
+  "age": 40,
+  "location": "徐州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.95,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

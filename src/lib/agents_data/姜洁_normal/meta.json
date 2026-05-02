@@ -1,0 +1,13 @@
+{
+  "id": "agent_407",
+  "name": "姜洁",
+  "realName": "姜洁",
+  "gender": "female",
+  "age": 54,
+  "location": "成都市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

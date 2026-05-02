@@ -1,0 +1,13 @@
+{
+  "id": "agent_1399",
+  "name": "邹亦",
+  "realName": "邹亦",
+  "gender": "female",
+  "age": 34,
+  "location": "西安市",
+  "occupation": "设计师",
+  "opennessIndex": 0.03,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

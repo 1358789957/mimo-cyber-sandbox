@@ -1,0 +1,13 @@
+{
+  "id": "agent_987",
+  "name": "龚敏",
+  "realName": "龚敏",
+  "gender": "female",
+  "age": 19,
+  "location": "中山市",
+  "occupation": "画师",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.03,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

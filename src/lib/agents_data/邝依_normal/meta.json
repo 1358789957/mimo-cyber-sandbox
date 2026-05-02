@@ -1,0 +1,13 @@
+{
+  "id": "agent_1523",
+  "name": "邝依",
+  "realName": "邝依",
+  "gender": "female",
+  "age": 24,
+  "location": "太原市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.34,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

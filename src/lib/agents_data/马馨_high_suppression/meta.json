@@ -1,0 +1,13 @@
+{
+  "id": "agent_1538",
+  "name": "马馨",
+  "realName": "马馨",
+  "gender": "female",
+  "age": 51,
+  "location": "长春市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

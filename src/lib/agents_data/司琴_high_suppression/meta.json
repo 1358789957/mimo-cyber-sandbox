@@ -1,0 +1,13 @@
+{
+  "id": "agent_1619",
+  "name": "司琴",
+  "realName": "司琴",
+  "gender": "female",
+  "age": 45,
+  "location": "绍兴市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

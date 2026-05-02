@@ -1,0 +1,13 @@
+{
+  "id": "agent_1542",
+  "name": "米梅",
+  "realName": "米梅",
+  "gender": "female",
+  "age": 19,
+  "location": "天津市",
+  "occupation": "实习生",
+  "opennessIndex": 0.48,
+  "suppressionIndex": 0.18,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

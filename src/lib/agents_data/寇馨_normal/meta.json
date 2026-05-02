@@ -1,0 +1,13 @@
+{
+  "id": "agent_646",
+  "name": "寇馨",
+  "realName": "寇馨",
+  "gender": "female",
+  "age": 26,
+  "location": "长春市",
+  "occupation": "销售",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

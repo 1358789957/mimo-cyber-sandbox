@@ -1,0 +1,13 @@
+{
+  "id": "agent_618",
+  "name": "敖芬",
+  "realName": "敖芬",
+  "gender": "female",
+  "age": 35,
+  "location": "常州市",
+  "occupation": "美甲师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

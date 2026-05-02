@@ -1,0 +1,13 @@
+{
+  "id": "agent_971",
+  "name": "韦灵",
+  "realName": "韦灵",
+  "gender": "female",
+  "age": 52,
+  "location": "成都市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.31,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

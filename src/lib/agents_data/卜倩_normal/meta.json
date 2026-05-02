@@ -1,0 +1,13 @@
+{
+  "id": "agent_1656",
+  "name": "卜倩",
+  "realName": "卜倩",
+  "gender": "female",
+  "age": 25,
+  "location": "台州市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.11,
+  "suppressionIndex": 0.25,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_100",
+  "name": "盛玲",
+  "realName": "盛玲",
+  "gender": "female",
+  "age": 51,
+  "location": "哈尔滨市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.25,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_562",
+  "name": "穆思",
+  "realName": "穆思",
+  "gender": "female",
+  "age": 24,
+  "location": "重庆市",
+  "occupation": "客服",
+  "opennessIndex": 0.05,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.28,
+  "avatarType": "normal"
+}

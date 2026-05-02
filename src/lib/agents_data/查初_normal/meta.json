@@ -1,0 +1,13 @@
+{
+  "id": "agent_240",
+  "name": "查初",
+  "realName": "查初",
+  "gender": "female",
+  "age": 32,
+  "location": "海口市",
+  "occupation": "护士",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.12,
+  "avatarType": "normal"
+}

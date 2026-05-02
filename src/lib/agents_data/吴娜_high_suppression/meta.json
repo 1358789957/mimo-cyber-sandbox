@@ -1,0 +1,13 @@
+{
+  "id": "agent_1809",
+  "name": "吴娜",
+  "realName": "吴娜",
+  "gender": "female",
+  "age": 37,
+  "location": "大连市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.97,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

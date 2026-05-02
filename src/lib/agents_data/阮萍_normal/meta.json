@@ -1,0 +1,13 @@
+{
+  "id": "agent_173",
+  "name": "阮萍",
+  "realName": "阮萍",
+  "gender": "female",
+  "age": 28,
+  "location": "南京市",
+  "occupation": "HR",
+  "opennessIndex": 0.32,
+  "suppressionIndex": 0.13,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

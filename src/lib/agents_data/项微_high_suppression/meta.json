@@ -1,0 +1,13 @@
+{
+  "id": "agent_455",
+  "name": "项微",
+  "realName": "项微",
+  "gender": "female",
+  "age": 51,
+  "location": "昆明市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

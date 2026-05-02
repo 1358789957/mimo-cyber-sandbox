@@ -1,0 +1,13 @@
+{
+  "id": "agent_185",
+  "name": "费涵",
+  "realName": "费涵",
+  "gender": "female",
+  "age": 19,
+  "location": "青岛市",
+  "occupation": "在校生",
+  "opennessIndex": 0.25,
+  "suppressionIndex": 0.96,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

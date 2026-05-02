@@ -1,0 +1,13 @@
+{
+  "id": "agent_118",
+  "name": "何燕",
+  "realName": "何燕",
+  "gender": "female",
+  "age": 32,
+  "location": "苏州市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

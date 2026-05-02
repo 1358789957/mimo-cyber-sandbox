@@ -1,0 +1,13 @@
+{
+  "id": "agent_1662",
+  "name": "仲秋",
+  "realName": "仲秋",
+  "gender": "female",
+  "age": 45,
+  "location": "合肥市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

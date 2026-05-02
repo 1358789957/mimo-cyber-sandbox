@@ -1,0 +1,13 @@
+{
+  "id": "agent_1784",
+  "name": "苟萍",
+  "realName": "苟萍",
+  "gender": "female",
+  "age": 35,
+  "location": "成都市",
+  "occupation": "美工",
+  "opennessIndex": 0.88,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

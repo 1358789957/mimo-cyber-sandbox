@@ -1,0 +1,13 @@
+{
+  "id": "agent_1632",
+  "name": "师妍",
+  "realName": "师妍",
+  "gender": "female",
+  "age": 50,
+  "location": "无锡市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

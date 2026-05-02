@@ -1,0 +1,13 @@
+{
+  "id": "agent_1269",
+  "name": "陈梅",
+  "realName": "陈梅",
+  "gender": "female",
+  "age": 19,
+  "location": "苏州市",
+  "occupation": "画师",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_39",
+  "name": "虞慧",
+  "realName": "虞慧",
+  "gender": "female",
+  "age": 29,
+  "location": "太原市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_884",
+  "name": "毕语",
+  "realName": "毕语",
+  "gender": "female",
+  "age": 51,
+  "location": "太原市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

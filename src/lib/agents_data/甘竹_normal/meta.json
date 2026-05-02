@@ -1,0 +1,13 @@
+{
+  "id": "agent_1805",
+  "name": "甘竹",
+  "realName": "甘竹",
+  "gender": "female",
+  "age": 21,
+  "location": "东莞市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.01,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

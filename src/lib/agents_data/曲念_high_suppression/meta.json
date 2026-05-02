@@ -1,0 +1,13 @@
+{
+  "id": "agent_1361",
+  "name": "曲念",
+  "realName": "曲念",
+  "gender": "female",
+  "age": 35,
+  "location": "北京市",
+  "occupation": "自媒体",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

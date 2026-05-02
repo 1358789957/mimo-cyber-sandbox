@@ -1,0 +1,13 @@
+{
+  "id": "agent_569",
+  "name": "毕彩霞",
+  "realName": "毕彩霞",
+  "gender": "female",
+  "age": 43,
+  "location": "南通市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.58,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

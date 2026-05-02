@@ -1,0 +1,13 @@
+{
+  "id": "agent_1904",
+  "name": "蒋语",
+  "realName": "蒋语",
+  "gender": "female",
+  "age": 35,
+  "location": "南通市",
+  "occupation": "产品经理",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

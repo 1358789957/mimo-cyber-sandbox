@@ -1,0 +1,13 @@
+{
+  "id": "agent_1739",
+  "name": "席英",
+  "realName": "席英",
+  "gender": "female",
+  "age": 21,
+  "location": "大连市",
+  "occupation": "画师",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

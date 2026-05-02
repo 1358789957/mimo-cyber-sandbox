@@ -1,0 +1,13 @@
+{
+  "id": "agent_114",
+  "name": "黎婷",
+  "realName": "黎婷",
+  "gender": "female",
+  "age": 18,
+  "location": "青岛市",
+  "occupation": "画师",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

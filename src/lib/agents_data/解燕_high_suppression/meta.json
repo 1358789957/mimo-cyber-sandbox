@@ -1,0 +1,13 @@
+{
+  "id": "agent_931",
+  "name": "解燕",
+  "realName": "解燕",
+  "gender": "female",
+  "age": 39,
+  "location": "石家庄市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

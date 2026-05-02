@@ -1,0 +1,13 @@
+{
+  "id": "agent_829",
+  "name": "戚亦",
+  "realName": "戚亦",
+  "gender": "female",
+  "age": 39,
+  "location": "泉州市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

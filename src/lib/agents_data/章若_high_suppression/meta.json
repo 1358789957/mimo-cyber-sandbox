@@ -1,0 +1,13 @@
+{
+  "id": "agent_14",
+  "name": "章若",
+  "realName": "章若",
+  "gender": "female",
+  "age": 39,
+  "location": "长春市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

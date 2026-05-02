@@ -1,0 +1,13 @@
+{
+  "id": "agent_986",
+  "name": "解丽",
+  "realName": "解丽",
+  "gender": "female",
+  "age": 48,
+  "location": "南通市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.31,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1595",
+  "name": "白寻",
+  "realName": "白寻",
+  "gender": "female",
+  "age": 23,
+  "location": "绍兴市",
+  "occupation": "会计",
+  "opennessIndex": 0.33,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

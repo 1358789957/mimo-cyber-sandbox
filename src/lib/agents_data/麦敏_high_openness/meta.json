@@ -1,0 +1,13 @@
+{
+  "id": "agent_1758",
+  "name": "麦敏",
+  "realName": "麦敏",
+  "gender": "female",
+  "age": 47,
+  "location": "温州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.19,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_693",
+  "name": "农莉",
+  "realName": "农莉",
+  "gender": "female",
+  "age": 31,
+  "location": "深圳市",
+  "occupation": "销售",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 0.29,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_108",
+  "name": "翁琪",
+  "realName": "翁琪",
+  "gender": "female",
+  "age": 40,
+  "location": "绍兴市",
+  "occupation": "店长",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

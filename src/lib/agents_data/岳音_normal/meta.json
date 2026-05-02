@@ -1,0 +1,13 @@
+{
+  "id": "agent_1226",
+  "name": "岳音",
+  "realName": "岳音",
+  "gender": "female",
+  "age": 31,
+  "location": "嘉兴市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.57,
+  "suppressionIndex": 0.21,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

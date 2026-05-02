@@ -1,0 +1,13 @@
+{
+  "id": "agent_852",
+  "name": "葛丽",
+  "realName": "葛丽",
+  "gender": "female",
+  "age": 37,
+  "location": "长沙市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.21,
+  "avatarType": "high_openness"
+}

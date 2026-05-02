@@ -1,0 +1,13 @@
+{
+  "id": "agent_1431",
+  "name": "时梦",
+  "realName": "时梦",
+  "gender": "female",
+  "age": 21,
+  "location": "长沙市",
+  "occupation": "待业",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

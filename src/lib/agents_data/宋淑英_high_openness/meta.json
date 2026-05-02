@@ -1,0 +1,13 @@
+{
+  "id": "agent_393",
+  "name": "宋淑英",
+  "realName": "宋淑英",
+  "gender": "female",
+  "age": 52,
+  "location": "昆明市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

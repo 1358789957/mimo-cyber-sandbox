@@ -1,0 +1,13 @@
+{
+  "id": "agent_279",
+  "name": "卜婷",
+  "realName": "卜婷",
+  "gender": "female",
+  "age": 31,
+  "location": "常州市",
+  "occupation": "设计师",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

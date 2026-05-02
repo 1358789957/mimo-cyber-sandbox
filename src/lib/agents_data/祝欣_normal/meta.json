@@ -1,0 +1,13 @@
+{
+  "id": "agent_801",
+  "name": "祝欣",
+  "realName": "祝欣",
+  "gender": "female",
+  "age": 19,
+  "location": "成都市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.09,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

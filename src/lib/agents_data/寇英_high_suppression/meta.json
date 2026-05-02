@@ -1,0 +1,13 @@
+{
+  "id": "agent_335",
+  "name": "寇英",
+  "realName": "寇英",
+  "gender": "female",
+  "age": 55,
+  "location": "海口市",
+  "occupation": "店长",
+  "opennessIndex": 0.86,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_923",
+  "name": "盛娜",
+  "realName": "盛娜",
+  "gender": "female",
+  "age": 23,
+  "location": "天津市",
+  "occupation": "HR",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

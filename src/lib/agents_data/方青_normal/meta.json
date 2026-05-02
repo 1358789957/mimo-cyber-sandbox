@@ -1,0 +1,13 @@
+{
+  "id": "agent_1248",
+  "name": "方青",
+  "realName": "方青",
+  "gender": "female",
+  "age": 28,
+  "location": "温州市",
+  "occupation": "销售",
+  "opennessIndex": 0.17,
+  "suppressionIndex": 0.04,
+  "arousalLevel": 0.32,
+  "avatarType": "normal"
+}

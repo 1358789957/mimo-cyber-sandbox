@@ -1,0 +1,13 @@
+{
+  "id": "agent_199",
+  "name": "谢未",
+  "realName": "谢未",
+  "gender": "female",
+  "age": 39,
+  "location": "海口市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.35,
+  "avatarType": "high_openness"
+}

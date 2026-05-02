@@ -1,0 +1,13 @@
+{
+  "id": "agent_543",
+  "name": "翟翠",
+  "realName": "翟翠",
+  "gender": "female",
+  "age": 55,
+  "location": "青岛市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

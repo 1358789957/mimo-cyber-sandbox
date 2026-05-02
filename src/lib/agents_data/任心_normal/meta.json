@@ -1,0 +1,13 @@
+{
+  "id": "agent_1929",
+  "name": "任心",
+  "realName": "任心",
+  "gender": "female",
+  "age": 21,
+  "location": "惠州市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.2,
+  "suppressionIndex": 0.44,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_433",
+  "name": "单桂兰",
+  "realName": "单桂兰",
+  "gender": "female",
+  "age": 38,
+  "location": "嘉兴市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

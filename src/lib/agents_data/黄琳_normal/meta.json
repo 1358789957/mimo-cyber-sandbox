@@ -1,0 +1,13 @@
+{
+  "id": "agent_1172",
+  "name": "黄琳",
+  "realName": "黄琳",
+  "gender": "female",
+  "age": 23,
+  "location": "徐州市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

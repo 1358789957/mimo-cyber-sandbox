@@ -1,0 +1,13 @@
+{
+  "id": "agent_1225",
+  "name": "蒙艳",
+  "realName": "蒙艳",
+  "gender": "female",
+  "age": 27,
+  "location": "长沙市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.32,
+  "avatarType": "normal"
+}

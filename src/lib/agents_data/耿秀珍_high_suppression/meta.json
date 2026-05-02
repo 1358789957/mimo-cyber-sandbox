@@ -1,0 +1,13 @@
+{
+  "id": "agent_777",
+  "name": "耿秀珍",
+  "realName": "耿秀珍",
+  "gender": "female",
+  "age": 53,
+  "location": "南通市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1028",
+  "name": "聂芬",
+  "realName": "聂芬",
+  "gender": "female",
+  "age": 24,
+  "location": "合肥市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.19,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

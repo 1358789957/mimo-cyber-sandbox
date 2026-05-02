@@ -1,0 +1,13 @@
+{
+  "id": "agent_973",
+  "name": "马梅",
+  "realName": "马梅",
+  "gender": "female",
+  "age": 22,
+  "location": "北京市",
+  "occupation": "画师",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.83,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

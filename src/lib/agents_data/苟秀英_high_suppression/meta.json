@@ -1,0 +1,13 @@
+{
+  "id": "agent_403",
+  "name": "苟秀英",
+  "realName": "苟秀英",
+  "gender": "female",
+  "age": 43,
+  "location": "哈尔滨市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

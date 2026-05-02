@@ -1,0 +1,13 @@
+{
+  "id": "agent_1127",
+  "name": "路玉英",
+  "realName": "路玉英",
+  "gender": "female",
+  "age": 34,
+  "location": "南通市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.55,
+  "suppressionIndex": 0.17,
+  "arousalLevel": 0.21,
+  "avatarType": "normal"
+}

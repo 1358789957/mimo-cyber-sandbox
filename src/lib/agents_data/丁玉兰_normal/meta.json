@@ -1,0 +1,13 @@
+{
+  "id": "agent_1540",
+  "name": "丁玉兰",
+  "realName": "丁玉兰",
+  "gender": "female",
+  "age": 34,
+  "location": "金华市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.42,
+  "suppressionIndex": 0.13,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_212",
+  "name": "解玉珍",
+  "realName": "解玉珍",
+  "gender": "female",
+  "age": 30,
+  "location": "福州市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

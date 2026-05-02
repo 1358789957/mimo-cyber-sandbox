@@ -1,0 +1,13 @@
+{
+  "id": "agent_936",
+  "name": "窦念",
+  "realName": "窦念",
+  "gender": "female",
+  "age": 52,
+  "location": "武汉市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

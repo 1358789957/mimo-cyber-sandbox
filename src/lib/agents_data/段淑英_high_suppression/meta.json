@@ -1,0 +1,13 @@
+{
+  "id": "agent_732",
+  "name": "段淑英",
+  "realName": "段淑英",
+  "gender": "female",
+  "age": 50,
+  "location": "北京市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.27,
+  "avatarType": "high_suppression"
+}

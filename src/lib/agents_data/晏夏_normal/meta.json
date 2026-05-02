@@ -1,0 +1,13 @@
+{
+  "id": "agent_187",
+  "name": "晏夏",
+  "realName": "晏夏",
+  "gender": "female",
+  "age": 24,
+  "location": "大连市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.61,
+  "suppressionIndex": 0.13,
+  "arousalLevel": 0.17,
+  "avatarType": "normal"
+}

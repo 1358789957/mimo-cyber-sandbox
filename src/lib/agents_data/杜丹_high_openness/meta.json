@@ -1,0 +1,13 @@
+{
+  "id": "agent_1761",
+  "name": "杜丹",
+  "realName": "杜丹",
+  "gender": "female",
+  "age": 52,
+  "location": "上海市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

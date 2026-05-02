@@ -1,0 +1,13 @@
+{
+  "id": "agent_248",
+  "name": "廖娜",
+  "realName": "廖娜",
+  "gender": "female",
+  "age": 19,
+  "location": "西安市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

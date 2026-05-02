@@ -1,0 +1,13 @@
+{
+  "id": "agent_1856",
+  "name": "卜未",
+  "realName": "卜未",
+  "gender": "female",
+  "age": 22,
+  "location": "中山市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.73,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

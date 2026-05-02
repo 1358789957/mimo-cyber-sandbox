@@ -1,0 +1,13 @@
+{
+  "id": "agent_507",
+  "name": "陶寻",
+  "realName": "陶寻",
+  "gender": "female",
+  "age": 37,
+  "location": "深圳市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.32,
+  "avatarType": "high_suppression"
+}

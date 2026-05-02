@@ -1,0 +1,13 @@
+{
+  "id": "agent_1062",
+  "name": "师丽",
+  "realName": "师丽",
+  "gender": "female",
+  "age": 32,
+  "location": "珠海市",
+  "occupation": "幼师",
+  "opennessIndex": 0.41,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.25,
+  "avatarType": "high_suppression"
+}

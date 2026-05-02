@@ -1,0 +1,13 @@
+{
+  "id": "agent_247",
+  "name": "许秀兰",
+  "realName": "许秀兰",
+  "gender": "female",
+  "age": 26,
+  "location": "珠海市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.39,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1705",
+  "name": "伍欣",
+  "realName": "伍欣",
+  "gender": "female",
+  "age": 39,
+  "location": "南京市",
+  "occupation": "医生",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.13,
+  "avatarType": "normal"
+}

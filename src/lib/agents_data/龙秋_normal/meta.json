@@ -1,0 +1,13 @@
+{
+  "id": "agent_1517",
+  "name": "龙秋",
+  "realName": "龙秋",
+  "gender": "female",
+  "age": 32,
+  "location": "嘉兴市",
+  "occupation": "HR",
+  "opennessIndex": 0.46,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

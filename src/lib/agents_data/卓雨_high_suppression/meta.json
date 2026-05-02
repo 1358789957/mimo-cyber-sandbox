@@ -1,0 +1,13 @@
+{
+  "id": "agent_831",
+  "name": "卓雨",
+  "realName": "卓雨",
+  "gender": "female",
+  "age": 40,
+  "location": "武汉市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

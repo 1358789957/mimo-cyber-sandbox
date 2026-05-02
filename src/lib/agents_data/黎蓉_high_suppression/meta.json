@@ -1,0 +1,13 @@
+{
+  "id": "agent_1583",
+  "name": "黎蓉",
+  "realName": "黎蓉",
+  "gender": "female",
+  "age": 48,
+  "location": "徐州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

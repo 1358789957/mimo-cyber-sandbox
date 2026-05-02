@@ -1,0 +1,13 @@
+{
+  "id": "agent_1267",
+  "name": "梁萍",
+  "realName": "梁萍",
+  "gender": "female",
+  "age": 42,
+  "location": "重庆市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.81,
+  "suppressionIndex": 0.58,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

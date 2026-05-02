@@ -1,0 +1,13 @@
+{
+  "id": "agent_161",
+  "name": "孔念",
+  "realName": "孔念",
+  "gender": "female",
+  "age": 32,
+  "location": "长春市",
+  "occupation": "美工",
+  "opennessIndex": 0.02,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

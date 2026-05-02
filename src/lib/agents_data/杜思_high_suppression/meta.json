@@ -1,0 +1,13 @@
+{
+  "id": "agent_1600",
+  "name": "杜思",
+  "realName": "杜思",
+  "gender": "female",
+  "age": 20,
+  "location": "天津市",
+  "occupation": "学生",
+  "opennessIndex": 0.09,
+  "suppressionIndex": 0.94,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

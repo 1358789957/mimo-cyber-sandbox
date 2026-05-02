@@ -1,0 +1,13 @@
+{
+  "id": "agent_216",
+  "name": "邢夏",
+  "realName": "邢夏",
+  "gender": "female",
+  "age": 28,
+  "location": "中山市",
+  "occupation": "销售",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.12,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

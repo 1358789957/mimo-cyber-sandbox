@@ -1,0 +1,13 @@
+{
+  "id": "agent_55",
+  "name": "杜锦",
+  "realName": "杜锦",
+  "gender": "female",
+  "age": 31,
+  "location": "海口市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.29,
+  "avatarType": "normal"
+}

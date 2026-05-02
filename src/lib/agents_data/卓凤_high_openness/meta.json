@@ -1,0 +1,13 @@
+{
+  "id": "agent_1993",
+  "name": "卓凤",
+  "realName": "卓凤",
+  "gender": "female",
+  "age": 22,
+  "location": "沈阳市",
+  "occupation": "画师",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

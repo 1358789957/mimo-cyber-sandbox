@@ -1,0 +1,13 @@
+{
+  "id": "agent_85",
+  "name": "林晶",
+  "realName": "林晶",
+  "gender": "female",
+  "age": 50,
+  "location": "无锡市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.37,
+  "avatarType": "normal"
+}

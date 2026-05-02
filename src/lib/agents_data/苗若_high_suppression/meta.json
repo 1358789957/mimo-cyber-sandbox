@@ -1,0 +1,13 @@
+{
+  "id": "agent_526",
+  "name": "苗若",
+  "realName": "苗若",
+  "gender": "female",
+  "age": 42,
+  "location": "南京市",
+  "occupation": "投资人",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1698",
+  "name": "贺秀兰",
+  "realName": "贺秀兰",
+  "gender": "female",
+  "age": 45,
+  "location": "西安市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.26,
+  "avatarType": "high_suppression"
+}

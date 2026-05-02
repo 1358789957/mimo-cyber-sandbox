@@ -1,0 +1,13 @@
+{
+  "id": "agent_475",
+  "name": "阮玥",
+  "realName": "阮玥",
+  "gender": "female",
+  "age": 49,
+  "location": "长春市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.24,
+  "avatarType": "high_suppression"
+}

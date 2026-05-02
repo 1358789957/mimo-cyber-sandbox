@@ -1,0 +1,13 @@
+{
+  "id": "agent_6",
+  "name": "丁雨",
+  "realName": "丁雨",
+  "gender": "female",
+  "age": 55,
+  "location": "中山市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.03,
+  "avatarType": "high_openness"
+}

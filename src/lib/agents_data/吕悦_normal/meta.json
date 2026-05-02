@@ -1,0 +1,13 @@
+{
+  "id": "agent_1681",
+  "name": "吕悦",
+  "realName": "吕悦",
+  "gender": "female",
+  "age": 28,
+  "location": "海口市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.12,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

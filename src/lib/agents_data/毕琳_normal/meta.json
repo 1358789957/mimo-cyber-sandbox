@@ -1,0 +1,13 @@
+{
+  "id": "agent_1345",
+  "name": "毕琳",
+  "realName": "毕琳",
+  "gender": "female",
+  "age": 42,
+  "location": "南通市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_975",
+  "name": "赖音",
+  "realName": "赖音",
+  "gender": "female",
+  "age": 33,
+  "location": "深圳市",
+  "occupation": "会计",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.29,
+  "avatarType": "normal"
+}

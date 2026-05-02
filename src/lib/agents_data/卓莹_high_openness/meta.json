@@ -1,0 +1,13 @@
+{
+  "id": "agent_1231",
+  "name": "卓莹",
+  "realName": "卓莹",
+  "gender": "female",
+  "age": 39,
+  "location": "常州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.18,
+  "avatarType": "high_openness"
+}

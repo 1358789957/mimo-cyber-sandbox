@@ -1,0 +1,13 @@
+{
+  "id": "agent_1252",
+  "name": "郝娟",
+  "realName": "郝娟",
+  "gender": "female",
+  "age": 55,
+  "location": "金华市",
+  "occupation": "医生",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

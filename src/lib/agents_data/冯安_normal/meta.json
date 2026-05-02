@@ -1,0 +1,13 @@
+{
+  "id": "agent_280",
+  "name": "冯安",
+  "realName": "冯安",
+  "gender": "female",
+  "age": 46,
+  "location": "温州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.66,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

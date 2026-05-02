@@ -1,0 +1,13 @@
+{
+  "id": "agent_1415",
+  "name": "梁秀兰",
+  "realName": "梁秀兰",
+  "gender": "female",
+  "age": 44,
+  "location": "绍兴市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.03,
+  "avatarType": "high_openness"
+}

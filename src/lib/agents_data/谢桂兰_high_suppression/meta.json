@@ -1,0 +1,13 @@
+{
+  "id": "agent_467",
+  "name": "谢桂兰",
+  "realName": "谢桂兰",
+  "gender": "female",
+  "age": 36,
+  "location": "武汉市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1113",
+  "name": "郝竹",
+  "realName": "郝竹",
+  "gender": "female",
+  "age": 46,
+  "location": "徐州市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.53,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.22,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1380",
+  "name": "田若",
+  "realName": "田若",
+  "gender": "female",
+  "age": 18,
+  "location": "重庆市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.11,
+  "suppressionIndex": 0.14,
+  "arousalLevel": 0.2,
+  "avatarType": "normal"
+}

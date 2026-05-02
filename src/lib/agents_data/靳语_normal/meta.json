@@ -1,0 +1,13 @@
+{
+  "id": "agent_206",
+  "name": "靳语",
+  "realName": "靳语",
+  "gender": "female",
+  "age": 29,
+  "location": "徐州市",
+  "occupation": "HR",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.18,
+  "arousalLevel": 0.19,
+  "avatarType": "normal"
+}

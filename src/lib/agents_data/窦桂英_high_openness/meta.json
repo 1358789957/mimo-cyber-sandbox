@@ -1,0 +1,13 @@
+{
+  "id": "agent_1732",
+  "name": "窦桂英",
+  "realName": "窦桂英",
+  "gender": "female",
+  "age": 55,
+  "location": "厦门市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.13,
+  "avatarType": "high_openness"
+}

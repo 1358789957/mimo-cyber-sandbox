@@ -1,0 +1,13 @@
+{
+  "id": "agent_469",
+  "name": "卜蓉",
+  "realName": "卜蓉",
+  "gender": "female",
+  "age": 50,
+  "location": "济南市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.11,
+  "avatarType": "high_openness"
+}

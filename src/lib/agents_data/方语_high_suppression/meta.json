@@ -1,0 +1,13 @@
+{
+  "id": "agent_928",
+  "name": "方语",
+  "realName": "方语",
+  "gender": "female",
+  "age": 27,
+  "location": "深圳市",
+  "occupation": "幼师",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.84,
+  "arousalLevel": 0.02,
+  "avatarType": "high_suppression"
+}

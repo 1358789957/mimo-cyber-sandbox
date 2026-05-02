@@ -1,0 +1,13 @@
+{
+  "id": "agent_249",
+  "name": "金盼",
+  "realName": "金盼",
+  "gender": "female",
+  "age": 38,
+  "location": "北京市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

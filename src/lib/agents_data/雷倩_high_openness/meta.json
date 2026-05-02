@@ -1,0 +1,13 @@
+{
+  "id": "agent_782",
+  "name": "雷倩",
+  "realName": "雷倩",
+  "gender": "female",
+  "age": 27,
+  "location": "石家庄市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.69,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

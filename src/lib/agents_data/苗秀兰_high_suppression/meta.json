@@ -1,0 +1,13 @@
+{
+  "id": "agent_1565",
+  "name": "苗秀兰",
+  "realName": "苗秀兰",
+  "gender": "female",
+  "age": 49,
+  "location": "东莞市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.9,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

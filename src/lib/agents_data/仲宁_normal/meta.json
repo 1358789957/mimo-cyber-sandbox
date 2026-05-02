@@ -1,0 +1,13 @@
+{
+  "id": "agent_731",
+  "name": "仲宁",
+  "realName": "仲宁",
+  "gender": "female",
+  "age": 32,
+  "location": "哈尔滨市",
+  "occupation": "会计",
+  "opennessIndex": 0.12,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.03,
+  "avatarType": "normal"
+}

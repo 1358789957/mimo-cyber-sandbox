@@ -1,0 +1,13 @@
+{
+  "id": "agent_1311",
+  "name": "简夏",
+  "realName": "简夏",
+  "gender": "female",
+  "age": 22,
+  "location": "上海市",
+  "occupation": "在校生",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.11,
+  "arousalLevel": 0.08,
+  "avatarType": "normal"
+}

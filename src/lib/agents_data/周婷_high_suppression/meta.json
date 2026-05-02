@@ -1,0 +1,13 @@
+{
+  "id": "agent_711",
+  "name": "周婷",
+  "realName": "周婷",
+  "gender": "female",
+  "age": 22,
+  "location": "烟台市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.77,
+  "suppressionIndex": 0.85,
+  "arousalLevel": 0.04,
+  "avatarType": "high_suppression"
+}

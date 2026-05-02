@@ -1,0 +1,13 @@
+{
+  "id": "agent_205",
+  "name": "申慧",
+  "realName": "申慧",
+  "gender": "female",
+  "age": 25,
+  "location": "石家庄市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.02,
+  "suppressionIndex": 0.62,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

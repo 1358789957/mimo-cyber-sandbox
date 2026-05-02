@@ -1,0 +1,13 @@
+{
+  "id": "agent_1539",
+  "name": "柳芷",
+  "realName": "柳芷",
+  "gender": "female",
+  "age": 47,
+  "location": "沈阳市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.57,
+  "arousalLevel": 0.28,
+  "avatarType": "high_openness"
+}

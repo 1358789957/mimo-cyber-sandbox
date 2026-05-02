@@ -1,0 +1,13 @@
+{
+  "id": "agent_1283",
+  "name": "舒云",
+  "realName": "舒云",
+  "gender": "female",
+  "age": 53,
+  "location": "成都市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.79,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

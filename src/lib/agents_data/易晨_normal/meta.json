@@ -1,0 +1,13 @@
+{
+  "id": "agent_1379",
+  "name": "易晨",
+  "realName": "易晨",
+  "gender": "female",
+  "age": 25,
+  "location": "郑州市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.28,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.22,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_172",
+  "name": "文白",
+  "realName": "文白",
+  "gender": "female",
+  "age": 49,
+  "location": "大连市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

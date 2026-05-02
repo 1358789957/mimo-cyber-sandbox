@@ -1,0 +1,13 @@
+{
+  "id": "agent_683",
+  "name": "毕翠",
+  "realName": "毕翠",
+  "gender": "female",
+  "age": 21,
+  "location": "厦门市",
+  "occupation": "待业",
+  "opennessIndex": 0.26,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.07,
+  "avatarType": "normal"
+}

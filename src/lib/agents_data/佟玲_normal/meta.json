@@ -1,0 +1,13 @@
+{
+  "id": "agent_1567",
+  "name": "佟玲",
+  "realName": "佟玲",
+  "gender": "female",
+  "age": 23,
+  "location": "宁波市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.21,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

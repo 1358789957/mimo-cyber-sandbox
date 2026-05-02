@@ -1,0 +1,13 @@
+{
+  "id": "agent_792",
+  "name": "孔娜",
+  "realName": "孔娜",
+  "gender": "female",
+  "age": 42,
+  "location": "嘉兴市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.18,
+  "avatarType": "high_openness"
+}

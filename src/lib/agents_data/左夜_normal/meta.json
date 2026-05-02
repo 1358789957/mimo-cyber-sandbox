@@ -1,0 +1,13 @@
+{
+  "id": "agent_1102",
+  "name": "左夜",
+  "realName": "左夜",
+  "gender": "female",
+  "age": 21,
+  "location": "太原市",
+  "occupation": "学生",
+  "opennessIndex": 0.07,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.33,
+  "avatarType": "normal"
+}

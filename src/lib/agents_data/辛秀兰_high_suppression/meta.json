@@ -1,0 +1,13 @@
+{
+  "id": "agent_1165",
+  "name": "辛秀兰",
+  "realName": "辛秀兰",
+  "gender": "female",
+  "age": 43,
+  "location": "石家庄市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

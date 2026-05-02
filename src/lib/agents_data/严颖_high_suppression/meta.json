@@ -1,0 +1,13 @@
+{
+  "id": "agent_1986",
+  "name": "严颖",
+  "realName": "严颖",
+  "gender": "female",
+  "age": 47,
+  "location": "济南市",
+  "occupation": "店长",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_451",
+  "name": "覃玥",
+  "realName": "覃玥",
+  "gender": "female",
+  "age": 31,
+  "location": "金华市",
+  "occupation": "护士",
+  "opennessIndex": 0.13,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.02,
+  "avatarType": "normal"
+}

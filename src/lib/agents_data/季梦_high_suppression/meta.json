@@ -1,0 +1,13 @@
+{
+  "id": "agent_1707",
+  "name": "季梦",
+  "realName": "季梦",
+  "gender": "female",
+  "age": 51,
+  "location": "东莞市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

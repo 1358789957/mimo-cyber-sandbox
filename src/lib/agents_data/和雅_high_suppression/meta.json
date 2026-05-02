@@ -1,0 +1,13 @@
+{
+  "id": "agent_408",
+  "name": "和雅",
+  "realName": "和雅",
+  "gender": "female",
+  "age": 47,
+  "location": "绍兴市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

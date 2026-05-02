@@ -1,0 +1,13 @@
+{
+  "id": "agent_1188",
+  "name": "蒙芳",
+  "realName": "蒙芳",
+  "gender": "female",
+  "age": 37,
+  "location": "天津市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.07,
+  "avatarType": "high_openness"
+}

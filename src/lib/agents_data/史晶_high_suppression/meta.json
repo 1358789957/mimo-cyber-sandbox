@@ -1,0 +1,13 @@
+{
+  "id": "agent_1439",
+  "name": "史晶",
+  "realName": "史晶",
+  "gender": "female",
+  "age": 45,
+  "location": "东莞市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

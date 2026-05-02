@@ -1,0 +1,13 @@
+{
+  "id": "agent_132",
+  "name": "宗桂兰",
+  "realName": "宗桂兰",
+  "gender": "female",
+  "age": 31,
+  "location": "济南市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

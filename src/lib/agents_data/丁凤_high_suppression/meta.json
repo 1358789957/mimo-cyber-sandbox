@@ -1,0 +1,13 @@
+{
+  "id": "agent_1075",
+  "name": "丁凤",
+  "realName": "丁凤",
+  "gender": "female",
+  "age": 44,
+  "location": "哈尔滨市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.88,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

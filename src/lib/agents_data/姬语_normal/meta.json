@@ -1,0 +1,13 @@
+{
+  "id": "agent_466",
+  "name": "姬语",
+  "realName": "姬语",
+  "gender": "female",
+  "age": 35,
+  "location": "石家庄市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.63,
+  "arousalLevel": 0.02,
+  "avatarType": "normal"
+}

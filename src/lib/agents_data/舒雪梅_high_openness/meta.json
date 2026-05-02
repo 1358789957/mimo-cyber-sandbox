@@ -1,0 +1,13 @@
+{
+  "id": "agent_509",
+  "name": "舒雪梅",
+  "realName": "舒雪梅",
+  "gender": "female",
+  "age": 35,
+  "location": "太原市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.83,
+  "suppressionIndex": 0.67,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

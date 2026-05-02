@@ -1,0 +1,13 @@
+{
+  "id": "agent_1667",
+  "name": "谭如",
+  "realName": "谭如",
+  "gender": "female",
+  "age": 47,
+  "location": "南通市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_486",
+  "name": "郎欢",
+  "realName": "郎欢",
+  "gender": "female",
+  "age": 18,
+  "location": "上海市",
+  "occupation": "待业",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

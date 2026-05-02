@@ -1,0 +1,13 @@
+{
+  "id": "agent_1914",
+  "name": "涂玉梅",
+  "realName": "涂玉梅",
+  "gender": "female",
+  "age": 47,
+  "location": "中山市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.1,
+  "avatarType": "high_openness"
+}

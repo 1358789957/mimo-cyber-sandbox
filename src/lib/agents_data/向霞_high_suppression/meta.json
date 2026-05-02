@@ -1,0 +1,13 @@
+{
+  "id": "agent_1027",
+  "name": "向霞",
+  "realName": "向霞",
+  "gender": "female",
+  "age": 39,
+  "location": "武汉市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.92,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

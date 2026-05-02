@@ -1,0 +1,13 @@
+{
+  "id": "agent_1634",
+  "name": "姚秀珍",
+  "realName": "姚秀珍",
+  "gender": "female",
+  "age": 41,
+  "location": "南宁市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

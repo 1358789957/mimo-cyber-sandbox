@@ -1,0 +1,13 @@
+{
+  "id": "agent_635",
+  "name": "何萍",
+  "realName": "何萍",
+  "gender": "female",
+  "age": 22,
+  "location": "长沙市",
+  "occupation": "学生",
+  "opennessIndex": 0.14,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_190",
+  "name": "柳妍",
+  "realName": "柳妍",
+  "gender": "female",
+  "age": 55,
+  "location": "贵阳市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.17,
+  "avatarType": "high_openness"
+}

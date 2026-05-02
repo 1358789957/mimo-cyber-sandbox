@@ -1,0 +1,13 @@
+{
+  "id": "agent_1783",
+  "name": "韦如",
+  "realName": "韦如",
+  "gender": "female",
+  "age": 55,
+  "location": "徐州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.19,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1098",
+  "name": "申凤英",
+  "realName": "申凤英",
+  "gender": "female",
+  "age": 53,
+  "location": "南京市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

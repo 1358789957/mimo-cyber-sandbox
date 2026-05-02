@@ -1,0 +1,13 @@
+{
+  "id": "agent_400",
+  "name": "房未",
+  "realName": "房未",
+  "gender": "female",
+  "age": 48,
+  "location": "南通市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.27,
+  "avatarType": "high_openness"
+}

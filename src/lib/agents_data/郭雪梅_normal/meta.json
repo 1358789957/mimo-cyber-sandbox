@@ -1,0 +1,13 @@
+{
+  "id": "agent_1039",
+  "name": "郭雪梅",
+  "realName": "郭雪梅",
+  "gender": "female",
+  "age": 24,
+  "location": "济南市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.69,
+  "suppressionIndex": 0.17,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

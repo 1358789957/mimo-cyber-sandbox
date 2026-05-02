@@ -1,0 +1,13 @@
+{
+  "id": "agent_1031",
+  "name": "姚亦",
+  "realName": "姚亦",
+  "gender": "female",
+  "age": 28,
+  "location": "泉州市",
+  "occupation": "设计师",
+  "opennessIndex": 0.34,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.16,
+  "avatarType": "normal"
+}

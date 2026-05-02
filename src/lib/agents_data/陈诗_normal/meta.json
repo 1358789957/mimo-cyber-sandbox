@@ -1,0 +1,13 @@
+{
+  "id": "agent_741",
+  "name": "陈诗",
+  "realName": "陈诗",
+  "gender": "female",
+  "age": 23,
+  "location": "西安市",
+  "occupation": "美工",
+  "opennessIndex": 0.47,
+  "suppressionIndex": 0.16,
+  "arousalLevel": 0.37,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_241",
+  "name": "米春梅",
+  "realName": "米春梅",
+  "gender": "female",
+  "age": 28,
+  "location": "武汉市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.84,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.31,
+  "avatarType": "high_openness"
+}

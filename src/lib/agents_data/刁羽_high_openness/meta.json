@@ -1,0 +1,13 @@
+{
+  "id": "agent_574",
+  "name": "刁羽",
+  "realName": "刁羽",
+  "gender": "female",
+  "age": 45,
+  "location": "南京市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.55,
+  "arousalLevel": 0.3,
+  "avatarType": "high_openness"
+}

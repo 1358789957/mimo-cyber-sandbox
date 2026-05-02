@@ -1,0 +1,13 @@
+{
+  "id": "agent_385",
+  "name": "闵青",
+  "realName": "闵青",
+  "gender": "female",
+  "age": 28,
+  "location": "乌鲁木齐市",
+  "occupation": "产品经理",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.14,
+  "arousalLevel": 0.01,
+  "avatarType": "welfare"
+}

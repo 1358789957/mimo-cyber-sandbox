@@ -1,0 +1,13 @@
+{
+  "id": "agent_1684",
+  "name": "韩雪",
+  "realName": "韩雪",
+  "gender": "female",
+  "age": 42,
+  "location": "金华市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

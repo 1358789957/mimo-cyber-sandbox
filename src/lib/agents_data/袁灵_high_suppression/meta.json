@@ -1,0 +1,13 @@
+{
+  "id": "agent_1363",
+  "name": "袁灵",
+  "realName": "袁灵",
+  "gender": "female",
+  "age": 52,
+  "location": "沈阳市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

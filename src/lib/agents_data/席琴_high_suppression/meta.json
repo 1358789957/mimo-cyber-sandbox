@@ -1,0 +1,13 @@
+{
+  "id": "agent_1582",
+  "name": "席琴",
+  "realName": "席琴",
+  "gender": "female",
+  "age": 32,
+  "location": "沈阳市",
+  "occupation": "美工",
+  "opennessIndex": 0.01,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1499",
+  "name": "尤娟",
+  "realName": "尤娟",
+  "gender": "female",
+  "age": 25,
+  "location": "上海市",
+  "occupation": "护士",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.24,
+  "arousalLevel": 0.19,
+  "avatarType": "normal"
+}

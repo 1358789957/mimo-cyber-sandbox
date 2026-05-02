@@ -1,0 +1,13 @@
+{
+  "id": "agent_1292",
+  "name": "俞秋",
+  "realName": "俞秋",
+  "gender": "female",
+  "age": 44,
+  "location": "武汉市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

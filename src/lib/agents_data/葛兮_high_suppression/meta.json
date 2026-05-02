@@ -1,0 +1,13 @@
+{
+  "id": "agent_1677",
+  "name": "葛兮",
+  "realName": "葛兮",
+  "gender": "female",
+  "age": 27,
+  "location": "长春市",
+  "occupation": "HR",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.05,
+  "avatarType": "high_suppression"
+}

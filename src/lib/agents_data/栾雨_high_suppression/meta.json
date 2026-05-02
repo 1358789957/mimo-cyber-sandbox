@@ -1,0 +1,13 @@
+{
+  "id": "agent_1167",
+  "name": "栾雨",
+  "realName": "栾雨",
+  "gender": "female",
+  "age": 46,
+  "location": "长春市",
+  "occupation": "投资人",
+  "opennessIndex": 0.99,
+  "suppressionIndex": 0.82,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

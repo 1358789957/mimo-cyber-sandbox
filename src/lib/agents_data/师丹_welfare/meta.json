@@ -1,0 +1,13 @@
+{
+  "id": "agent_1326",
+  "name": "师丹",
+  "realName": "师丹",
+  "gender": "female",
+  "age": 30,
+  "location": "金华市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.98,
+  "suppressionIndex": 0.13,
+  "arousalLevel": 0.37,
+  "avatarType": "welfare"
+}

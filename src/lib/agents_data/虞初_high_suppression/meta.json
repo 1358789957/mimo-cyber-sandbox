@@ -1,0 +1,13 @@
+{
+  "id": "agent_192",
+  "name": "虞初",
+  "realName": "虞初",
+  "gender": "female",
+  "age": 20,
+  "location": "佛山市",
+  "occupation": "画师",
+  "opennessIndex": 0.38,
+  "suppressionIndex": 0.86,
+  "arousalLevel": 0.39,
+  "avatarType": "high_suppression"
+}

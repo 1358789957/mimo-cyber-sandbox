@@ -1,0 +1,13 @@
+{
+  "id": "agent_513",
+  "name": "汤菲",
+  "realName": "汤菲",
+  "gender": "female",
+  "age": 25,
+  "location": "上海市",
+  "occupation": "美工",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.36,
+  "arousalLevel": 0.09,
+  "avatarType": "normal"
+}

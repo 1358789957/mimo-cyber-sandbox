@@ -1,0 +1,13 @@
+{
+  "id": "agent_614",
+  "name": "尹灵",
+  "realName": "尹灵",
+  "gender": "female",
+  "age": 44,
+  "location": "苏州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

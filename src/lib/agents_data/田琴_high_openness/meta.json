@@ -1,0 +1,13 @@
+{
+  "id": "agent_657",
+  "name": "田琴",
+  "realName": "田琴",
+  "gender": "female",
+  "age": 47,
+  "location": "太原市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.47,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

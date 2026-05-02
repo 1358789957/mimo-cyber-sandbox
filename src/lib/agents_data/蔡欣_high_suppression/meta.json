@@ -1,0 +1,13 @@
+{
+  "id": "agent_1378",
+  "name": "蔡欣",
+  "realName": "蔡欣",
+  "gender": "female",
+  "age": 19,
+  "location": "无锡市",
+  "occupation": "实习生",
+  "opennessIndex": 0.72,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

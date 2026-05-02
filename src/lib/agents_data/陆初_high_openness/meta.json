@@ -1,0 +1,13 @@
+{
+  "id": "agent_627",
+  "name": "陆初",
+  "realName": "陆初",
+  "gender": "female",
+  "age": 41,
+  "location": "嘉兴市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.35,
+  "arousalLevel": 0.17,
+  "avatarType": "high_openness"
+}

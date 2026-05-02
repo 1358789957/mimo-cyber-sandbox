@@ -1,0 +1,13 @@
+{
+  "id": "agent_864",
+  "name": "夏玉梅",
+  "realName": "夏玉梅",
+  "gender": "female",
+  "age": 34,
+  "location": "杭州市",
+  "occupation": "策划",
+  "opennessIndex": 0.18,
+  "suppressionIndex": 0.28,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

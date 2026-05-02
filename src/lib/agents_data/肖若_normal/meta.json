@@ -1,0 +1,13 @@
+{
+  "id": "agent_832",
+  "name": "肖若",
+  "realName": "肖若",
+  "gender": "female",
+  "age": 22,
+  "location": "无锡市",
+  "occupation": "实习生",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.02,
+  "arousalLevel": 0.31,
+  "avatarType": "normal"
+}

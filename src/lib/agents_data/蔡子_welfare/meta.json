@@ -1,0 +1,13 @@
+{
+  "id": "agent_913",
+  "name": "蔡子",
+  "realName": "蔡子",
+  "gender": "female",
+  "age": 29,
+  "location": "武汉市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.21,
+  "arousalLevel": 0.32,
+  "avatarType": "welfare"
+}

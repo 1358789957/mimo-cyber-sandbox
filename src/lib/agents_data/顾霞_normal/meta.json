@@ -1,0 +1,13 @@
+{
+  "id": "agent_143",
+  "name": "顾霞",
+  "realName": "顾霞",
+  "gender": "female",
+  "age": 20,
+  "location": "贵阳市",
+  "occupation": "待业",
+  "opennessIndex": 0.46,
+  "suppressionIndex": 0.07,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

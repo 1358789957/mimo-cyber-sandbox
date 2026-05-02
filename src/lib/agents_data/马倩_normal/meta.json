@@ -1,0 +1,13 @@
+{
+  "id": "agent_508",
+  "name": "马倩",
+  "realName": "马倩",
+  "gender": "female",
+  "age": 32,
+  "location": "贵阳市",
+  "occupation": "护士",
+  "opennessIndex": 0.15,
+  "suppressionIndex": 0.28,
+  "arousalLevel": 0.28,
+  "avatarType": "normal"
+}

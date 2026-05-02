@@ -1,0 +1,13 @@
+{
+  "id": "agent_705",
+  "name": "任馨",
+  "realName": "任馨",
+  "gender": "female",
+  "age": 18,
+  "location": "大连市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.05,
+  "suppressionIndex": 0.48,
+  "arousalLevel": 0.35,
+  "avatarType": "normal"
+}

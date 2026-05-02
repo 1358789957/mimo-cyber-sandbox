@@ -1,0 +1,13 @@
+{
+  "id": "agent_1210",
+  "name": "边菲",
+  "realName": "边菲",
+  "gender": "female",
+  "age": 43,
+  "location": "常州市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.35,
+  "avatarType": "high_suppression"
+}

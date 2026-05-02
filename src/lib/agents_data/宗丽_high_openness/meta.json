@@ -1,0 +1,13 @@
+{
+  "id": "agent_1498",
+  "name": "宗丽",
+  "realName": "宗丽",
+  "gender": "female",
+  "age": 51,
+  "location": "福州市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.52,
+  "arousalLevel": 0.11,
+  "avatarType": "high_openness"
+}

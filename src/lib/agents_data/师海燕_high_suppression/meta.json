@@ -1,0 +1,13 @@
+{
+  "id": "agent_1419",
+  "name": "师海燕",
+  "realName": "师海燕",
+  "gender": "female",
+  "age": 23,
+  "location": "厦门市",
+  "occupation": "文案",
+  "opennessIndex": 0.29,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_67",
+  "name": "卫淑英",
+  "realName": "卫淑英",
+  "gender": "female",
+  "age": 53,
+  "location": "青岛市",
+  "occupation": "投资人",
+  "opennessIndex": 0.95,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

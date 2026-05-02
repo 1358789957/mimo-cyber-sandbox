@@ -1,0 +1,13 @@
+{
+  "id": "agent_1235",
+  "name": "舒央",
+  "realName": "舒央",
+  "gender": "female",
+  "age": 52,
+  "location": "温州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.61,
+  "arousalLevel": 0.05,
+  "avatarType": "high_openness"
+}

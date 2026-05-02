@@ -1,0 +1,13 @@
+{
+  "id": "agent_1114",
+  "name": "马琪",
+  "realName": "马琪",
+  "gender": "female",
+  "age": 54,
+  "location": "成都市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

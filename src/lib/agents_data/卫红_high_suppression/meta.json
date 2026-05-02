@@ -1,0 +1,13 @@
+{
+  "id": "agent_223",
+  "name": "卫红",
+  "realName": "卫红",
+  "gender": "female",
+  "age": 52,
+  "location": "佛山市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

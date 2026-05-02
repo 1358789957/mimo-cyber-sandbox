@@ -1,0 +1,13 @@
+{
+  "id": "agent_634",
+  "name": "明芬",
+  "realName": "明芬",
+  "gender": "female",
+  "age": 26,
+  "location": "成都市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.24,
+  "arousalLevel": 0.02,
+  "avatarType": "welfare"
+}

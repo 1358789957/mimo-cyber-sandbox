@@ -1,0 +1,13 @@
+{
+  "id": "agent_1972",
+  "name": "虞凤",
+  "realName": "虞凤",
+  "gender": "female",
+  "age": 21,
+  "location": "金华市",
+  "occupation": "待业",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.34,
+  "avatarType": "high_openness"
+}

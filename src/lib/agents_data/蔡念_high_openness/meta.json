@@ -1,0 +1,13 @@
+{
+  "id": "agent_854",
+  "name": "蔡念",
+  "realName": "蔡念",
+  "gender": "female",
+  "age": 22,
+  "location": "贵阳市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 0,
+  "arousalLevel": 0.38,
+  "avatarType": "high_openness"
+}

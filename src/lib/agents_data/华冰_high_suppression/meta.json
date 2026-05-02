@@ -1,0 +1,13 @@
+{
+  "id": "agent_1406",
+  "name": "华冰",
+  "realName": "华冰",
+  "gender": "female",
+  "age": 49,
+  "location": "嘉兴市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.18,
+  "avatarType": "high_suppression"
+}

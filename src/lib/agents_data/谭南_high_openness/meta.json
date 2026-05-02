@@ -1,0 +1,13 @@
+{
+  "id": "agent_338",
+  "name": "谭南",
+  "realName": "谭南",
+  "gender": "female",
+  "age": 55,
+  "location": "台州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

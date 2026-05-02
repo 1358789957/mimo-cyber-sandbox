@@ -1,0 +1,13 @@
+{
+  "id": "agent_399",
+  "name": "佟芳",
+  "realName": "佟芳",
+  "gender": "female",
+  "age": 24,
+  "location": "宁波市",
+  "occupation": "HR",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.27,
+  "avatarType": "normal"
+}

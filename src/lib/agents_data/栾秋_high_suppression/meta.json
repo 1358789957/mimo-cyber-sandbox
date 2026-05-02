@@ -1,0 +1,13 @@
+{
+  "id": "agent_1967",
+  "name": "栾秋",
+  "realName": "栾秋",
+  "gender": "female",
+  "age": 48,
+  "location": "深圳市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.08,
+  "avatarType": "high_suppression"
+}

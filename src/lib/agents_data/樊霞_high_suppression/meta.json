@@ -1,0 +1,13 @@
+{
+  "id": "agent_1983",
+  "name": "樊霞",
+  "realName": "樊霞",
+  "gender": "female",
+  "age": 47,
+  "location": "天津市",
+  "occupation": "店长",
+  "opennessIndex": 0.82,
+  "suppressionIndex": 0.75,
+  "arousalLevel": 0,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1425",
+  "name": "陶语",
+  "realName": "陶语",
+  "gender": "female",
+  "age": 21,
+  "location": "中山市",
+  "occupation": "在校生",
+  "opennessIndex": 0.04,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.19,
+  "avatarType": "normal"
+}

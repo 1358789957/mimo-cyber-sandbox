@@ -1,0 +1,13 @@
+{
+  "id": "agent_608",
+  "name": "程云",
+  "realName": "程云",
+  "gender": "female",
+  "age": 49,
+  "location": "重庆市",
+  "occupation": "医生",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

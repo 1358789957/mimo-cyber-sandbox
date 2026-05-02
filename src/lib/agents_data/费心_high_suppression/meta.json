@@ -1,0 +1,13 @@
+{
+  "id": "agent_910",
+  "name": "费心",
+  "realName": "费心",
+  "gender": "female",
+  "age": 46,
+  "location": "东莞市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.96,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.33,
+  "avatarType": "high_suppression"
+}

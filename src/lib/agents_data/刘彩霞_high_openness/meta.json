@@ -1,0 +1,13 @@
+{
+  "id": "agent_1659",
+  "name": "刘彩霞",
+  "realName": "刘彩霞",
+  "gender": "female",
+  "age": 44,
+  "location": "杭州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.24,
+  "avatarType": "high_openness"
+}

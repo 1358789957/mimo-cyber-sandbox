@@ -1,0 +1,13 @@
+{
+  "id": "agent_457",
+  "name": "姬妍",
+  "realName": "姬妍",
+  "gender": "female",
+  "age": 47,
+  "location": "青岛市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.72,
+  "arousalLevel": 0.07,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1695",
+  "name": "耿白",
+  "realName": "耿白",
+  "gender": "female",
+  "age": 36,
+  "location": "南昌市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

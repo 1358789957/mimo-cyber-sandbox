@@ -1,0 +1,13 @@
+{
+  "id": "agent_824",
+  "name": "毛娟",
+  "realName": "毛娟",
+  "gender": "female",
+  "age": 21,
+  "location": "成都市",
+  "occupation": "学生",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.46,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

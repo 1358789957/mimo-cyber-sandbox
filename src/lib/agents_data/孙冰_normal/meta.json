@@ -1,0 +1,13 @@
+{
+  "id": "agent_1157",
+  "name": "孙冰",
+  "realName": "孙冰",
+  "gender": "female",
+  "age": 28,
+  "location": "佛山市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.48,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

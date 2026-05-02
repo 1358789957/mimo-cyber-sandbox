@@ -1,0 +1,13 @@
+{
+  "id": "agent_691",
+  "name": "苗寒",
+  "realName": "苗寒",
+  "gender": "female",
+  "age": 30,
+  "location": "太原市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.13,
+  "suppressionIndex": 0.74,
+  "arousalLevel": 0.4,
+  "avatarType": "high_suppression"
+}

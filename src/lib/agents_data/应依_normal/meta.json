@@ -1,0 +1,13 @@
+{
+  "id": "agent_1131",
+  "name": "应依",
+  "realName": "应依",
+  "gender": "female",
+  "age": 21,
+  "location": "杭州市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.18,
+  "suppressionIndex": 0.29,
+  "arousalLevel": 0.07,
+  "avatarType": "normal"
+}

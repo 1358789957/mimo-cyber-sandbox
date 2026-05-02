@@ -1,0 +1,13 @@
+{
+  "id": "agent_1543",
+  "name": "施初",
+  "realName": "施初",
+  "gender": "female",
+  "age": 25,
+  "location": "南通市",
+  "occupation": "幼师",
+  "opennessIndex": 0.44,
+  "suppressionIndex": 0.66,
+  "arousalLevel": 0.11,
+  "avatarType": "normal"
+}

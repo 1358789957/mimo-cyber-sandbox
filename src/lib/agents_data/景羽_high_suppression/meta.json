@@ -1,0 +1,13 @@
+{
+  "id": "agent_615",
+  "name": "景羽",
+  "realName": "景羽",
+  "gender": "female",
+  "age": 51,
+  "location": "嘉兴市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.68,
+  "suppressionIndex": 0.76,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

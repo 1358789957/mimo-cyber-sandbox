@@ -1,0 +1,13 @@
+{
+  "id": "agent_1322",
+  "name": "符琳",
+  "realName": "符琳",
+  "gender": "female",
+  "age": 28,
+  "location": "青岛市",
+  "occupation": "美工",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 0.04,
+  "arousalLevel": 0.37,
+  "avatarType": "normal"
+}

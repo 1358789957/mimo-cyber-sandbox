@@ -1,0 +1,13 @@
+{
+  "id": "agent_656",
+  "name": "黄如",
+  "realName": "黄如",
+  "gender": "female",
+  "age": 23,
+  "location": "南宁市",
+  "occupation": "新媒体运营",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 0.8,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

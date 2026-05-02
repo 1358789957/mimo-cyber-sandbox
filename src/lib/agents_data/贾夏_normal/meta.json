@@ -1,0 +1,13 @@
+{
+  "id": "agent_489",
+  "name": "贾夏",
+  "realName": "贾夏",
+  "gender": "female",
+  "age": 29,
+  "location": "中山市",
+  "occupation": "幼师",
+  "opennessIndex": 0.56,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.24,
+  "avatarType": "normal"
+}

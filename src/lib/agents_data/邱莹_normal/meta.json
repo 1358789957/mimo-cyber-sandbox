@@ -1,0 +1,13 @@
+{
+  "id": "agent_1945",
+  "name": "邱莹",
+  "realName": "邱莹",
+  "gender": "female",
+  "age": 31,
+  "location": "西安市",
+  "occupation": "设计师",
+  "opennessIndex": 0.19,
+  "suppressionIndex": 0.06,
+  "arousalLevel": 0.21,
+  "avatarType": "normal"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_587",
+  "name": "何亦",
+  "realName": "何亦",
+  "gender": "female",
+  "age": 21,
+  "location": "嘉兴市",
+  "occupation": "画师",
+  "opennessIndex": 0.42,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.25,
+  "avatarType": "normal"
+}

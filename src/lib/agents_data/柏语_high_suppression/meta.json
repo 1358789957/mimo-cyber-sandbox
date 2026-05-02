@@ -1,0 +1,13 @@
+{
+  "id": "agent_1382",
+  "name": "柏语",
+  "realName": "柏语",
+  "gender": "female",
+  "age": 54,
+  "location": "南京市",
+  "occupation": "店长",
+  "opennessIndex": 0.59,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1105",
+  "name": "孙娜",
+  "realName": "孙娜",
+  "gender": "female",
+  "age": 28,
+  "location": "南通市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.6,
+  "suppressionIndex": 0.91,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

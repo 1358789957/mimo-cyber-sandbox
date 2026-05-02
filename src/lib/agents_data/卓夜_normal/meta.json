@@ -1,0 +1,13 @@
+{
+  "id": "agent_1081",
+  "name": "卓夜",
+  "realName": "卓夜",
+  "gender": "female",
+  "age": 19,
+  "location": "长沙市",
+  "occupation": "画师",
+  "opennessIndex": 0.09,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.26,
+  "avatarType": "normal"
+}

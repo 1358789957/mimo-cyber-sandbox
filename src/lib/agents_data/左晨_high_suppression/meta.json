@@ -1,0 +1,13 @@
+{
+  "id": "agent_339",
+  "name": "左晨",
+  "realName": "左晨",
+  "gender": "female",
+  "age": 51,
+  "location": "金华市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.64,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.38,
+  "avatarType": "high_suppression"
+}

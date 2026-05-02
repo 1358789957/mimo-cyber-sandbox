@@ -1,0 +1,13 @@
+{
+  "id": "agent_1222",
+  "name": "高雨",
+  "realName": "高雨",
+  "gender": "female",
+  "age": 25,
+  "location": "泉州市",
+  "occupation": "幼师",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.73,
+  "arousalLevel": 0.36,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1858",
+  "name": "徐芬",
+  "realName": "徐芬",
+  "gender": "female",
+  "age": 23,
+  "location": "武汉市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.38,
+  "arousalLevel": 0.01,
+  "avatarType": "normal"
+}

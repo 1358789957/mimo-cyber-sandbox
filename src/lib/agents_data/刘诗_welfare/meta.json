@@ -1,0 +1,13 @@
+{
+  "id": "agent_1273",
+  "name": "刘诗",
+  "realName": "刘诗",
+  "gender": "female",
+  "age": 27,
+  "location": "哈尔滨市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.93,
+  "suppressionIndex": 0.04,
+  "arousalLevel": 0.08,
+  "avatarType": "welfare"
+}

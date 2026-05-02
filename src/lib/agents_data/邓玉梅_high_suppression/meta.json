@@ -1,0 +1,13 @@
+{
+  "id": "agent_1400",
+  "name": "邓玉梅",
+  "realName": "邓玉梅",
+  "gender": "female",
+  "age": 49,
+  "location": "石家庄市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.16,
+  "avatarType": "high_suppression"
+}

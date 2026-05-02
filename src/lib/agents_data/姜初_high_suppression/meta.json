@@ -1,0 +1,13 @@
+{
+  "id": "agent_63",
+  "name": "姜初",
+  "realName": "姜初",
+  "gender": "female",
+  "age": 55,
+  "location": "温州市",
+  "occupation": "投资人",
+  "opennessIndex": 0.78,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

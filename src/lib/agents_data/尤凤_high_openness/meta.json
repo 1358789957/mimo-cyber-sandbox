@@ -1,0 +1,13 @@
+{
+  "id": "agent_333",
+  "name": "尤凤",
+  "realName": "尤凤",
+  "gender": "female",
+  "age": 44,
+  "location": "常州市",
+  "occupation": "店长",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 0.4,
+  "arousalLevel": 0.18,
+  "avatarType": "high_openness"
+}

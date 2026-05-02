@@ -1,0 +1,13 @@
+{
+  "id": "agent_784",
+  "name": "郝晨",
+  "realName": "郝晨",
+  "gender": "female",
+  "age": 18,
+  "location": "深圳市",
+  "occupation": "在校生",
+  "opennessIndex": 0.46,
+  "suppressionIndex": 0.06,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

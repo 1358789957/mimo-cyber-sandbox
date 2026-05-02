@@ -1,0 +1,13 @@
+{
+  "id": "agent_83",
+  "name": "庄翠",
+  "realName": "庄翠",
+  "gender": "female",
+  "age": 39,
+  "location": "南昌市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

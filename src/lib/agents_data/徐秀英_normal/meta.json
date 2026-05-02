@@ -1,0 +1,13 @@
+{
+  "id": "agent_938",
+  "name": "徐秀英",
+  "realName": "徐秀英",
+  "gender": "female",
+  "age": 22,
+  "location": "南宁市",
+  "occupation": "待业",
+  "opennessIndex": 0.51,
+  "suppressionIndex": 0.18,
+  "arousalLevel": 0.11,
+  "avatarType": "normal"
+}

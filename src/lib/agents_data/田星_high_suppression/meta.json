@@ -1,0 +1,13 @@
+{
+  "id": "agent_1718",
+  "name": "田星",
+  "realName": "田星",
+  "gender": "female",
+  "age": 38,
+  "location": "南通市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

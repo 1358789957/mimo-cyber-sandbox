@@ -1,0 +1,13 @@
+{
+  "id": "agent_1971",
+  "name": "卓芷",
+  "realName": "卓芷",
+  "gender": "female",
+  "age": 38,
+  "location": "宁波市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.23,
+  "avatarType": "high_suppression"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_686",
+  "name": "栾娜",
+  "realName": "栾娜",
+  "gender": "female",
+  "age": 18,
+  "location": "烟台市",
+  "occupation": "实习生",
+  "opennessIndex": 0.45,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

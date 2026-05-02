@@ -1,0 +1,13 @@
+{
+  "id": "agent_84",
+  "name": "翟羽",
+  "realName": "翟羽",
+  "gender": "female",
+  "age": 44,
+  "location": "惠州市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.63,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.34,
+  "avatarType": "high_suppression"
+}

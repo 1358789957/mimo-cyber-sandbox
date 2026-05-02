@@ -1,0 +1,13 @@
+{
+  "id": "agent_1101",
+  "name": "商月",
+  "realName": "商月",
+  "gender": "female",
+  "age": 18,
+  "location": "徐州市",
+  "occupation": "画师",
+  "opennessIndex": 0.3,
+  "suppressionIndex": 0.58,
+  "arousalLevel": 0.02,
+  "avatarType": "normal"
+}

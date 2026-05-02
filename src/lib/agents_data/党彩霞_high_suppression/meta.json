@@ -1,0 +1,13 @@
+{
+  "id": "agent_1336",
+  "name": "党彩霞",
+  "realName": "党彩霞",
+  "gender": "female",
+  "age": 37,
+  "location": "广州市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

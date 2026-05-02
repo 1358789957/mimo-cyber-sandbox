@@ -1,0 +1,13 @@
+{
+  "id": "agent_1003",
+  "name": "苗欢",
+  "realName": "苗欢",
+  "gender": "female",
+  "age": 29,
+  "location": "苏州市",
+  "occupation": "美工",
+  "opennessIndex": 0.42,
+  "suppressionIndex": 0.42,
+  "arousalLevel": 0.06,
+  "avatarType": "normal"
+}

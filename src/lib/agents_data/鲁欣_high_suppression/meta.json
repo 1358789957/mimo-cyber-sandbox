@@ -1,0 +1,13 @@
+{
+  "id": "agent_1221",
+  "name": "鲁欣",
+  "realName": "鲁欣",
+  "gender": "female",
+  "age": 47,
+  "location": "西安市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.14,
+  "avatarType": "high_suppression"
+}

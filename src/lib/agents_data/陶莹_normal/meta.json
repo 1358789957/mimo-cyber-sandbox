@@ -1,0 +1,13 @@
+{
+  "id": "agent_893",
+  "name": "陶莹",
+  "realName": "陶莹",
+  "gender": "female",
+  "age": 21,
+  "location": "天津市",
+  "occupation": "画师",
+  "opennessIndex": 0.16,
+  "suppressionIndex": 0.37,
+  "arousalLevel": 0.18,
+  "avatarType": "normal"
+}

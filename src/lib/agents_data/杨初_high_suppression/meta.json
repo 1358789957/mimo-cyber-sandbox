@@ -1,0 +1,13 @@
+{
+  "id": "agent_800",
+  "name": "杨初",
+  "realName": "杨初",
+  "gender": "female",
+  "age": 26,
+  "location": "武汉市",
+  "occupation": "美工",
+  "opennessIndex": 0.07,
+  "suppressionIndex": 0.77,
+  "arousalLevel": 0.2,
+  "avatarType": "high_suppression"
+}

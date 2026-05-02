@@ -1,0 +1,13 @@
+{
+  "id": "agent_1454",
+  "name": "师央",
+  "realName": "师央",
+  "gender": "female",
+  "age": 33,
+  "location": "珠海市",
+  "occupation": "摄影师",
+  "opennessIndex": 0.89,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.21,
+  "avatarType": "high_openness"
+}

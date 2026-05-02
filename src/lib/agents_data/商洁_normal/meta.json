@@ -1,0 +1,13 @@
+{
+  "id": "agent_868",
+  "name": "商洁",
+  "realName": "商洁",
+  "gender": "female",
+  "age": 30,
+  "location": "深圳市",
+  "occupation": "美甲师",
+  "opennessIndex": 0.16,
+  "suppressionIndex": 0.11,
+  "arousalLevel": 0.05,
+  "avatarType": "normal"
+}

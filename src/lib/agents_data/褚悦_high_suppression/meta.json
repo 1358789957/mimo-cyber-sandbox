@@ -1,0 +1,13 @@
+{
+  "id": "agent_1146",
+  "name": "褚悦",
+  "realName": "褚悦",
+  "gender": "female",
+  "age": 45,
+  "location": "大连市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

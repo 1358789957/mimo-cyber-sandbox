@@ -1,0 +1,13 @@
+{
+  "id": "agent_436",
+  "name": "鲁娜",
+  "realName": "鲁娜",
+  "gender": "female",
+  "age": 55,
+  "location": "福州市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0,
+  "avatarType": "high_openness"
+}

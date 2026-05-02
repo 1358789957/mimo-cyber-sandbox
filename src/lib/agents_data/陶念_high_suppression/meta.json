@@ -1,0 +1,13 @@
+{
+  "id": "agent_742",
+  "name": "陶念",
+  "realName": "陶念",
+  "gender": "female",
+  "age": 48,
+  "location": "北京市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.03,
+  "avatarType": "high_suppression"
+}

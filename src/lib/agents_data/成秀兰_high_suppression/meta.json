@@ -1,0 +1,13 @@
+{
+  "id": "agent_537",
+  "name": "成秀兰",
+  "realName": "成秀兰",
+  "gender": "female",
+  "age": 53,
+  "location": "南宁市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.65,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

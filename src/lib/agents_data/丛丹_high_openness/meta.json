@@ -1,0 +1,13 @@
+{
+  "id": "agent_1277",
+  "name": "丛丹",
+  "realName": "丛丹",
+  "gender": "female",
+  "age": 18,
+  "location": "常州市",
+  "occupation": "在校生",
+  "opennessIndex": 0.74,
+  "suppressionIndex": 0.01,
+  "arousalLevel": 0.08,
+  "avatarType": "high_openness"
+}

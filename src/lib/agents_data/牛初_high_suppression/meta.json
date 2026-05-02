@@ -1,0 +1,13 @@
+{
+  "id": "agent_1319",
+  "name": "牛初",
+  "realName": "牛初",
+  "gender": "female",
+  "age": 55,
+  "location": "西安市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}

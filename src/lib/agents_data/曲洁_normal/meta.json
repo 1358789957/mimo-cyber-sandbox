@@ -1,0 +1,13 @@
+{
+  "id": "agent_745",
+  "name": "曲洁",
+  "realName": "曲洁",
+  "gender": "female",
+  "age": 34,
+  "location": "济南市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.37,
+  "suppressionIndex": 0.19,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

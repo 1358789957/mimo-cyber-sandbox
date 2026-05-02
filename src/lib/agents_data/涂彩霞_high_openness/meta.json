@@ -1,0 +1,13 @@
+{
+  "id": "agent_1029",
+  "name": "涂彩霞",
+  "realName": "涂彩霞",
+  "gender": "female",
+  "age": 21,
+  "location": "福州市",
+  "occupation": "实习生",
+  "opennessIndex": 0.8,
+  "suppressionIndex": 0.56,
+  "arousalLevel": 0.12,
+  "avatarType": "high_openness"
+}

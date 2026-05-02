@@ -1,0 +1,13 @@
+{
+  "id": "agent_872",
+  "name": "俞夏",
+  "realName": "俞夏",
+  "gender": "female",
+  "age": 46,
+  "location": "海口市",
+  "occupation": "大学教师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.31,
+  "avatarType": "high_suppression"
+}

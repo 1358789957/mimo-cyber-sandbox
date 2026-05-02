@@ -1,0 +1,13 @@
+{
+  "id": "agent_1335",
+  "name": "涂语",
+  "realName": "涂语",
+  "gender": "female",
+  "age": 41,
+  "location": "上海市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.6,
+  "arousalLevel": 0.07,
+  "avatarType": "high_openness"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "agent_1199",
+  "name": "夏如",
+  "realName": "夏如",
+  "gender": "female",
+  "age": 46,
+  "location": "郑州市",
+  "occupation": "资深律师",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.37,
+  "avatarType": "high_suppression"
+}

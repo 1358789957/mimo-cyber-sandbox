@@ -1,0 +1,13 @@
+{
+  "id": "agent_478",
+  "name": "徐莹",
+  "realName": "徐莹",
+  "gender": "female",
+  "age": 21,
+  "location": "东莞市",
+  "occupation": "画师",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.58,
+  "arousalLevel": 0.16,
+  "avatarType": "high_openness"
+}

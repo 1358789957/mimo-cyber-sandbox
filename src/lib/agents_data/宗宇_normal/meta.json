@@ -1,0 +1,13 @@
+{
+  "id": "agent_540",
+  "name": "宗宇",
+  "realName": "宗宇",
+  "gender": "female",
+  "age": 31,
+  "location": "上海市",
+  "occupation": "HR",
+  "opennessIndex": 0.43,
+  "suppressionIndex": 0.2,
+  "arousalLevel": 0.14,
+  "avatarType": "normal"
+}

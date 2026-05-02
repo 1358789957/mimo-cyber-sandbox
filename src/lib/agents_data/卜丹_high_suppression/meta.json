@@ -1,0 +1,13 @@
+{
+  "id": "agent_566",
+  "name": "卜丹",
+  "realName": "卜丹",
+  "gender": "female",
+  "age": 42,
+  "location": "大连市",
+  "occupation": "公司创始人",
+  "opennessIndex": 0.62,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.21,
+  "avatarType": "high_suppression"
+}

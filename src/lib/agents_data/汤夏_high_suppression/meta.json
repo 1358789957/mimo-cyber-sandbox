@@ -1,0 +1,13 @@
+{
+  "id": "agent_1936",
+  "name": "汤夏",
+  "realName": "汤夏",
+  "gender": "female",
+  "age": 34,
+  "location": "太原市",
+  "occupation": "程序员",
+  "opennessIndex": 0.26,
+  "suppressionIndex": 0.93,
+  "arousalLevel": 0.3,
+  "avatarType": "high_suppression"
+}

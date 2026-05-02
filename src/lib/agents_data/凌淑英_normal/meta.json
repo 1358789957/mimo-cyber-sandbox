@@ -1,0 +1,13 @@
+{
+  "id": "agent_1115",
+  "name": "凌淑英",
+  "realName": "凌淑英",
+  "gender": "female",
+  "age": 29,
+  "location": "中山市",
+  "occupation": "电商运营",
+  "opennessIndex": 0.7,
+  "suppressionIndex": 0.3,
+  "arousalLevel": 0.34,
+  "avatarType": "normal"
+}

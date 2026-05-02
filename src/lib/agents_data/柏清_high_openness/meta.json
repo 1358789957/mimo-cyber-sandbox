@@ -1,0 +1,13 @@
+{
+  "id": "agent_1636",
+  "name": "柏清",
+  "realName": "柏清",
+  "gender": "female",
+  "age": 36,
+  "location": "深圳市",
+  "occupation": "资深律师",
+  "opennessIndex": 0.75,
+  "suppressionIndex": 0.54,
+  "arousalLevel": 0.22,
+  "avatarType": "high_openness"
+}

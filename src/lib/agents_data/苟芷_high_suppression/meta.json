@@ -1,0 +1,13 @@
+{
+  "id": "agent_522",
+  "name": "苟芷",
+  "realName": "苟芷",
+  "gender": "female",
+  "age": 52,
+  "location": "贵阳市",
+  "occupation": "店长",
+  "opennessIndex": 1,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.11,
+  "avatarType": "high_suppression"
+}

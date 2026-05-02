@@ -1,0 +1,13 @@
+{
+  "id": "agent_1413",
+  "name": "简锦",
+  "realName": "简锦",
+  "gender": "female",
+  "age": 42,
+  "location": "乌鲁木齐市",
+  "occupation": "自由撰稿人",
+  "opennessIndex": 0.55,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.06,
+  "avatarType": "high_suppression"
+}

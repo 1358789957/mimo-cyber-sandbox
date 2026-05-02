@@ -1,0 +1,13 @@
+{
+  "id": "agent_1416",
+  "name": "仲亦",
+  "realName": "仲亦",
+  "gender": "female",
+  "age": 23,
+  "location": "广州市",
+  "occupation": "文案",
+  "opennessIndex": 0.52,
+  "suppressionIndex": 0.82,
+  "arousalLevel": 0.22,
+  "avatarType": "high_suppression"
+}

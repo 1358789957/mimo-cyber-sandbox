@@ -1,0 +1,13 @@
+{
+  "id": "agent_1475",
+  "name": "高倩",
+  "realName": "高倩",
+  "gender": "female",
+  "age": 55,
+  "location": "烟台市",
+  "occupation": "公司创始人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.09,
+  "avatarType": "high_openness"
+}

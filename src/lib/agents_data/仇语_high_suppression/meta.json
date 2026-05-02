@@ -1,0 +1,13 @@
+{
+  "id": "agent_1741",
+  "name": "仇语",
+  "realName": "仇语",
+  "gender": "female",
+  "age": 34,
+  "location": "昆明市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.41,
+  "suppressionIndex": 0.78,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

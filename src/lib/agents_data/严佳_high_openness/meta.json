@@ -1,0 +1,13 @@
+{
+  "id": "agent_1247",
+  "name": "严佳",
+  "realName": "严佳",
+  "gender": "female",
+  "age": 38,
+  "location": "石家庄市",
+  "occupation": "投资人",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.33,
+  "arousalLevel": 0.35,
+  "avatarType": "high_openness"
+}

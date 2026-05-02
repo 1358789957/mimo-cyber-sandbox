@@ -1,0 +1,13 @@
+{
+  "id": "agent_1840",
+  "name": "蔡晨",
+  "realName": "蔡晨",
+  "gender": "female",
+  "age": 39,
+  "location": "郑州市",
+  "occupation": "大学教师",
+  "opennessIndex": 0.9,
+  "suppressionIndex": 0.64,
+  "arousalLevel": 0.14,
+  "avatarType": "high_openness"
+}

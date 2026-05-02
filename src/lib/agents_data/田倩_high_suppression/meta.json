@@ -1,0 +1,13 @@
+{
+  "id": "agent_1775",
+  "name": "田倩",
+  "realName": "田倩",
+  "gender": "female",
+  "age": 27,
+  "location": "石家庄市",
+  "occupation": "策划",
+  "opennessIndex": 0.71,
+  "suppressionIndex": 0.99,
+  "arousalLevel": 0.01,
+  "avatarType": "high_suppression"
+}

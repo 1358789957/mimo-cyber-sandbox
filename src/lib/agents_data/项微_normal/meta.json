@@ -1,0 +1,13 @@
+{
+  "id": "agent_1134",
+  "name": "项微",
+  "realName": "项微",
+  "gender": "female",
+  "age": 24,
+  "location": "南京市",
+  "occupation": "护士",
+  "opennessIndex": 0.13,
+  "suppressionIndex": 0.68,
+  "arousalLevel": 0.38,
+  "avatarType": "normal"
+}

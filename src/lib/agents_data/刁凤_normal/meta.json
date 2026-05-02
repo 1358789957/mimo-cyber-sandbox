@@ -1,0 +1,13 @@
+{
+  "id": "agent_932",
+  "name": "刁凤",
+  "realName": "刁凤",
+  "gender": "female",
+  "age": 26,
+  "location": "长春市",
+  "occupation": "设计师",
+  "opennessIndex": 0.54,
+  "suppressionIndex": 0.27,
+  "arousalLevel": 0.26,
+  "avatarType": "normal"
+}

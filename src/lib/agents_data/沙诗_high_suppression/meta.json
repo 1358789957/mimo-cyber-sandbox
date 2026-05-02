@@ -1,0 +1,13 @@
+{
+  "id": "agent_137",
+  "name": "沙诗",
+  "realName": "沙诗",
+  "gender": "female",
+  "age": 48,
+  "location": "温州市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.71,
+  "arousalLevel": 0.15,
+  "avatarType": "high_suppression"
+}

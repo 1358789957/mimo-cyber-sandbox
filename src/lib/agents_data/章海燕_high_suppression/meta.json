@@ -1,0 +1,13 @@
+{
+  "id": "agent_1973",
+  "name": "章海燕",
+  "realName": "章海燕",
+  "gender": "female",
+  "age": 47,
+  "location": "西安市",
+  "occupation": "医生",
+  "opennessIndex": 0.92,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.1,
+  "avatarType": "high_suppression"
+}

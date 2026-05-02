@@ -1,0 +1,13 @@
+{
+  "id": "agent_1722",
+  "name": "盛冰",
+  "realName": "盛冰",
+  "gender": "female",
+  "age": 30,
+  "location": "东莞市",
+  "occupation": "销售",
+  "opennessIndex": 0.22,
+  "suppressionIndex": 0.23,
+  "arousalLevel": 0.04,
+  "avatarType": "normal"
+}

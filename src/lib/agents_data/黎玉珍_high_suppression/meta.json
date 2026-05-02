@@ -1,0 +1,13 @@
+{
+  "id": "agent_350",
+  "name": "黎玉珍",
+  "realName": "黎玉珍",
+  "gender": "female",
+  "age": 19,
+  "location": "广州市",
+  "occupation": "兼职模特",
+  "opennessIndex": 0.4,
+  "suppressionIndex": 0.81,
+  "arousalLevel": 0.28,
+  "avatarType": "high_suppression"
+}

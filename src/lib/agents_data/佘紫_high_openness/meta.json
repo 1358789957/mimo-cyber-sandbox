@@ -1,0 +1,13 @@
+{
+  "id": "agent_468",
+  "name": "佘紫",
+  "realName": "佘紫",
+  "gender": "female",
+  "age": 39,
+  "location": "南昌市",
+  "occupation": "企业高管",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.59,
+  "arousalLevel": 0.02,
+  "avatarType": "high_openness"
+}

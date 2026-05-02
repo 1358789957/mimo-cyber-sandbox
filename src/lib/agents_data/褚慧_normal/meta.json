@@ -1,0 +1,13 @@
+{
+  "id": "agent_260",
+  "name": "褚慧",
+  "realName": "褚慧",
+  "gender": "female",
+  "age": 25,
+  "location": "无锡市",
+  "occupation": "咖啡师",
+  "opennessIndex": 0.27,
+  "suppressionIndex": 0.41,
+  "arousalLevel": 0.37,
+  "avatarType": "normal"
+}

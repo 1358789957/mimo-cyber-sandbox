@@ -1,0 +1,13 @@
+{
+  "id": "agent_990",
+  "name": "房音",
+  "realName": "房音",
+  "gender": "female",
+  "age": 27,
+  "location": "重庆市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.36,
+  "suppressionIndex": 0.53,
+  "arousalLevel": 0.39,
+  "avatarType": "normal"
+}

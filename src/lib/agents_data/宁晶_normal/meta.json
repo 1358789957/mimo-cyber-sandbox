@@ -1,0 +1,13 @@
+{
+  "id": "agent_327",
+  "name": "宁晶",
+  "realName": "宁晶",
+  "gender": "female",
+  "age": 27,
+  "location": "乌鲁木齐市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.19,
+  "suppressionIndex": 0.39,
+  "arousalLevel": 0.36,
+  "avatarType": "normal"
+}

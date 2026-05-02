@@ -1,0 +1,13 @@
+{
+  "id": "agent_696",
+  "name": "蒋敏",
+  "realName": "蒋敏",
+  "gender": "female",
+  "age": 33,
+  "location": "南通市",
+  "occupation": "短视频编导",
+  "opennessIndex": 0.87,
+  "suppressionIndex": 0.98,
+  "arousalLevel": 0.12,
+  "avatarType": "high_suppression"
+}

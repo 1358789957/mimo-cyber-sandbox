@@ -1,0 +1,13 @@
+{
+  "id": "agent_384",
+  "name": "杜莉",
+  "realName": "杜莉",
+  "gender": "female",
+  "age": 20,
+  "location": "贵阳市",
+  "occupation": "自由职业",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.5,
+  "arousalLevel": 0.15,
+  "avatarType": "high_openness"
+}

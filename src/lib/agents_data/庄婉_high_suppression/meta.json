@@ -1,0 +1,13 @@
+{
+  "id": "agent_1309",
+  "name": "庄婉",
+  "realName": "庄婉",
+  "gender": "female",
+  "age": 22,
+  "location": "金华市",
+  "occupation": "画师",
+  "opennessIndex": 0.2,
+  "suppressionIndex": 0.79,
+  "arousalLevel": 0.09,
+  "avatarType": "high_suppression"
+}

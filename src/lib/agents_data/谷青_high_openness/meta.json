@@ -1,0 +1,13 @@
+{
+  "id": "agent_1526",
+  "name": "谷青",
+  "realName": "谷青",
+  "gender": "female",
+  "age": 36,
+  "location": "重庆市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.85,
+  "suppressionIndex": 0.49,
+  "arousalLevel": 0.01,
+  "avatarType": "high_openness"
+}

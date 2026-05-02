@@ -1,0 +1,13 @@
+{
+  "id": "agent_1133",
+  "name": "盛芳",
+  "realName": "盛芳",
+  "gender": "female",
+  "age": 41,
+  "location": "金华市",
+  "occupation": "企业高管",
+  "opennessIndex": 0.76,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.13,
+  "avatarType": "high_suppression"
+}

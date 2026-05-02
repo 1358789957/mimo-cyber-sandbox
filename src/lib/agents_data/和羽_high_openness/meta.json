@@ -1,0 +1,13 @@
+{
+  "id": "agent_714",
+  "name": "和羽",
+  "realName": "和羽",
+  "gender": "female",
+  "age": 29,
+  "location": "长春市",
+  "occupation": "自媒体",
+  "opennessIndex": 0.91,
+  "suppressionIndex": 0.65,
+  "arousalLevel": 0.06,
+  "avatarType": "high_openness"
+}

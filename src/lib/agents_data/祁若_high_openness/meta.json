@@ -1,0 +1,13 @@
+{
+  "id": "agent_1750",
+  "name": "祁若",
+  "realName": "祁若",
+  "gender": "female",
+  "age": 39,
+  "location": "苏州市",
+  "occupation": "医生",
+  "opennessIndex": 1,
+  "suppressionIndex": 0.43,
+  "arousalLevel": 0.4,
+  "avatarType": "high_openness"
+}

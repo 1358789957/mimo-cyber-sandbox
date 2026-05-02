@@ -1,0 +1,13 @@
+{
+  "id": "agent_1574",
+  "name": "田未",
+  "realName": "田未",
+  "gender": "female",
+  "age": 36,
+  "location": "沈阳市",
+  "occupation": "店长",
+  "opennessIndex": 0.97,
+  "suppressionIndex": 1,
+  "arousalLevel": 0.29,
+  "avatarType": "high_suppression"
+}
